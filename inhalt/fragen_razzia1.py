@@ -15,7 +15,7 @@ def w(i, thema, f, li, q=None, korr=None):
 
 
 FRAGEN = dict(
-    id='razzia1', titel='Razzia 1', razzia=1,
+    id='razzia1', titel='Razzia 1',
     kurz='Aufwärmfragen, Immunsystem, Koagulation und Atemgastransport (mündliche Prüfung „Blut“)',
     fragen=[
         # ---------------- Aufwärmfragen ----------------

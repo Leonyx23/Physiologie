@@ -1,5 +1,5 @@
 FRAGEN = dict(
-    id='test', titel='Testrazzia', razzia=2,
+    id='test', titel='Testrazzia',
     fragen=[
         dict(id='t1', thema='energie', f='Wofür braucht der Körper Energie?',
              a=[dict(li=['Muskelkontraktion', 'Synthese', 'Transport'])], q=[('A', 3)]),

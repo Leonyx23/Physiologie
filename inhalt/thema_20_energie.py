@@ -1,5 +1,5 @@
 THEMA = dict(
-    id='energie', titel='Energiestoffwechsel und Leistungsphysiologie', bereich='Stoffwechsel', razzia=2,
+    id='energie', titel='Energiestoffwechsel und Leistungsphysiologie', bereich='Stoffwechsel',
     kurz='Spiroergometrie, RQ, Energiespeicher, Glykolyse, Citratzyklus, Atmungskette, Laktat',
     lern=[
         dict(h='Warum der Sprinter nicht so lange und der Marathonläufer nicht so schnell läuft', li=[

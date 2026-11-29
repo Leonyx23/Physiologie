@@ -1,5 +1,5 @@
 THEMA = dict(
-    id='muskelkater', titel='Ermüdung, Muskelkater und Muskelverletzung', bereich='Muskel', razzia=2,
+    id='muskelkater', titel='Ermüdung, Muskelkater und Muskelverletzung', bereich='Muskel',
     kurz='Warum Ermüdung im Gehirn entsteht, wie Muskelkater abläuft, Wärme oder Kälte, PECH-Regel',
     lern=[
         dict(h='Ermüdung entsteht im Gehirn', fl=dict(s=[

@@ -143,7 +143,8 @@ def test_abfragen_leer(browser, url):
 
 
 @pytest.mark.parametrize('q,want', [('atp', True), ('Säure', True), ('saure', True), ('(', False),
-                                    ('glykolyse', True), ('xyzxyz', False)])
+                                    ('glykolyse', True), ('xyzxyz', False),
+                                    ('CO2', True), ('β2', True), ('β3', False)])  # CO₂/β₂ wie auf dem Handy getippt
 def test_suche(browser, url, q, want):
     pg = new_page(browser)
     go(pg, url, '#/suche')
@@ -172,6 +173,8 @@ def test_falscher_link(browser, url):
     go(pg, url, '#/lernen/gibtsnicht')
     pg.wait_for_selector('main[data-view="lernen"]')
     go(pg, url, '#/quatsch')
+    pg.wait_for_selector('main[data-view="lernen"]')
+    go(pg, url, '#/lernen/50%')  # einzelnes % ist keine gültige Kodierung
     pg.wait_for_selector('main[data-view="lernen"]')
     assert pg.errors == []
 
@@ -214,3 +217,22 @@ def test_suche_findet_bildunterschrift(browser, url):
     pg.fill('#q', 'Probebild')
     pg.wait_for_selector('.treffer')
     assert 'Probebild' in pg.locator('.treffer').first.inner_text()
+
+
+def test_gewusst_zaehlt_das_letzte_ergebnis(browser, url):
+    pg = new_page(browser)
+    go(pg, url, '#/abfragen')
+    pg.click('#start')
+    while pg.locator('.ende').count() == 0:   # alles einmal gewusst
+        pg.click('#zeigen')
+        pg.click('#gewusst')
+    pg.click('text=Neue Abfrage')
+    pg.click('#start')
+    pg.click('#zeigen')
+    pg.click('#nochmal')                      # eine Frage später nicht mehr gewusst
+    pg.click('text=Abfrage beenden')
+    pg.check('label.opt input')
+    pg.click('#start')
+    assert pg.locator('.karte').count() == 1, 'die zuletzt nicht gewusste Frage muss kommen'
+    assert '0 von 1' in pg.inner_text('.k-meta')
+    assert pg.errors == []

@@ -1,5 +1,5 @@
 THEMA = dict(
-    id='lunge', titel='Lungenphysiologie', bereich='Atmung', razzia=2,
+    id='lunge', titel='Lungenphysiologie', bereich='Atmung',
     kurz='Atemwege, Abwehr, Atempumpe, Compliance, Lungenvolumina, V/Q-Quotient, Luft-Blut-Schranke, V\'O₂max',
     lern=[
         dict(h='Überblick', tb=[

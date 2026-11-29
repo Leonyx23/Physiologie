@@ -1,5 +1,5 @@
 THEMA = dict(
-    id='muskel', titel='Muskel: Aufbau, Kontraktion und Kraft', bereich='Muskel', razzia=2,
+    id='muskel', titel='Muskel: Aufbau, Kontraktion und Kraft', bereich='Muskel',
     kurz='Sarkomer, Querbrückenzyklus, Fasertypen, motorische Einheit, Kraft-Längen- und Kraft-Geschwindigkeits-Relation',
     lern=[
         dict(h='Das Sarkomer', bild=dict(n='sarkomer', u='Sarkomer im Längsschnitt: Aktin hängt an den Z-Streifen, Myosin liegt in der Mitte (A-Streifen). In der **H-Zone** gibt es nur Myosin, im **I-Streifen** nur Aktin. Bei der Kontraktion gleitet Aktin zur Mitte – H-Zone und I-Streifen werden schmaler, der A-Streifen bleibt gleich lang.'), li=[

@@ -1,5 +1,5 @@
 THEMA = dict(
-    id='training', titel='Training und Anpassung', bereich='Training', razzia=2,
+    id='training', titel='Training und Anpassung', bereich='Training',
     kurz='Sportlerherz, Hämatokrit und Höhentraining, Transkriptionsfaktoren, Überkompensation, Insulinresistenz',
     lern=[
         dict(h='Idealbedingungen für hohe Leistung (und hohe V\'O₂max)', li=[

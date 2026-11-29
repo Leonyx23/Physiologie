@@ -16,7 +16,7 @@ ABB_QUAD = [dict(
 )]
 
 FRAGEN = dict(
-    id='razzia2', titel='Razzia 2', razzia=2,
+    id='razzia2', titel='Razzia 2',
     kurz='Energiestoffwechsel, Leistungsphysiologie, Muskelkontraktion und Muskelkater',
     fragen=[
         dict(id='r2-1', nr='I', thema='energie',

@@ -1,4 +1,11 @@
 NEU = [
+    dict(id='2026-11-29-pruefung', datum='29. November 2026', titel='Suche, Lernstand und Offline verbessert',
+         punkte=[
+             '**Suche:** findet jetzt auch „CO2“, „O2“, „Ca2+“ oder „β2“ – so, wie man es auf dem Handy tippt.',
+             '**Abfragen:** Eine Frage zählt als gewusst, wenn du sie **zuletzt** gewusst hast. Wieder vergessene Fragen kommen bei „Nur Fragen, die ich noch nicht gewusst habe“ zurück.',
+             '**Offline:** Bei schwachem Empfang startet die App nach etwa 3 Sekunden aus dem Speicher, statt lange zu warten.',
+             'Fehlerhafte Links führen jetzt zur Startseite statt zu einer leeren Seite.',
+         ]),
     dict(id='2026-11-26-bilder', datum='26. November 2026', titel='Schaubilder in den Lernseiten',
          punkte=[
              '**33 neue Schaubilder**, selbst gezeichnet und passend zu den Skripten – jeweils direkt unter der Überschrift, mit kurzer Bildunterschrift.',

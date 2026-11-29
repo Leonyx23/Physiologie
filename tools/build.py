@@ -12,8 +12,8 @@ APP = ROOT / 'app'
 
 ABSCHNITT = {'h', 'bild', 'li', 'tb', 'tc', 'fl', 'br', 'ly', 'm', 'q'}
 INHALT_KEYS = ABSCHNITT - {'h', 'q'}
-THEMA_KEYS = {'id', 'titel', 'bereich', 'razzia', 'lern', 'kurz'}
-SET_KEYS = {'id', 'titel', 'razzia', 'fragen', 'kurz'}
+THEMA_KEYS = {'id', 'titel', 'bereich', 'lern', 'kurz'}
+SET_KEYS = {'id', 'titel', 'fragen', 'kurz'}
 FRAGE_KEYS = {'id', 'nr', 'thema', 'f', 'abb', 'a', 'q', 'korr'}
 
 
@@ -217,8 +217,6 @@ def validate(d):
         for k in ('id', 'titel', 'bereich'):
             if not _text(t.get(k)):
                 err.append(f'{wo}: {k} fehlt')
-        if 'razzia' in t and not isinstance(t['razzia'], int):
-            err.append(f'{wo}: razzia muss eine Zahl sein')
         if t.get('bereich') not in abt:
             err.append(f'{wo}: Abteilung {t.get("bereich")!r} steht nicht in abteilungen.py')
         seen(t.get('id'), wo)
@@ -229,8 +227,8 @@ def validate(d):
         for k in s:
             if k not in SET_KEYS:
                 err.append(f'{wo}: unbekannter Schlüssel {k!r}')
-        if not _text(s.get('titel')) or not isinstance(s.get('razzia'), int):
-            err.append(f'{wo}: titel/razzia fehlt')
+        if not _text(s.get('titel')):
+            err.append(f'{wo}: titel fehlt')
         seen(s.get('id'), wo)
         for f in s.get('fragen') or []:
             fw = f'{wo} Frage {f.get("id")}'

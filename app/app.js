@@ -7,7 +7,7 @@ var app = document.getElementById('app');
 var mem = {};
 var store = {
   get: function (k, d) {
-    try { var v = localStorage.getItem('physiologie.' + k); if (v != null) return JSON.parse(v); } catch (e) { if (k in mem) return mem[k]; }
+    try { var v = localStorage.getItem('physiologie.' + k); if (v != null) return JSON.parse(v); } catch (e) {}
     return k in mem ? mem[k] : d;
   },
   set: function (k, v) {
@@ -49,6 +49,8 @@ function rich(s) {
   return f;
 }
 function plural(n, a, b) { return n + ' ' + (n === 1 ? a : b); }
+/* Stand einer Frage: zählt das letzte Ergebnis (alte Einträge ohne „zuletzt“: einmal gewusst) */
+function gewusst(s) { return !!s && (s.zuletzt != null ? s.zuletzt : s.ok > 0); }
 
 /* ---------- Lernformat ---------- */
 function quelle(q) {
@@ -214,7 +216,7 @@ function fragenListe(fragen, offenId) {
     box.appendChild(el('button', { type: 'button', class: 'frage-f', 'aria-expanded': f.id === offenId ? 'true' : 'false',
       on: { click: function () { var o = box.classList.toggle('offen'); this.setAttribute('aria-expanded', o); alleText(); } } },
       el('span', { class: 'nr', text: f.nr }), el('span', { class: 'ft' }, rich(f.f)),
-      s ? el('span', { class: 'st' + (s.ok ? ' ok' : ''), title: s.ok ? 'schon gewusst' : 'noch üben', text: s.ok ? '✓' : '•' }) : null));
+      s ? el('span', { class: 'st' + (gewusst(s) ? ' ok' : ''), title: gewusst(s) ? 'zuletzt gewusst' : 'noch üben', text: gewusst(s) ? '✓' : '•' }) : null));
     var ab = abbildung(f, wieBei);
     if (ab) box.appendChild(ab);
     box.appendChild(el('div', { class: 'frage-meta' },
@@ -240,7 +242,7 @@ function alleKnopf() {
 
 function vRazzia() {
   var stand = store.get('stand', {});
-  function gewusst(list) { return list.filter(function (f) { return stand[f.id] && stand[f.id].ok; }).length; }
+  function anzahl(list) { return list.filter(function (f) { return gewusst(stand[f.id]); }).length; }
   var mitFragen = D.themen.filter(function (t) { return t.fragen.length; });
   shell('razzia', 'razzia', [
     el('h1', { text: 'Razzia' }),
@@ -249,14 +251,14 @@ function vRazzia() {
       return el('a', { class: 'karte-l set-link', href: '#/razzia/' + s.id, 'data-set': s.id },
         el('span', { class: 'k-t', text: s.titel }),
         s.kurz ? el('span', { class: 'k-k', text: s.kurz }) : null,
-        el('span', { class: 'k-m', text: plural(s.fragen.length, 'Frage', 'Fragen') + ' · ' + gewusst(s.fragen) + ' gewusst' }));
+        el('span', { class: 'k-m', text: plural(s.fragen.length, 'Frage', 'Fragen') + ' · ' + anzahl(s.fragen) + ' gewusst' }));
     })) : el('p', { class: 'leer', text: 'Noch keine Fragen.' }),
     mitFragen.length ? el('section', { class: 'gruppe' }, el('h2', { text: 'Nach Thema' }),
       abteilungen(mitFragen).map(function (g) {
         return el('div', null, el('h3', { text: g[0].titel }), el('div', { class: 'karten' }, g[1].map(function (t) {
           return el('a', { class: 'karte-l', href: '#/razzia/thema/' + t.id },
             el('span', { class: 'k-t', text: t.titel }),
-            el('span', { class: 'k-m', text: plural(t.fragen.length, 'Frage', 'Fragen') + ' · ' + gewusst(t.fragen) + ' gewusst' }));
+            el('span', { class: 'k-m', text: plural(t.fragen.length, 'Frage', 'Fragen') + ' · ' + anzahl(t.fragen) + ' gewusst' }));
         })));
       })) : null
   ]);
@@ -307,7 +309,7 @@ function vAbfragen() {
       var stand = store.get('stand', {});
       var fr = [];
       gruppen.forEach(function (g) { g[1].forEach(function (x) { if (wahl[x.key]) fr = fr.concat(x.fragen); }); });
-      if (nurUnsicher.v) fr = fr.filter(function (f) { return !(stand[f.id] && stand[f.id].ok); });
+      if (nurUnsicher.v) fr = fr.filter(function (f) { return !gewusst(stand[f.id]); });
       if (!fr.length) {
         var m = document.querySelector('.meldung');
         m.textContent = '';
@@ -330,6 +332,7 @@ function vKarte() {
   function bewerte(ok) {
     var stand = store.get('stand', {}), s = stand[f.id] || { ok: 0, nochmal: 0 };
     if (ok) s.ok++; else s.nochmal++;
+    s.zuletzt = ok;
     s.t = Date.now();
     stand[f.id] = s;
     store.set('stand', stand);
@@ -372,10 +375,10 @@ function vEnde() {
 function norm1(c) {
   var l = c.toLowerCase();
   if (l === 'ß') return 'ss';
-  return l.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  return l.normalize('NFKD').replace(/[̀-ͯ]/g, '');  /* NFKD: ₂ → 2, ² → 2 */
 }
 function normMap(s) { var out = '', map = []; for (var i = 0; i < s.length; i++) { var n = norm1(s[i]); for (var j = 0; j < n.length; j++) { out += n[j]; map.push(i); } } return { s: out, map: map }; }
-function woerter(q) { return normMap(q).s.split(/[^a-z0-9]+/).filter(Boolean); }
+function woerter(q) { return normMap(q).s.split(/[^a-z0-9α-ω]+/).filter(Boolean); }
 function textVon(a) {
   var t = [];
   (function walk(x) { if (typeof x === 'string') t.push(x.replace(/\*\*/g, '')); else if (Array.isArray(x)) x.forEach(walk); else if (x && typeof x === 'object') for (var k in x) if (k !== 'q' && k !== 'loop' && k !== 'n') walk(x[k]); })(a);
@@ -428,7 +431,7 @@ function vNeu() {
 
 /* ---------- Router ---------- */
 function route() {
-  var h = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  var h = location.hash.replace(/^#\/?/, '').split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
   var top = h[0] || 'lernen';
   if (top !== 'abfragen' && Q && Q.fertig) Q = null;
   if (top === 'lernen' && !h[1]) return vLernen();

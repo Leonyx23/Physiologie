@@ -10,15 +10,15 @@
 <line x1="136" y1="166" x2="136" y2="111" class="blau-s w3" marker-end="url(#b)"/>
 <line x1="226" y1="176" x2="226" y2="146" class="gelb-s w3" marker-end="url(#y)"/>
 <line x1="316" y1="126" x2="316" y2="152" class="gruen-s w3" marker-end="url(#g)"/>
-<text x="46" y="16" text-anchor="middle" class="s f rot-t">hydro-</text>
-<text x="46" y="31" text-anchor="middle" class="s f rot-t">statisch</text>
+<text x="46" y="16" text-anchor="middle" class="s f">hydro-</text>
+<text x="46" y="31" text-anchor="middle" class="s f">statisch</text>
 <text x="46" y="49" text-anchor="middle" class="s">55 mmHg</text>
-<text x="136" y="16" text-anchor="middle" class="s f blau-t">kolloid-</text>
-<text x="136" y="31" text-anchor="middle" class="s f blau-t">osmotisch</text>
+<text x="136" y="16" text-anchor="middle" class="s f">kolloid-</text>
+<text x="136" y="31" text-anchor="middle" class="s f">osmotisch</text>
 <text x="136" y="49" text-anchor="middle" class="s">25–30 mmHg</text>
-<text x="226" y="16" text-anchor="middle" class="s f gelb-t">Bowman-</text>
-<text x="226" y="31" text-anchor="middle" class="s f gelb-t">Kapsel</text>
+<text x="226" y="16" text-anchor="middle" class="s f">Bowman-</text>
+<text x="226" y="31" text-anchor="middle" class="s f">Kapsel</text>
 <text x="226" y="49" text-anchor="middle" class="s">15 mmHg</text>
-<text x="316" y="16" text-anchor="middle" class="s f gruen-t">netto</text>
+<text x="316" y="16" text-anchor="middle" class="s f">netto</text>
 <text x="316" y="49" text-anchor="middle" class="s">≈ 10 mmHg</text>
 </svg>

@@ -12,22 +12,22 @@
 <line x1="150" y1="60" x2="150" y2="92" class="w1" marker-end="url(#a)"/>
 <line x1="170" y1="92" x2="170" y2="60" class="w1" marker-end="url(#a)"/>
 <line x1="124" y1="100" x2="88" y2="100" class="blau-s w2" marker-end="url(#b)"/>
-<text x="84" y="105" text-anchor="end" class="s blau-t">H₂O</text>
+<text x="84" y="105" text-anchor="end" class="s">H₂O</text>
 <line x1="196" y1="100" x2="232" y2="100" class="rot-s w2" marker-end="url(#r)"/>
 <line x1="124" y1="160" x2="88" y2="160" class="blau-s w2" marker-end="url(#b)"/>
-<text x="84" y="165" text-anchor="end" class="s blau-t">H₂O</text>
+<text x="84" y="165" text-anchor="end" class="s">H₂O</text>
 <line x1="196" y1="160" x2="232" y2="160" class="rot-s w2" marker-end="url(#r)"/>
 <line x1="124" y1="220" x2="88" y2="220" class="blau-s w2" marker-end="url(#b)"/>
-<text x="84" y="225" text-anchor="end" class="s blau-t">H₂O</text>
+<text x="84" y="225" text-anchor="end" class="s">H₂O</text>
 <line x1="196" y1="220" x2="232" y2="220" class="rot-s w2" marker-end="url(#r)"/>
-<text x="238" y="165" class="s rot-t">Na⁺, K⁺, 2 Cl⁻</text>
+<text x="238" y="165" class="s">Na⁺, K⁺, 2 Cl⁻</text>
 <text x="238" y="182" class="k">(NKCC2)</text>
 <text x="8" y="106" class="s f">400</text>
 <text x="8" y="166" class="s f">800</text>
 <text x="8" y="226" class="s f">1200</text>
 <text x="8" y="246" class="k">mosmol/l</text>
-<text x="124" y="20" text-anchor="end" class="s f blau-t">absteigend</text>
+<text x="124" y="20" text-anchor="end" class="s f">absteigend</text>
 <text x="124" y="36" text-anchor="end" class="k">lässt Wasser durch</text>
-<text x="196" y="20" class="s f rot-t">aufsteigend</text>
+<text x="196" y="20" class="s f">aufsteigend</text>
 <text x="196" y="36" class="k">dicht für Wasser</text>
 </svg>

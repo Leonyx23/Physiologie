@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 228">
 <path d="M180 52L64 176L296 176Z" class="rot w2"/>
-<text x="180" y="140" text-anchor="middle" class="g rot-t">Thrombose</text>
+<text x="180" y="140" text-anchor="middle" class="g">Thrombose</text>
 <circle cx="180" cy="52" r="13" class="bg-v"/>
 <circle cx="180" cy="52" r="13" class="w2"/>
 <text x="180" y="57" text-anchor="middle" class="s f">1</text>

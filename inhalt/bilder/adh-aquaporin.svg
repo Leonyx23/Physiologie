@@ -26,8 +26,9 @@
 <text x="180" y="24" text-anchor="middle" class="s f">Zelle</text>
 <text x="308" y="24" text-anchor="middle" class="s f">Blut</text>
 <text x="308" y="220" text-anchor="middle" class="k">salziges Mark</text>
-<text x="308" y="140" text-anchor="middle" class="s f lila-t">ADH</text>
-<text x="30" y="64" class="s blau-t">H₂O</text>
-<text x="30" y="144" class="s blau-t">H₂O</text>
-<text x="180" y="222" text-anchor="middle" class="s blau-t">Aquaporin-2</text>
+<text x="308" y="140" text-anchor="middle" class="s f">ADH</text>
+<text x="30" y="64" class="s">H₂O</text>
+<text x="30" y="144" class="s">H₂O</text>
+<text x="180" y="222" text-anchor="middle" class="s">Aquaporin-2</text>
+<line x1="148" y1="210" x2="112" y2="160" class="w1"/>
 </svg>

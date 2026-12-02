@@ -17,13 +17,13 @@
 <text x="224" y="217" class="k">oder an C1 an</text>
 <text x="16" y="113" class="k">bindet</text>
 <text x="16" y="129" class="k">Antigen</text>
-<text x="180" y="26" text-anchor="middle" class="s gruen-t">Antigen</text>
+<text x="180" y="26" text-anchor="middle" class="s">Antigen</text>
 <line x1="146" y1="22" x2="118" y2="40" class="gruen-s w1"/>
 <line x1="214" y1="22" x2="242" y2="40" class="gruen-s w1"/>
 <line x1="228" y1="100" x2="284" y2="120" class="w1"/>
-<text x="288" y="124" class="s lila-t">leichte</text>
-<text x="288" y="140" class="s lila-t">Kette</text>
+<text x="288" y="124" class="s">leichte</text>
+<text x="288" y="140" class="s">Kette</text>
 <line x1="166" y1="210" x2="120" y2="210" class="w1"/>
-<text x="116" y="206" text-anchor="end" class="s blau-t">schwere</text>
-<text x="116" y="222" text-anchor="end" class="s blau-t">Kette</text>
+<text x="116" y="206" text-anchor="end" class="s">schwere</text>
+<text x="116" y="222" text-anchor="end" class="s">Kette</text>
 </svg>

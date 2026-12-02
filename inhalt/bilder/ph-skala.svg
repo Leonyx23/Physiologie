@@ -32,9 +32,9 @@
 <text x="317.143" y="75" text-anchor="middle" class="k">13</text>
 <line x1="340" y1="56" x2="340" y2="61" class="w1"/>
 <text x="340" y="75" text-anchor="middle" class="k">14</text>
-<text x="20" y="24" class="s f rot-t">sauer</text>
+<text x="20" y="24" class="s f">sauer</text>
 <text x="180" y="24" text-anchor="middle" class="s">neutral</text>
-<text x="340" y="24" text-anchor="end" class="s f blau-t">basisch</text>
+<text x="340" y="24" text-anchor="end" class="s f">basisch</text>
 <rect x="42.8571" y="94" width="22.8571" height="9" rx="3" class="rot-v"/>
 <text x="71.7143" y="103" class="s">Magensäure 1–2</text>
 <rect x="191.429" y="94" width="29.7143" height="9" rx="3" class="blau-v"/>
@@ -43,6 +43,6 @@
 <text x="128.286" y="129" text-anchor="end" class="s">Urin 5–7,5</text>
 <line x1="189.143" y1="40" x2="189.143" y2="146" class="rot-s w1 d"/>
 <path d="M183.1 154L189.1 144L195.1 154Z" class="rot-v"/>
-<text x="201.143" y="160" class="f rot-t">Blut 7,37–7,43</text>
+<text x="201.143" y="160" class="f">Blut 7,37–7,43</text>
 <text x="201.143" y="177" class="k">leicht basisch</text>
 </svg>

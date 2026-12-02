@@ -18,9 +18,9 @@
 <circle cx="162" cy="98" r="2" class="gelb-v"/>
 <circle cx="138" cy="86" r="7" class="gelb"/>
 <circle cx="138" cy="86" r="2" class="gelb-v"/>
-<text x="30" y="30" class="k rot-t">Vas afferens</text>
-<text x="340" y="30" text-anchor="end" class="k rot-t">Vas efferens</text>
-<text x="190" y="48" text-anchor="middle" class="s lila-t">distaler Tubulus</text>
+<text x="30" y="30" class="k">Vas afferens</text>
+<text x="340" y="30" text-anchor="end" class="k">Vas efferens</text>
+<text x="190" y="48" text-anchor="middle" class="s">distaler Tubulus</text>
 <text x="10" y="140" class="s f">Polkissenzellen</text>
 <text x="10" y="156" class="k">setzen Renin frei</text>
 <line x1="122" y1="128" x2="138" y2="98" class="w1"/>

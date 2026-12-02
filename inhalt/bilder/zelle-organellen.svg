@@ -25,9 +25,9 @@
 <circle cx="151.5" cy="185.8" r="2" class="ink-v"/>
 <circle cx="141.9" cy="194.1" r="2" class="ink-v"/>
 <circle cx="104" cy="140" r="40" class="lila"/>
-<circle cx="114" cy="136" r="10" class="lila-v"/>
-<text x="104" y="166" text-anchor="middle" class="f">Zellkern</text>
-<text x="102" y="122" text-anchor="middle" class="k">Nukleolus</text>
+<circle cx="112" cy="142" r="10" class="lila-v"/>
+<text x="104" y="168" text-anchor="middle" class="f">Zellkern</text>
+<text x="106" y="126" text-anchor="middle" class="k">Nukleolus</text>
 <path d="M158 206Q183 192 208 206" class="gelb-s"/>
 <path d="M158 213Q183 199 208 213" class="gelb-s"/>
 <path d="M158 220Q183 206 208 220" class="gelb-s"/>

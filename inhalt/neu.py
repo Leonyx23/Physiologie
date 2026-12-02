@@ -1,4 +1,11 @@
 NEU = [
+    dict(id='2026-12-02-bilder-farben', datum='2. Dezember 2026', titel='Schaubilder überarbeitet',
+         punkte=[
+             '**Neue Farben** in allen 33 Schaubildern: auch bei Rot-Grün-Schwäche gut zu unterscheiden, hell und dunkel geprüft.',
+             '**Schrift** in den Bildern ist jetzt immer dunkel bzw. im Dunkelmodus hell – farbige Schrift war auf hellem Grund schlecht lesbar.',
+             '**Kurven** (O₂-Bindungskurve, IgM/IgG) mit dünneren Linien und ruhigeren Hilfslinien.',
+             '**Kleinigkeiten:** schwarze Pupille auch im Dunkelmodus, T-Zell-Rezeptor und CD4/CD8 docken jetzt sichtbar am MHC an, Aquaporin-2 ist beschriftet.',
+         ]),
     dict(id='2026-11-29-pruefung', datum='29. November 2026', titel='Suche, Lernstand und Offline verbessert',
          punkte=[
              '**Suche:** findet jetzt auch „CO2“, „O2“, „Ca2+“ oder „β2“ – so, wie man es auf dem Handy tippt.',

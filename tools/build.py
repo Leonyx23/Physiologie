@@ -22,13 +22,14 @@ class InhaltFehler(Exception):
 
 
 # Bilder: eigene SVG-Schaubilder in inhalt/bilder/<name>.svg. Farben nur über diese Klassen (hell/dunkel in
-# app/style.css), damit jedes Bild im Dunkelmodus lesbar bleibt.
+# app/style.css), damit jedes Bild im Dunkelmodus lesbar bleibt. Schrift immer in Textfarbe (keine Farbklassen
+# für Text); die Farbe trägt das Zeichen daneben.
 SVG = '{http://www.w3.org/2000/svg}'
 BILD_TAGS = {'svg', 'g', 'path', 'rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon', 'text', 'tspan',
              'defs', 'marker', 'title'}
 BILD_FARBEN = ('rot', 'blau', 'gelb', 'gruen', 'lila', 'akz', 'grau')
-BILD_KLASSEN = ({f + e for f in BILD_FARBEN for e in ('', '-v', '-s', '-t')}
-                | {'ink-v', 'bg-v', 'k', 's', 'f', 'g', 'i', 'halo', 'w1', 'w2', 'w3', 'w0', 'd', 'nf'})
+BILD_KLASSEN = ({f + e for f in BILD_FARBEN for e in ('', '-v', '-s')}
+                | {'ink-v', 'bg-v', 'schwarz-v', 'gitter', 'k', 's', 'f', 'g', 'i', 'halo', 'w1', 'w2', 'w3', 'w0', 'd', 'nf'})
 FARB_ATTR = {'fill', 'stroke', 'color', 'stop-color', 'flood-color', 'lighting-color'}
 
 

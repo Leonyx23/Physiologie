@@ -196,3 +196,9 @@ def test_bild_klassen_stehen_im_css():
     css = (ROOT / 'app' / 'style.css').read_text(encoding='utf-8')
     fehlt = [k for k in build.BILD_KLASSEN if f'.bild .{k}' not in css]
     assert fehlt == []
+
+
+def test_bild_text_nie_in_datenfarbe():
+    # Schrift bleibt in der Textfarbe (dataviz-Regel): farbige Schrift ist auf hellen Tönen schlecht lesbar
+    errs = mit_bild(PROBE.replace('class="f">ATP-Kasten', 'class="f rot-t">ATP-Kasten'))
+    assert any('rot-t' in e for e in errs), errs

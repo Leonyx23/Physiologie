@@ -37,8 +37,8 @@
 <text x="220" y="126" text-anchor="middle" class="s f">ATP</text>
 <line x1="201" y1="170" x2="201" y2="66" class="rot-s w2" marker-end="url(#r)"/>
 <line x1="239" y1="52" x2="239" y2="170" class="blau-s w2" marker-end="url(#b)"/>
-<text x="201" y="60" text-anchor="end" class="s f rot-t">3 Na⁺</text>
-<text x="245" y="186" class="s f blau-t">2 K⁺</text>
+<text x="201" y="60" text-anchor="end" class="s f">3 Na⁺</text>
+<text x="245" y="186" class="s f">2 K⁺</text>
 <path d="M262 104C276 104 278 160 300 160C322 160 324 104 338 104" class="gelb-s w2"/>
 <path d="M262 140C272 140 280 176 300 176C320 176 328 140 338 140" class="w0"/>
 <circle cx="300" cy="190" r="14" class="gelb"/>
@@ -55,10 +55,10 @@
 <text x="220" y="37" text-anchor="middle" class="k">gegen Gefälle</text>
 <text x="300" y="20" text-anchor="middle" class="f">Endozytose</text>
 <text x="300" y="37" text-anchor="middle" class="k">Bläschen</text>
-<text x="56" y="238" text-anchor="middle" class="s f gruen-t">ohne ATP</text>
-<text x="134" y="238" text-anchor="middle" class="s f gruen-t">ohne ATP</text>
-<text x="220" y="238" text-anchor="middle" class="s f rot-t">mit ATP</text>
-<text x="300" y="238" text-anchor="middle" class="s f rot-t">mit ATP</text>
+<text x="56" y="238" text-anchor="middle" class="s f">ohne ATP</text>
+<text x="134" y="238" text-anchor="middle" class="s f">ohne ATP</text>
+<text x="220" y="238" text-anchor="middle" class="s f">mit ATP</text>
+<text x="300" y="238" text-anchor="middle" class="s f">mit ATP</text>
 <text x="4" y="98" class="k">außen</text>
 <text x="4" y="156" class="k">innen</text>
 </svg>

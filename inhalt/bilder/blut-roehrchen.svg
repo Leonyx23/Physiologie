@@ -20,5 +20,5 @@
   <text x="132" y="238" class="k">rote Blutkörperchen</text>
   <!-- Hämatokrit-Klammer links -->
   <path d="M30 164H22V270H30" class="rot-s"/>
-  <text x="12" y="217" text-anchor="middle" transform="rotate(-90 12 217)" class="rot-t f">Hämatokrit</text>
+  <text x="12" y="217" text-anchor="middle" transform="rotate(-90 12 217)" class="f">Hämatokrit</text>
 </svg>

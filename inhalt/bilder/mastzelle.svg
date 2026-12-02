@@ -53,9 +53,9 @@
 <circle cx="334" cy="128" r="4" class="lila-v"/>
 <circle cx="350" cy="86" r="4" class="lila-v"/>
 <circle cx="322" cy="76" r="4" class="lila-v"/>
-<text x="214" y="66" text-anchor="end" class="s gruen-t">Allergen</text>
+<text x="214" y="66" text-anchor="end" class="s">Allergen</text>
 <line x1="218" y1="62" x2="256" y2="80" class="gruen-s w1"/>
-<text x="356" y="64" text-anchor="end" class="s lila-t">Histamin</text>
+<text x="356" y="64" text-anchor="end" class="s">Histamin</text>
 <line x1="160" y1="150" x2="200" y2="150" class="grau-s w2" marker-end="url(#a)"/>
 <text x="90" y="20" text-anchor="middle" class="s f">1. Sensibilisierung</text>
 <text x="90" y="38" text-anchor="middle" class="k">IgE sitzt mit Fc</text>

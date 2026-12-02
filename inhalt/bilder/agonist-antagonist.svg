@@ -24,8 +24,8 @@
 <text x="300" y="24" text-anchor="middle" class="f">Antagonist</text>
 <text x="300" y="41" text-anchor="middle" class="k">z. B. Betablocker,</text>
 <text x="300" y="57" text-anchor="middle" class="k">Atropin</text>
-<text x="60" y="194" text-anchor="middle" class="s gruen-t">Signal</text>
-<text x="180" y="194" text-anchor="middle" class="s gruen-t">Signal wie echt</text>
-<text x="300" y="194" text-anchor="middle" class="s rot-t">kein Signal</text>
+<text x="60" y="194" text-anchor="middle" class="s">Signal</text>
+<text x="180" y="194" text-anchor="middle" class="s">Signal wie echt</text>
+<text x="300" y="194" text-anchor="middle" class="s">kein Signal</text>
 <text x="8" y="148" class="k">Zelle</text>
 </svg>

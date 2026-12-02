@@ -20,8 +20,8 @@
 <path d="M182 168C170 200 150 230 132 276" class="gelb-s w3"/>
 <path d="M40 116C100 116 150 120 182 128" class="rot-s w3"/>
 <path d="M40 142C100 142 150 142 182 146" class="blau-s w3"/>
-<text x="40" y="108" class="s rot-t">A. renalis</text>
-<text x="40" y="164" class="s blau-t">V. renalis</text>
+<text x="40" y="108" class="s">A. renalis</text>
+<text x="40" y="164" class="s">V. renalis</text>
 <text x="126" y="262" text-anchor="end" class="s">Harnleiter</text>
 <text x="204" y="22" text-anchor="end" class="s">Nebenniere</text>
 <line x1="208" y1="18" x2="240" y2="34" class="w1"/>

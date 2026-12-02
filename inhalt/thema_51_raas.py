@@ -2,15 +2,15 @@ THEMA = dict(
     id='raas', titel='RAAS, ADH und Calciumhaushalt', bereich='Niere und Wasserhaushalt',
     kurz='Renin-Angiotensin-Aldosteron-System, ACE-Hemmer und Sartane, ADH und Aquaporine, Parathormon und Vitamin D',
     lern=[
-        dict(h='Renin-Angiotensin-Aldosteron-System', bild=dict(n='raas', u='RAAS als Kaskade: Renin aus der Niere und ACE aus der Lunge machen aus Angiotensinogen (Leber) das **Angiotensin II**. Seine Wirkungen heben den Blutdruck.'), li=[
+        dict(h='Renin-Angiotensin-Aldosteron-System', bild=dict(n='raas', u='Renin aus der Niere und ACE aus der Lunge machen aus Angiotensinogen (Leber) das **Angiotensin II**. Seine Wirkungen heben den Blutdruck.'), li=[
             'Langfristige Blutdruckregulation über **Plasmavolumen** (Wasser, Natrium) und den Vasokonstriktor **Angiotensin II**',
-            'Eine Kaskade von Plasmafaktoren – ähnlich wie die Gerinnung',
+            'Eine Kaskade von Plasmafaktoren, ähnlich wie die Gerinnung',
         ], fl=dict(s=[['Blutdruck oder Na⁺ im Urin sinkt', 'Sympathikus ↑ (β₁)'], ['Polkissenzellen setzen **Renin** frei'],
                       ['Angiotensinogen → Angiotensin I', 'Angiotensinogen aus Leber und Fettgewebe'],
                       ['ACE → **Angiotensin II**', 'ACE aus dem Lungenendothel'],
                       ['Wirkungen', 'Gefäße eng, Aldosteron, ADH, Durst → Blutdruck steigt']]),
              q=[('EX5', '9–11')]),
-        dict(h='Der juxtaglomeruläre Apparat', bild=dict(n='jga', u='Juxtaglomerulärer Apparat am Gefäßpol: Die **Macula densa** misst Na⁺ im distalen Tubulus, die **Polkissenzellen** in der Wand der zuführenden Arteriole setzen Renin frei.'), tb=[
+        dict(h='Der juxtaglomeruläre Apparat', bild=dict(n='jga', u='Am Gefäßpol misst die **Macula densa** Na⁺ im distalen Tubulus. Die **Polkissenzellen** in der Wand der zuführenden Arteriole setzen Renin frei.'), tb=[
             ['Zellen', 'Wo', 'Aufgabe'],
             ['Macula densa', 'Epithel des distalen Tubulus neben dem Glomerulus', 'misst die Na⁺-Konzentration im Tubulus'],
             ['Extraglomeruläre Mesangiumzellen', 'neben der zuführenden Arteriole', 'Barorezeptoren für den Druck in der Arteriole'],
@@ -31,7 +31,7 @@ THEMA = dict(
             ['Angiotensin-II-Rezeptorblocker', '„-sartan“', 'blockieren den AT₁-Rezeptor'],
             ['Aldosteronantagonisten', 'Spironolacton, Eplerenon', 'schwach harntreibend, aber **Kalium steigt**; bei Aszites (mit Schleifendiuretika) und Herzinsuffizienz (bremsen den bindegewebigen Umbau)'],
         ], q=[('EX5', '10, 13')]),
-        dict(h='Wie die Niere ihre Filtration konstant hält', bild=dict(n='gfr-arteriolen', u='Fällt der Blutdruck, wird die zuführende Arteriole weit (PGE₂) und die abführende eng (Angiotensin II) – der Druck im Glomerulus und damit die GFR bleiben gleich.'), tb=[
+        dict(h='Wie die Niere ihre Filtration konstant hält', bild=dict(n='gfr-arteriolen', u='Fällt der Blutdruck, wird die zuführende Arteriole weit (PGE₂) und die abführende eng (Angiotensin II). So bleiben der Druck im Glomerulus und damit die GFR gleich.'), tb=[
             ['Situation', 'Was passiert', 'GFR'],
             ['Normal', '–', 'normal'],
             ['Blutdruck fällt', 'PGE₂ weitet die zuführende Arteriole, Angiotensin II verengt die abführende', 'bleibt gleich'],
@@ -49,7 +49,7 @@ THEMA = dict(
                  ['Kein ADH (Diabetes insipidus)', 'Kopfverletzung, Hirn-OP, Entzündung, Tumor', 'viel Urin, großer Durst, Na⁺ steigt; Therapie: Desmopressin-Nasenspray'],
                  ['Zu viel ADH (SIADH)', 'Schlaganfall, Schädel-Hirn-Trauma, Meningitis, Pneumonie, Tumoren', 'wenig, sehr konzentrierter Urin; **Hyponatriämie**']],
              q=[('EX5', '13–14')]),
-        dict(h='Calciumhaushalt', bild=dict(n='calcium', u='Calciumhaushalt: **PTH** holt Ca²⁺ aus dem Knochen, **Vitamin D₃** aus dem Darm. Zusammen lassen sie die Niere mehr Ca²⁺ zurückholen. Calcitonin wirkt dagegen, spielt aber kaum eine Rolle.'), li=[
+        dict(h='Calciumhaushalt', bild=dict(n='calcium', u='**PTH** holt Ca²⁺ aus dem Knochen, **Vitamin D₃** aus dem Darm. Zusammen lassen sie die Niere mehr Ca²⁺ zurückholen. Calcitonin wirkt dagegen, spielt aber kaum eine Rolle.'), li=[
             '**99 %** des Calciums steckt als Calciumphosphat in Knochen und Zähnen; nur 0,01 % liegt in den Zellen (v. a. im Retikulum)',
             'Freies Ca²⁺ braucht man für Querbrückenzyklus, Aktionspotenzial, Gerinnung (Faktor IV), Zellteilung',
             'Aufnahme im Darm, Einbau in den Knochen, Ausscheidung über die Niere',

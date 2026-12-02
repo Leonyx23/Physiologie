@@ -23,7 +23,7 @@ THEMA = dict(
             ['Harnblase', 'M. detrusor erschlafft (Harn halten)', 'M. detrusor kontrahiert (Harn lassen)'],
             ['Stoffwechsel', 'Glykogenolyse, weniger Insulin, Na⁺/K⁺-ATPase ↑ → Hypokaliämie', 'Insulinfreisetzung'],
         ], q=[('HK', 21), ('HK', '32–33'), ('HK', '36–37')]),
-        dict(h='Aufbau: zwei Neurone', bild=dict(n='vns-aufbau', u='Zwei Neurone hintereinander: Beim **Sympathikus** liegt das Ganglion nah am Rückenmark (kurz → lang), beim **Parasympathikus** nah am Organ (lang → kurz). Die Willkürmotorik kommt mit einer Synapse aus. N = Nikotin-, M = Muskarinrezeptor.'), tb=[
+        dict(h='Aufbau aus zwei Neuronen', bild=dict(n='vns-aufbau', u='Zwei Neurone hintereinander. Beim **Sympathikus** liegt das Ganglion nah am Rückenmark (kurz → lang), beim **Parasympathikus** nah am Organ (lang → kurz). Die Willkürmotorik kommt mit einer Synapse aus. N = Nikotin-, M = Muskarinrezeptor.'), tb=[
             ['', 'Sympathikus', 'Parasympathikus'],
             ['1. Neuron', 'Seitenhorn des Rückenmarks **Th1–L2**', '„drum herum“ (para = daneben): **Hirnstamm** und sakrales Rückenmark **S2–S4**'],
             ['Umschaltung (Ganglion)', 'nahe am ZNS: **Grenzstrang** (paravertebral) oder vor der Wirbelsäule (prävertebral: Ganglion coeliacum, mesentericum)', 'nahe am oder **im Erfolgsorgan**'],
@@ -44,7 +44,7 @@ THEMA = dict(
             ['Sympathikus', 'ACh (Nikotinrezeptor)', 'Noradrenalin (Schweißdrüsen: ACh)'],
             ['Parasympathikus', 'ACh (Nikotinrezeptor)', 'ACh (Muskarinrezeptor)'],
         ], li=['**Nebennierenmark:** wird vom Sympathikus innerviert und gibt **Adrenalin (80 %)** und **Noradrenalin (20 %)** ins Blut',
-               '**ACh** = Ester aus Essigsäure und Cholin. Die **Acetylcholinesterase** spaltet es (10.000 Moleküle pro Sekunde – das schnellste bekannte Enzym); Cholin wird wieder aufgenommen und recycelt'],
+               '**ACh** = Ester aus Essigsäure und Cholin. Die **Acetylcholinesterase** spaltet es (10.000 Moleküle pro Sekunde; das schnellste bekannte Enzym); Cholin wird wieder aufgenommen und recycelt'],
              q=[('HK', '26–27'), ('HK', 37)]),
         dict(h='Rezeptoren', tb=[
             ['Rezeptor', 'Wo', 'Wirkung'],
@@ -55,8 +55,8 @@ THEMA = dict(
             ['M₂ (ACh)', 'Herz', 'Gegenspieler von β₁: Frequenz, Leitung, Kraft ↓'],
             ['M₃ (ACh)', 'glatte Muskulatur, Drüsen', 'Kontraktion (Signalweg wie α₁), Sekretion'],
             ['Nikotin (ACh)', 'motorische Endplatte (muskulär), vegetative Ganglien (neuronal)', 'Na⁺-Kanal öffnet → Aktionspotenzial'],
-        ], m=['**Noradrenalin:** α₁ > β₁ > β₂ – einer der stärksten Vasokonstriktoren (septischer Schock)',
-              '**Adrenalin:** β₂ > β₁ > α₁ – niedrig dosiert: diastolischer Druck ↓, Bronchien weit, weniger Histamin aus Mastzellen; hoch dosiert: HF, SV und systolischer Druck ↑'],
+        ], m=['**Noradrenalin:** α₁ > β₁ > β₂; einer der stärksten Vasokonstriktoren (septischer Schock)',
+              '**Adrenalin:** β₂ > β₁ > α₁; niedrig dosiert: diastolischer Druck ↓, Bronchien weit, weniger Histamin aus Mastzellen; hoch dosiert: HF, SV und systolischer Druck ↑'],
              li=['α₁-Aktivierung der Widerstandsgefäße erhöht v. a. den **systolischen**, β₂-Erschlaffung der Muskelgefäße senkt den **diastolischen** Druck'],
              q=[('HK', '27, 31–32, 34, 36')]),
         dict(h='Ionen an der Membran', tc=[['Ion', 'im Plasma'], ['Na⁺', '140 mmol/l'], ['K⁺', '4 mmol/l'], ['Ca²⁺ (frei)', 'ca. 1 mmol/l'], ['Cl⁻', '116 mmol/l (Skript; Lehrbücher meist um 100)']],
@@ -64,7 +64,7 @@ THEMA = dict(
                  '**Depolarisation:** Innenseite wird weniger negativ (Einstrom positiver Ionen) · **Hyperpolarisation:** stärker negativ (Ausstrom positiver oder Einstrom negativer Ionen)',
                  'Die **Na⁺/K⁺-ATPase** pumpt unter ATP-Verbrauch 3 Na⁺ hinaus und 2 K⁺ hinein → Innenseite negativ (**Ruhemembranpotenzial**)'],
              q=[('HK', '28–29')]),
-        dict(h='Das Auge', bild=dict(n='auge-pupille', u='Pupille: Der Parasympathikus zieht den Ringmuskel zusammen (**Miosis**), der Sympathikus den strahlenförmigen Muskel (**Mydriasis**).'), tb=[
+        dict(h='Das Auge', bild=dict(n='auge-pupille', u='Der Parasympathikus zieht den Ringmuskel zusammen (**Miosis**), der Sympathikus den strahlenförmigen Muskel (**Mydriasis**).'), tb=[
             ['', 'Parasympathikus (M₃)', 'Sympathikus (α₁)'],
             ['Pupille', 'M. sphincter pupillae (ringförmig) kontrahiert → **Miosis**', 'M. dilatator pupillae (längs) kontrahiert → **Mydriasis**'],
             ['Linse', 'M. ciliaris kontrahiert → Zonulafasern locker → Linse rund → **Nahakkommodation**', 'M. ciliaris erschlafft → Zonulafasern gespannt → Linse flach → **Fernakkommodation**'],

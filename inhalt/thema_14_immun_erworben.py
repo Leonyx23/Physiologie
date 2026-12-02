@@ -1,11 +1,11 @@
 THEMA = dict(
-    id='immun-erworben', titel='Erworbenes Immunsystem: T-Zellen, B-Zellen und Antikörper', bereich='Blut und Immunsystem',
+    id='immun-erworben', titel='Erworbene Abwehr mit T-Zellen, B-Zellen und Antikörpern', bereich='Blut und Immunsystem',
     kurz='Rearrangement, MHC, Thymus, T-Helfer-, T-Killer- und regulatorische T-Zellen, B-Zellen, Antikörper, lymphatische Organe',
     lern=[
         dict(h='Lernen statt angeboren', li=[
-            'T- und B-Lymphozyten sind nicht von Geburt an „fertig“ – sie müssen erst lernen, was fremd ist',
+            'T- und B-Lymphozyten sind nicht von Geburt an „fertig“; sie müssen erst lernen, was fremd ist',
             'T-Zellen: **CD4⁺ = Helferzellen**, **CD8⁺ = Killerzellen** (CD = cluster of differentiation, Oberflächenproteine, sichtbar mit Durchflusszytometrie)',
-            'Im Skript steht an dieser Stelle „Das angeborene (spezifische) Immunsystem“ – gemeint ist das **erworbene**',
+            'Im Skript steht an dieser Stelle „Das angeborene (spezifische) Immunsystem“; gemeint ist das **erworbene**',
         ], q=[('IM', 16)]),
         dict(h='Rearrangement', li=[
             'Ein T- oder B-Zell-Rezeptor besteht aus mehreren Untereinheiten; für jede gibt es viele Genabschnitte',
@@ -20,12 +20,12 @@ THEMA = dict(
             ['Bindet', '**T-Killerzelle**', '**T-Helferzelle**'],
         ], li=['MHC (major histocompatibility complex) = HLA (human leukocyte antigen): Grund für **Abstoßungsreaktionen** nach Transplantation (Übereinstimmung nie 100 % → dauerhaft Immunsuppressiva)'],
              m='An MHC II binden T-Helferzellen, an MHC I T-Killerzellen.', q=[('IM', '18–19')]),
-        dict(h='Der Thymus – Schule der T-Zellen', li=[
+        dict(h='Der Thymus als Schule der T-Zellen', li=[
             'Primär lymphatisches Organ hinter dem Brustbein, vor dem Herzbeutel; beim Neugeborenen voll entwickelt, ab dem 1. Lebensjahr, verstärkt ab der Pubertät Umbau in Fett (**Involution**)',
             'Bei **Myasthenia gravis** präsentieren Thymuszellen das auslösende Antigen; die Thymusentfernung bessert die Krankheit',
         ], fl=dict(s=[['T-Vorläufer aus dem Knochenmark'], ['Rearrangement des T-Zell-Rezeptors'],
                       ['Positive Selektion', 'wer nicht an MHC binden kann, stirbt'],
-                      ['Negative Selektion', 'Thymusepithel und dendritische Zellen zeigen körpereigene Proteine – wer stark bindet, stirbt'],
+                      ['Negative Selektion', 'Thymusepithel und dendritische Zellen zeigen körpereigene Proteine; wer stark bindet, stirbt'],
                       ['Selbst-tolerante T-Zellen gehen ins Blut', 'schwach selbst-reaktive werden regulatorische T-Zellen']]),
              q=[('IM', '20–22')]),
         dict(h='Die T-Zell-Typen', tb=[
@@ -43,7 +43,7 @@ THEMA = dict(
                ['Tempo', 'langsamer', 'schneller'],
                ['Ergebnis', 'stark bindende Antikörper, **Gedächtniszellen**', 'schwächere Antikörper, keine Gedächtniszellen']],
              q=[('IM', '23–24')]),
-        dict(h='Antikörper', bild=dict(n='antikoerper', u='Antikörper in Y-Form: 2 schwere und 2 leichte Ketten. Die beiden **Fab**-Arme binden das Antigen, der **Fc**-Teil dockt an.'), li=[
+        dict(h='Antikörper', bild=dict(n='antikoerper', u='Ein Antikörper besteht aus 2 schweren und 2 leichten Ketten. Die beiden **Fab**-Arme binden das Antigen, der **Fc**-Teil dockt an.'), li=[
             'Form eines **Y**: 2 schwere und 2 leichte Ketten; **Fab** (2×) bindet das Antigen, **Fc** dockt an Immunzellen oder C1 an',
             '**Passive Impfung:** fertige Antikörper werden gegeben · **aktive Impfung:** Gedächtniszellen bilden sie selbst',
         ], tb=[['Typ', 'Form', 'Besonderheit'],
@@ -51,7 +51,7 @@ THEMA = dict(
                ['IgE', 'Monomer', 'Allergie (Mastzellen)'], ['IgG', 'Monomer', 'Plazenta-gängig, von Gedächtniszellen, lange haltbar'],
                ['IgA', 'Dimer', 'Schleimhäute'], ['IgD', '–', 'Entwicklung der B-Zellen']],
              m='Merkhilfe für die 5 Typen: **MEGAD**.', q=[('IM', '25–26')]),
-        dict(h='Antikörperprofile', bild=dict(n='antikoerper-verlauf', u='Antikörper nach Erst- und Zweitkontakt: **IgM** kommt zuerst (frische Infektion), **IgG** später und bleibt. Beim zweiten Kontakt steigt IgG schnell und sehr hoch (Gedächtniszellen).'), tc=[['Situation', 'IgM', 'IgG'], ['frische Infektion', 'hoch', 'keins'], ['ältere Erstinfektion', 'niedrig', 'hoch'],
+        dict(h='Antikörperprofile', bild=dict(n='antikoerper-verlauf', u='Beim Erstkontakt kommt **IgM** zuerst (frische Infektion), **IgG** später und bleibt. Beim zweiten Kontakt steigt IgG schnell und sehr hoch (Gedächtniszellen).'), tc=[['Situation', 'IgM', 'IgG'], ['frische Infektion', 'hoch', 'keins'], ['ältere Erstinfektion', 'niedrig', 'hoch'],
                                         ['frische Reinfektion', 'mittelhoch', 'schnell, sehr hoch'], ['ältere Reinfektion', 'keins', 'sehr hoch']],
              li=['**Drei Wirkungen:** 1. Neutralisation und Agglutination · 2. Opsonierung (Fc an Fcγ-Rezeptoren) · 3. Komplementaktivierung (klassischer Weg)'],
              q=[('IM', 27)]),

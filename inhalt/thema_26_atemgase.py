@@ -28,17 +28,17 @@ THEMA = dict(
                  'O₂ und 20 % des CO₂ binden am **zweiwertigen Eisen (Fe²⁺)** der Hämgruppe'],
              q=[('AG', '3, 5, 7–8')]),
         dict(h='Kohlenmonoxid-Vergiftung', li=[
-            'CO entsteht bei Verbrennung mit wenig O₂ und bindet an dasselbe Fe²⁺ – mit **300-mal höherer Affinität** als O₂',
+            'CO entsteht bei Verbrennung mit wenig O₂ und bindet an dasselbe Fe²⁺, mit **300-mal höherer Affinität** als O₂',
             'Schon **0,1 % CO** in der Atemluft besetzt etwa die Hälfte des Hämoglobins',
         ], tc=[['CO-Hb-Anteil', 'Bedeutung'], ['0,4–1,6 %', 'normal'], ['3–10 %', 'bei Rauchern noch normal'], ['ab ca. 15 %', 'Atemnot bei Anstrengung'],
                ['höher', 'Schwindel, Kopfschmerz, Verwirrtheit, Krampfanfälle, Bewusstlosigkeit'], ['über 50 %', 'akute Lebensgefahr']],
-             m='Niemals einen Kohlegrill in geschlossenen Räumen betreiben – CO riecht man nicht. Bei Hausbränden sterben die meisten an CO, nicht an der Hitze.',
+             m='Niemals einen Kohlegrill in geschlossenen Räumen betreiben: CO riecht man nicht. Bei Hausbränden sterben die meisten an CO, nicht an der Hitze.',
              q=[('AG', '5–6')]),
-        dict(h='Die Sauerstoffbindungskurve', bild=dict(n='o2-bindungskurve', u='S-förmige O₂-Bindungskurve (schwarz) mit **Rechtsverschiebung** (rot, z. B. Azidose, CO₂↑, Wärme, 2,3-DPG↑) und **Linksverschiebung** (blau). P50 = pO₂ bei 50 % Sättigung.'), li=[
+        dict(h='Die Sauerstoffbindungskurve', bild=dict(n='o2-bindungskurve', u='S-förmige O₂-Bindungskurve mit **Rechtsverschiebung** (z. B. Azidose, CO₂↑, Wärme, 2,3-DPG↑) und **Linksverschiebung**. P50 = pO₂ bei 50 % Sättigung.'), li=[
             '**Sauerstoffsättigung (SpO₂)** = Anteil der Hb-Moleküle (in %), die O₂ tragen',
             'Trägt man SpO₂ gegen pO₂ auf, entsteht eine **S-förmige (sigmoidale)** Kurve',
             '**Positive Kooperativität:** jedes gebundene O₂ verändert die Form des Hb und erleichtert die Bindung des nächsten',
-            'Steiler Anstieg zwischen etwa 20 und 60 % Sättigung, **Plateau ab ca. 90 %** (bei etwa 60 mmHg) – weitere O₂-Gabe bringt dort kaum noch etwas',
+            'Steiler Anstieg zwischen etwa 20 und 60 % Sättigung, **Plateau ab ca. 90 %** (bei etwa 60 mmHg); weitere O₂-Gabe bringt dort kaum noch etwas',
         ], tc=[['pO₂ (mmHg)', 'Sättigung normal (ca.)'], ['27', '50 %'], ['40', '75 %'], ['60', '90 %'], ['100', '97 %']],
              q=[('AG', '8–9, 12')]),
         dict(h='Bohr-Effekt und Haldane-Effekt', tb=[
@@ -47,11 +47,11 @@ THEMA = dict(
             ['Wo', 'im **Gewebe** (z. B. arbeitender Oberschenkel)', 'in der **Lunge**'],
             ['Folge', 'O₂ wird leichter abgegeben → mehr O₂ für den Muskel; Kurve nach **rechts**', 'CO₂ wird leichter abgegeben → je mehr O₂ aufgenommen wird, desto mehr CO₂ geht raus'],
         ], li=['Bohr (1904; Vater von Niels Bohr): H⁺/CO₂ an Aminosäuren stabilisieren die **T-Form** des Hb mit geringer Affinität (statt der R-Form)',
-               '**2,3-DPG** aus einem Seitenweg der Glykolyse senkt die Affinität im Erythrozyten zusätzlich – gereinigtes Hb bindet O₂ stärker'],
+               '**2,3-DPG** aus einem Seitenweg der Glykolyse senkt die Affinität im Erythrozyten zusätzlich; gereinigtes Hb bindet O₂ stärker'],
              q=[('AG', '9–12')]),
         dict(h='Rechts- und Linksverschiebung', tb=[
             ['', 'Linksverschiebung', 'Rechtsverschiebung'],
-            ['Affinität', 'erhöht – O₂ wird festgehalten', 'erniedrigt – O₂ wird leichter abgegeben'],
+            ['Affinität', 'erhöht: O₂ wird festgehalten', 'erniedrigt: O₂ wird leichter abgegeben'],
             ['Ursachen', 'akute Alkalose, niedriger pCO₂, niedrige Temperatur, wenig 2,3-DPG, CO-Hämoglobin, Met-Hämoglobin', 'akute Azidose, hoher pCO₂, hohe Temperatur, viel 2,3-DPG'],
         ], m='Mit aktivem Bohr-Effekt braucht es für 90 % Sättigung etwa **75 mmHg** statt 60 mmHg (aus der Kurve abgelesen).',
              q=[('AG', 12)]),

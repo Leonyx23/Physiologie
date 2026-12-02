@@ -1,8 +1,8 @@
 THEMA = dict(
     id='vns-medikamente', titel='Medikamente am vegetativen Nervensystem', bereich='Vegetatives Nervensystem',
-    kurz='Adrenalin, Betablocker, β₂-Mimetika, Cholinesterasehemmer, Atropin, Kampfstoffe – und Fallbeispiele',
+    kurz='Adrenalin, Betablocker, β₂-Mimetika, Cholinesterasehemmer, Atropin, Kampfstoffe und Fallbeispiele',
     lern=[
-        dict(h='Medikamente an den Adrenozeptoren', bild=dict(n='agonist-antagonist', u='Prinzip der Medikamente am vegetativen Nervensystem: **Agonisten** lösen am Rezeptor dasselbe Signal aus wie der Transmitter, **Antagonisten** (Blocker) besetzen ihn, ohne ein Signal auszulösen.'), tb=[
+        dict(h='Medikamente an den Adrenozeptoren', bild=dict(n='agonist-antagonist', u='**Agonisten** lösen am Rezeptor dasselbe Signal aus wie der Transmitter. **Antagonisten** (Blocker) besetzen ihn, ohne ein Signal auszulösen.'), tb=[
             ['Wirkstoff', 'Mechanismus', 'Einsatz'],
             ['Adrenalin', 'β₂ > β₁ > α₁', 'Reanimation, anaphylaktischer Schock'],
             ['Noradrenalin', 'α₁ > β₁ > β₂', 'septischer Schock'],
@@ -34,14 +34,14 @@ THEMA = dict(
             ['Lunge', 'Bronchokonstriktion', 'Bronchien weit'],
             ['Darm, Blase', 'Krämpfe, Einstuhlen, Einnässen', 'Atonie, Harnverhalt'],
             ['Muskeln, ZNS', 'Krämpfe, Zwerchfelllähmung', 'erst Erregung, dann Bewusstlosigkeit'],
-        ], li=['Organophosphate hemmen die Cholinesterase **irreversibel** – international geächtete Kampfstoffe'], q=[('HK', '37–38')]),
+        ], li=['Organophosphate hemmen die Cholinesterase **irreversibel** (international geächtete Kampfstoffe)'], q=[('HK', '37–38')]),
         dict(h='Fallbeispiele: Was würdest du tun?', tb=[
             ['Problem', 'Sympathikus …', 'Parasympathikus …'],
             ['Bradykardie', 'steigern über β₁ (Adrenalin)', 'senken über M₂ (Atropin)'],
             ['Tachykardie', 'senken: β₁ blockieren (Betablocker)', 'steigern über M₂'],
             ['Bronchospasmus', 'steigern über β₂ (Adrenalin, β₂-Spray)', 'senken über M₃ (Atropin; als Spray, z. B. Ipratropium, damit es nur lokal wirkt)'],
             ['Glaukom', 'hemmen (Betablocker-Augentropfen)', 'steigern (Pilocarpin: enge Pupille, lockere Zonulafasern, besserer Abfluss)'],
-        ], m='**Anaphylaxie:** Histamin → Bronchospasmus, Blutdruckabfall, Juckreiz, Bauchkrämpfe. Antihistaminika reichen bei schweren Verläufen nicht – dann **Adrenalin**.',
+        ], m='**Anaphylaxie:** Histamin → Bronchospasmus, Blutdruckabfall, Juckreiz, Bauchkrämpfe. Antihistaminika reichen bei schweren Verläufen nicht; dann ist **Adrenalin** nötig.',
              q=[('HK', '39–40')]),
     ],
 )

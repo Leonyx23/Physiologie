@@ -1,5 +1,5 @@
 THEMA = dict(
-    id='blut', titel='Blut: Zusammensetzung und Blutzellen', bereich='Blut und Immunsystem',
+    id='blut', titel='Blut und Blutzellen', bereich='Blut und Immunsystem',
     kurz='Aufgaben, Blutvolumen, Hämatokrit, Plasma, Erythrozyten, Thrombozyten, Leukozyten, Blutbildung',
     lern=[
         dict(h='Aufgaben des Blutes', tb=[
@@ -11,7 +11,7 @@ THEMA = dict(
             ['Wärme', 'Plasma als Wärmespeicher'],
             ['Flüssigkeitshaushalt', 'Plasmaproteine, Elektrolyte'],
         ], q=[('BL', 1)]),
-        dict(h='Zusammensetzung', bild=dict(n='blut-roehrchen', u='Blut im Röhrchen nach dem Zentrifugieren: Die schweren Zellen sinken nach unten. Der Anteil der Zellen am Gesamtvolumen ist der **Hämatokrit**.'), li=['**Blutvolumen:** ca. **70 ml/kg** Körpergewicht = 4,5–6 l'],
+        dict(h='Zusammensetzung', bild=dict(n='blut-roehrchen', u='Nach dem Zentrifugieren sinken die schweren Zellen im Röhrchen nach unten. Ihr Anteil am Gesamtvolumen ist der **Hämatokrit**.'), li=['**Blutvolumen:** ca. **70 ml/kg** Körpergewicht = 4,5–6 l'],
              ly=dict(s=[['Blutplasma (55 %)', 'Wasser 90 %, Plasmaproteine 8 % (Albumin 60 %, Globuline 40 %), Elektrolyte, Hormone, Nährstoffe 2 %'],
                         ['Blutzellen (45 %)', 'Erythrozyten 99 %, Leukozyten und Thrombozyten je unter 1 %']]),
              m=['**Hämatokrit** = Anteil der Blutzellen am Gesamtvolumen, normal ca. **42 %**',
@@ -23,18 +23,18 @@ THEMA = dict(
             ['mehr Erythrozyten (Polyglobulie)', '↑', 'chronischer O₂-Mangel: Herzfehler, Lungenerkrankung, Höhe'],
             ['mehr Plasma', '↓', 'Niereninsuffizienz'],
             ['weniger Plasma', '↑', 'Exsikkose, Durchfall, Erbrechen, starkes Schwitzen'],
-        ], li=['Leukozyten und Thrombozyten machen 10- bzw. 100-mal weniger Volumen aus – sie beeinflussen den Hk praktisch nicht'], q=[('BL', 4)]),
+        ], li=['Leukozyten und Thrombozyten machen 10- bzw. 100-mal weniger Volumen aus; sie beeinflussen den Hk praktisch nicht'], q=[('BL', 4)]),
         dict(h='Die Blutzellen', bild=dict(n='blutzellen', u='Die drei Blutzellarten ungefähr im Größenverhältnis; die Zahlen sind die Anzahl pro µl Blut. Erythrozyten sind kernlos und in der Mitte eingedellt (Seitenansicht).'), tb=[
             ['Zelle', 'Größe', 'Anzahl pro µl', 'Lebensdauer', 'Aufgabe'],
             ['**Erythrozyten** (rote Blutkörperchen)', '7,5 µm', '**4–5 Mio.**', '**120 Tage**', 'O₂-Transport mit Hämoglobin, auch CO₂ und pH; kernlos'],
             ['**Thrombozyten** (Blutplättchen)', '1–3 µm', '**150.000–300.000** (Skript Blut: bis 350.000)', '**8–10 Tage**', 'Gerinnung; kernlos, aus Megakaryozyten'],
             ['**Leukozyten** (weiße Blutkörperchen)', '6–10 µm', '**5.000–10.000**', 'unterschiedlich', 'Immunabwehr; können per **Diapedese** ins Gewebe wandern'],
-        ], m='Die Normwerte sind physiologisches Basiswissen – sie werden gern in der Razzia abgefragt.',
+        ], m='Die Normwerte sind physiologisches Basiswissen und werden gern in der Razzia abgefragt.',
              li=['Mehr als 10.000 Leukozyten/µl = **Leukozytose** (z. B. Entzündung)',
                  'Name: griech. leukos = weiß (weiße Schicht im Röhrchen); Granulozyten nach den Granula (lat. Körnchen)'],
              q=[('BL', '2–3'), ('GE', 2)]),
-        dict(h='Leukozyten im Blut – der Häufigkeit nach', bild=dict(n='leukozyten', u='Die 5 Leukozytenarten im Blut, von häufig nach selten – Merksatz **Never Let Monkeys Eat Bananas**.'), fl=dict(s=[['Neutrophile Granulozyten', '„Never“'], ['Lymphozyten', '„Let“'], ['Monozyten', '„Monkeys“'],
-                                                                      ['Eosinophile Granulozyten', '„Eat“ – Granula rot'], ['Basophile Granulozyten', '„Bananas“ – Granula blau']]),
+        dict(h='Leukozyten im Blut nach Häufigkeit', bild=dict(n='leukozyten', u='Die 5 Leukozytenarten im Blut, von häufig nach selten. Merksatz: **Never Let Monkeys Eat Bananas**.'), fl=dict(s=[['Neutrophile Granulozyten', '„Never“'], ['Lymphozyten', '„Let“'], ['Monozyten', '„Monkeys“'],
+                                                                      ['Eosinophile Granulozyten', '„Eat“: Granula rot'], ['Basophile Granulozyten', '„Bananas“: Granula blau']]),
              li=['**Nur im Gewebe:** Makrophagen (ausgewanderte Monozyten), dendritische Zellen, Mastzellen',
                  '**Monozyten** sind die größten Blutzellen (nicht die häufigsten!), mit nierenförmigem Kern'],
              q=[('IM', '6–7')]),

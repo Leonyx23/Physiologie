@@ -1,10 +1,10 @@
 THEMA = dict(
-    id='chemie', titel='Chemische Grundlagen: Ionen, pH und Proteine', bereich='Grundlagen',
+    id='chemie', titel='Ionen, pH-Wert und Proteine', bereich='Grundlagen',
     kurz='Atome und Bindungen, Elektrolyte, Mol, pH-Wert und Bicarbonatpuffer, Aminosäuren und Proteinstruktur',
     lern=[
         dict(h='Atome', li=[
             'Atome (griech. atomos = unteilbar) sind die Grundbausteine der Materie; nur eine Atomart = **chemisches Element**',
-            'Im Körper: 26 Elemente, v. a. Wasserstoff (63 %), Sauerstoff (26 %), Kohlenstoff (9 %) und Stickstoff (1 %) – gezählt nach der Zahl der Atome',
+            'Im Körper: 26 Elemente, v. a. Wasserstoff (63 %), Sauerstoff (26 %), Kohlenstoff (9 %) und Stickstoff (1 %), gezählt nach der Zahl der Atome',
             'Kern aus positiven **Protonen** und **Neutronen** (99,2 % der Masse); negative **Elektronen** auf bis zu 6 Schalen (je Schale bis 2n² Elektronen)',
         ], q=[('BL', 5)]),
         dict(h='Chemische Bindungen', tb=[
@@ -19,13 +19,13 @@ THEMA = dict(
                  '**Na⁺** hat die höchste Konzentration im Plasma → hauptverantwortlich für den **osmotischen Druck**'],
              q=[('BL', '6–7')]),
         dict(h='Das Mol', li=[
-            '**1 Mol** = 6,022 × 10²³ Teilchen (Avogadro) – so viele H-Atome wiegen 1 g',
+            '**1 Mol** = 6,022 × 10²³ Teilchen (Avogadro); so viele H-Atome wiegen 1 g',
             'Konzentrationen gibt man gern in mmol/l an, Mengen in g oder mg',
         ], m='Beispiel: 0,9 % NaCl = 9 g/l. NaCl wiegt 58,4 g/mol → 9 ÷ 58,4 = 0,154 mol/l = **154 mmol/l**.', q=[('BL', 7)]),
         dict(h='pH-Wert', bild=dict(n='ph-skala', u='pH-Skala mit Beispielen aus dem Skript. Blut liegt knapp über 7, ist also **leicht basisch**.'), m='**pH = −log₁₀ [H⁺]**',
              li=['Säuren geben Protonen (H⁺) ab, Basen nehmen sie auf (Brønsted)',
                  'Wasser pH 7,0; sauer unter 7, basisch (alkalisch) über 7',
-                 '−log₁₀ einfach gesagt: Stellen hinter dem Komma zählen – 0,0000001 → pH 7',
+                 '−log₁₀ einfach gesagt: Stellen hinter dem Komma zählen (0,0000001 → pH 7)',
                  '**Blut: 7,37–7,43**, also leicht basisch. Schon kleine Änderungen verändern die Form von Proteinen → Funktionsstörungen'],
              tc=[['Flüssigkeit', 'pH'], ['Magensäure', '1–2'], ['Urin', '5–7,5'], ['Speichel', '6,5–7,0'], ['Gelenkflüssigkeit', '7,4–7,8'], ['Pankreassekret', '7,5–8,8']],
              q=[('BL', '7–8')]),
@@ -35,7 +35,7 @@ THEMA = dict(
                  '**Carboanhydrase** im Erythrozyten beschleunigt CO₂ + H₂O → H₂CO₃',
                  'Die **Lunge** atmet CO₂ ab, die **Niere** scheidet H⁺ und Bicarbonat aus bzw. holt sie zurück'],
              q=[('BL', '8–9')]),
-        dict(h='Proteine', bild=dict(n='protein-struktur', u='Die vier Strukturebenen eines Proteins – von der Kette der Aminosäuren bis zu mehreren Untereinheiten (z. B. Hämoglobin).'), li=[
+        dict(h='Proteine', bild=dict(n='protein-struktur', u='Die vier Strukturebenen eines Proteins, von der Kette der Aminosäuren bis zu mehreren Untereinheiten (z. B. Hämoglobin).'), li=[
             'Griech. proteios = der Erste; Proteine sind die „Sprache der Biochemie“',
             ['Aufgaben', 'Bewegung (Aktin, Myosin)', 'Struktur (Kollagen, Tubulin)', 'Transport (Hämoglobin, Transferrin)', 'Membranproteine (Ionenkanäle, Na⁺/K⁺-Pumpe)',
              'Enzyme', 'Speicher (Ferritin speichert Eisen)', 'Abwehr (Antikörper)'],

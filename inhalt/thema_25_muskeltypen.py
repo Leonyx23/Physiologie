@@ -16,7 +16,7 @@ THEMA = dict(
             'Skelettmuskel: Ca²⁺ aus dem sarkoplasmatischen Retikulum, freigesetzt durch ein fortgeleitetes Aktionspotenzial, bindet an **Troponin**',
             'Glatter Muskel: Ca²⁺ strömt v. a. über **L-Typ-Calciumkanäle** in die Zelle und bindet an **Calmodulin**',
             'Die Kanäle öffnen sich durch vegetatives Nervensystem, Darmnervensystem, Hormone (z. B. Oxytocin an Gebärmutter und Brustdrüse), lokale Stoffe (z. B. Histamin an Gefäßen und Bronchien) oder Dehnung',
-            'Glatte Muskulatur hat keine feste Zugrichtung – sie „fällt in sich zusammen“',
+            'Glatte Muskulatur hat keine feste Zugrichtung; sie „fällt in sich zusammen“',
             'ATP braucht der Muskel für den **Querbrückenzyklus** und für die Calciumpumpe (**SERCA**)',
         ], m='**Calcium-Antagonisten** („-dipin“, z. B. Nifedipin, Amlodipin) blockieren die L-Typ-Kanäle der Gefäßmuskeln → weniger Kontraktion → der Blutdruck sinkt.',
              q=[('HK', '4–5')]),

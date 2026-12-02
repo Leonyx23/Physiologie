@@ -1,15 +1,15 @@
 THEMA = dict(
-    id='immunsystem', titel='Immunsystem: Barrieren, Zellen und angeborene Abwehr', bereich='Blut und Immunsystem',
+    id='immunsystem', titel='Barrieren und angeborene Abwehr', bereich='Blut und Immunsystem',
     kurz='Überblick, Barrieren, Mikrobiom, Immunzellen, Zytokine, Komplement, dendritische Zellen, Makrophagen, Neutrophile',
     lern=[
-        dict(h='Überblick', bild=dict(n='immun-ebenen', u='Drei Abwehrlinien: Barrieren und angeborene Abwehr fangen etwa **95 %** der Erreger ab, gegen den Rest lernt das erworbene Immunsystem.'), li=[
+        dict(h='Überblick', bild=dict(n='immun-ebenen', u='Barrieren und angeborene Abwehr fangen etwa **95 %** der Erreger ab. Gegen den Rest lernt das erworbene Immunsystem.'), li=[
             'Das Immunsystem unterscheidet **Selbst** (eigener Körper) und **Fremd** (Erreger)',
             'Fehler: Reaktion gegen Harmloses = **Allergie** (bis zum anaphylaktischen Schock); Reaktion gegen Eigenes = **Autoimmunität** (z. B. Typ-1-Diabetes, M. Basedow, M. Bechterew, rheumatoide Arthritis)',
         ], tb=[['Unterscheidung', 'Möglichkeiten'],
                ['Bestandteil', '**zellulär** (Leukozyten) oder **humoral** (Proteine im Plasma: Zytokine, Komplement, Antikörper)'],
                ['Ort', 'im **Blut** oder im **Gewebe** (Diapedese = Auswandern aus der Blutbahn)'],
                ['Herkunft', '**angeboren** (unspezifisch, schnell) oder **erworben** (spezifisch, langsam, mit Gedächtnis)']],
-             m='95 % der Erreger werden von Schleimhäuten, Mikroflora und angeborenem Immunsystem abgefangen. Das erworbene Immunsystem lernt gegen die übrigen 5 % – ohne es wären diese Infektionen tödlich.',
+             m='95 % der Erreger werden von Schleimhäuten, Mikroflora und angeborenem Immunsystem abgefangen. Das erworbene Immunsystem lernt gegen die übrigen 5 %. Ohne es wären diese Infektionen tödlich.',
              q=[('IM', '1, 4'), ('IM2', 1)]),
         dict(h='Barrieren', tb=[
             ['Organ', 'Mechanisch', 'Chemisch'],
@@ -50,25 +50,25 @@ THEMA = dict(
             ['C4b + C2a = C3-Konvertase', 'spaltet C3'], ['C3a lockt Makrophagen an', 'Chemotaxis'],
             ['C3b „würzt“ das Bakterium', 'Opsonierung → Phagozytose'], ['C3b → C5 → MAC', 'Membranangriffskomplex bohrt Poren → Zytolyse']]),
              tc=[['Aktivierungsweg', 'Auslöser'], ['klassisch', 'Antikörper + C1'], ['alternativ', 'C3 zerfällt spontan, C3b legt sich direkt auf das Bakterium'], ['Lektin-Weg', 'Zucker (Lektine) auf der Bakterienmembran']],
-             m='Nicht alle Zahlen auswendig lernen – wichtig sind **C3a** (Rekrutierung) und **C3b** (Opsonierung, MAC). Prinzip **Kaskade**: wenig C1, mehr C2/C4, noch mehr C3 → Verstärkung.',
+             m='Nicht alle Zahlen auswendig lernen; wichtig sind **C3a** (Rekrutierung) und **C3b** (Opsonierung, MAC). Prinzip **Kaskade**: wenig C1, mehr C2/C4, noch mehr C3 → Verstärkung.',
              q=[('IM', '8–10')]),
-        dict(h='Dendritische Zellen: PRR erkennen PAMPs', li=[
+        dict(h='Dendritische Zellen erkennen PAMPs mit PRR', li=[
             'Erreger tragen typische Molekülmuster (**PAMPs**, pathogen associated molecular patterns)',
             'Dendritische Zellen haben von Geburt an Rezeptoren dafür (**PRR**, pattern recognition receptor, z. B. **TLR5** erkennt Flagellin)',
-            'PRR richten sich gegen ganze Erregergruppen (unspezifisch) – im Gegensatz zu hochspezifischen Antikörpern',
+            'PRR richten sich gegen ganze Erregergruppen (unspezifisch), im Gegensatz zu hochspezifischen Antikörpern',
             'Die PRR-Ausstattung unterscheidet sich je nach Ort (Haut, Lunge, Darm)',
         ], fl=dict(s=[['PRR bindet PAMP', 'ca. 1000 Gene werden aktiviert'], ['Signal 1: Antigen auf MHC II', 'Erreger aufgenommen, zerstückelt, präsentiert'],
                       ['Signal 2: Ko-Stimulation', 'Rezeptoren für T-Helferzellen eingebaut'], ['Signal 3: Zytokine'], ['Wanderung in den Lymphknoten', 'zur passenden T-Helferzelle']]),
              m='Die dendritische Zelle ist der „Spion“, der Lymphknoten die „Geheimdienstzentrale“, die T-Helferzelle der „Geheimdienstchef“.',
              q=[('IM', '11–13')]),
-        dict(h='Makrophagen und Entzündung', bild=dict(n='phagozytose', u='Phagozytose durch einen Makrophagen: Erreger erkennen, umfließen, Lysosomen leeren ihre Enzyme hinein, der Erreger wird aufgelöst.'), li=[
+        dict(h='Makrophagen und Entzündung', bild=dict(n='phagozytose', u='Ein Makrophage erkennt den Erreger und umfließt ihn. Lysosomen leeren ihre Enzyme hinein, und der Erreger wird aufgelöst (Phagozytose).'), li=[
             'Makrophagen tragen ebenfalls PRR. Sie umfließen den Erreger (**Endozytose**), Lysosomen entleeren sich ins Bläschen → Erreger wird aufgelöst (**Phagozytose**)',
             'Sie setzen Zytokine frei, u. a. Chemokine, die weitere Entzündungszellen anlocken',
             'Die ersten vier Entzündungszeichen stammen von **Celsus** (um die Zeitenwende)',
         ], tc=[['Entzündungszeichen', 'Ursache'], ['Rubor (Rötung)', 'mehr Durchblutung'], ['Calor (Wärme)', 'mehr Durchblutung'],
                ['Tumor (Schwellung)', 'Gefäße durchlässiger, Flüssigkeit und Zellen treten aus'], ['Dolor (Schmerz)', 'Schmerzrezeptoren aktiviert'], ['Functio laesa', 'gestörte Funktion (von Galen ergänzt)']],
              q=[('IM', '13–14')]),
-        dict(h='Neutrophile Granulozyten – 4 Fähigkeiten', li=[
+        dict(h='Vier Fähigkeiten der neutrophilen Granulozyten', li=[
             '1. **Phagozytose**', '2. **Reaktive Sauerstoffspezies** (Radikale mit ungepaartem Elektron → oxidativer Stress, schädigen Membran und DNA)',
             '3. **Degranulation** (Exozytose zellschädlicher Stoffe)', '4. **NETose:** DNA-Netze außerhalb der Zelle fangen Bakterien',
             'Aktiviert durch **C5a, C3b** und aktiviertes Endothel',

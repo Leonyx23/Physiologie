@@ -4,14 +4,14 @@ THEMA = dict(
     lern=[
         dict(h='Ermüdung entsteht im Gehirn', fl=dict(s=[
             ['Muskel unter Anstrengung', 'es häufen sich H⁺, Laktat und extrazelluläres ATP'],
-            ['Sensoren an afferenten Nervenendigungen', 'ASIC (H⁺), TRPV1, P2X (ATP) – dicht unter den Faszien, nahe den Gefäßen'],
+            ['Sensoren an afferenten Nervenendigungen', 'ASIC (H⁺), TRPV1, P2X (ATP): dicht unter den Faszien, nahe den Gefäßen'],
             ['Weiterleitung', 'frequenzkodiert: mehr Metaboliten → mehr Aktionspotenziale → Rückenmark → Gehirn'],
             ['Empfindung im Gehirn', 'Ermüdung oder Schmerz']]),
              tc=[['H⁺', 'ATP', 'Laktat', 'Empfindung'],
                  ['erhöht', '–', '–', 'keine'], ['–', 'erhöht', '–', 'keine'], ['–', '–', 'erhöht', 'keine'],
                  ['mäßig erhöht', 'mäßig erhöht', 'mäßig erhöht', '**Ermüdung**'], ['hoch', 'hoch', 'hoch', '**Schmerz**']],
-             li=['**Nur die Kombination** der drei Metaboliten erzeugt eine Empfindung – einzeln erzeugen sie keinerlei Sinneseindruck',
-                 'Ermüdung ist eine **Schutzfunktion des ZNS**: würde man die Signale blockieren, könnte der Muskel weiterarbeiten – bis zu ernsthaften Schäden'],
+             li=['**Nur die Kombination** der drei Metaboliten erzeugt eine Empfindung; einzeln erzeugen sie keinerlei Sinneseindruck',
+                 'Ermüdung ist eine **Schutzfunktion des ZNS**: würde man die Signale blockieren, könnte der Muskel weiterarbeiten, bis zu ernsthaften Schäden'],
              q=[('MTG', '19–20')]),
         dict(h='Woher kommen die Protonen?', li=[
             'Aus der **ATP-Spaltung** bei den Querbrückenzyklen (ATP → ADP + Phosphat + H⁺)',
@@ -31,11 +31,11 @@ THEMA = dict(
             ['Entzündung (Tag 1–3)', 'Makrophagen und Neutrophile räumen ab, leichtes Ödem'],
             ['Mediatoren', 'K⁺, Bradykinin, Prostaglandin E₂ sensibilisieren Aδ- und C-Fasern'],
             ['Bewegung verstärkt den Schmerz', 'mechanische Reizung der sensibilisierten Nervenenden'],
-            ['Spontane Besserung', 'nach einigen Tagen – mit oder ohne Behandlung']]),
+            ['Spontane Besserung', 'nach einigen Tagen, mit oder ohne Behandlung']]),
              q=[('MTG', 20), ('MTG', 24)]),
         dict(h='Was hilft gegen Muskelkater?', li=[
             'Ausprobiert wurde vieles: Massage, Wärme, Kälte, Dehnen, Medikamente, Elektrolyte (Mg²⁺, Ca²⁺), Sport, Ultraschall, Aminosäuren (BCAA), Koffein, Antioxidantien, Arnika, Sauerkirschsaft …',
-            'Behandlungen haben nur **begrenzte Wirkung**; leichte Aktivität lindert vorübergehend – hört man auf, kommt der Schmerz zurück',
+            'Behandlungen haben nur **begrenzte Wirkung**; leichte Aktivität lindert vorübergehend; hört man auf, kommt der Schmerz zurück',
             '**Metaanalyse** (J Rehabil Med 2022, 59 Studien, 1367 Teilnehmende): in den **ersten 48 h** linderte **Wärme** (Wärmekissen) am besten, **nach 48 h** eher **Kälte**',
             'Laut Skript kann Wärme auch die **Kraftverluste** besser lindern als Eis; länger dauernde Wärme (Auflagen über Stunden) ist kurzen Eisanwendungen überlegen',
             'Kritik an den Studien: oft klein, schlecht verblindet, sehr unterschiedliche Verfahren',
@@ -43,7 +43,7 @@ THEMA = dict(
         dict(h='Wärme und Kälte im Vergleich', tb=[
             ['', 'Wärme', 'Kälte (Kryotherapie)'],
             ['Gefäße', 'Durchblutung ↑, Abfluss von Entzündungsmarkern', 'Vasokonstriktion, danach reaktive Hyperämie'],
-            ['Stoffwechsel', '↑ – mehr Energie für die Proteinsynthese, Erholung der Übersäuerung', '↓ – weniger Energiebedarf, weniger Sauerstoffradikale'],
+            ['Stoffwechsel', '↑ (mehr Energie für die Proteinsynthese, Erholung der Übersäuerung)', '↓ (weniger Energiebedarf, weniger Sauerstoffradikale)'],
             ['Nerven', 'Entspannung, Schmerzlinderung', 'langsamere Nervenleitung, neuronale Hemmung, Sympathikus aktiviert'],
             ['Gut für', 'Muskelkater, Verspannung', 'frische Verletzung: weniger Schwellung, Ödem, Schmerz und Schaden'],
         ], li=['20 min Kälte senken die Temperatur in 1 cm Tiefe um ca. 15 °C, in 3 cm um ca. 9 °C (Myrer)',
@@ -55,9 +55,9 @@ THEMA = dict(
             'Über **90 %** sind Überdehnungen bzw. Zerrungen, der Rest v. a. Prellungen',
             'Spitzenreiter: **M. rectus femoris, M. semitendinosus, M. gastrocnemius**',
             'Meist **exzentrischer** Mechanismus (Kraft von außen trifft einen angespannten Muskel); Risse meist nahe dem Übergang Muskel–Sehne',
-            '**Diagnostik:** Schmerz, Schwellung, Funktionsverlust, Hämatom, tastbare Lücke, Dehnen und Anspannen gegen Widerstand – keine schmerzhaften Untersuchungen (Einblutung); ggf. Ultraschall, MRT',
+            '**Diagnostik:** Schmerz, Schwellung, Funktionsverlust, Hämatom, tastbare Lücke, Dehnen und Anspannen gegen Widerstand; keine schmerzhaften Untersuchungen (Einblutung); ggf. Ultraschall, MRT',
         ], q=[('MTG', '25–26')]),
-        dict(h='PECH-Regel – warum sie wirkt', tb=[
+        dict(h='Warum die PECH-Regel wirkt', tb=[
             ['Maßnahme', 'Wirkung'],
             ['**P**ause', 'Ruhigstellung verhindert weitere Einblutung'],
             ['**E**is', 'Schmerzlinderung, Vasokonstriktion (kleineres Hämatom), Entzündungshemmung'],
@@ -65,7 +65,7 @@ THEMA = dict(
             ['**H**ochlagern', 'weniger Hämatom, weniger Ödem'],
         ], li=['Weitere Therapie: Physiotherapie, manuelle Therapie, Elektrotherapie, Ultraschall, Stoßwelle, Dehnung, Kinesiotaping, NSAR, Injektionen',
                'Kortison hemmt auch die Regeneration',
-               '**Zurück zum Sport**, wenn der Muskel so weit dehnbar ist wie auf der gesunden Seite und einfache Bewegungen nicht mehr wehtun – in den ersten Wochen ist die Gefahr eines erneuten Risses deutlich erhöht'],
+               '**Zurück zum Sport**, wenn der Muskel so weit dehnbar ist wie auf der gesunden Seite und einfache Bewegungen nicht mehr wehtun. In den ersten Wochen ist die Gefahr eines erneuten Risses deutlich erhöht'],
              q=[('MTG', '26–27')]),
     ],
 )

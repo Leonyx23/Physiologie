@@ -23,7 +23,7 @@ THEMA = dict(
              q=[('LP', 2), ('LP', 11)]),
         dict(h='Aufbau der Atemwege', li=[
             '**Tunica mucosa** (Schleimhaut): respiratorisches Flimmerepithel + Lamina propria',
-            '**Tunica fibromusculocartilaginea**: Bindegewebe, vegetativ innervierte glatte Muskulatur, Knorpel – Knorpel und Stützgewebe halten Trachea und Bronchien auch bei Unterdruck offen',
+            '**Tunica fibromusculocartilaginea**: Bindegewebe, vegetativ innervierte glatte Muskulatur, Knorpel; Knorpel und Stützgewebe halten Trachea und Bronchien auch bei Unterdruck offen',
             '**Tunica adventitia**: äußere Bindegewebsschicht',
             'Von der Trachea bis zu den Alveolen wird das Epithel immer niedriger; in den Alveolen ist es nur noch **einschichtig** (Luft-Blut-Schranke)',
         ], q=[('LP', '3–4')]),
@@ -61,7 +61,7 @@ THEMA = dict(
         dict(h='Compliance, Surfactant und Pleura', li=[
             '**Compliance** = Dehnbarkeit der Lunge = ΔV ÷ Δp, normal **0,13 l/cmH₂O** (pro 1 cmH₂O Druckanstieg 130 ml mehr Volumen)',
             'In Ruhe herrscht Gleichgewicht zwischen Lunge und Brustwand. Rückstellkraft der Lunge: ca. **30 %** elastische und kollagene Fasern, **70 %** Oberflächenspannung in den Alveolen',
-            '**Surfactant** (aus **Typ-II-Pneumozyten**, phospholipidhaltig) senkt die Oberflächenspannung – trotzdem macht sie noch 70 % der Rückstellkraft aus',
+            '**Surfactant** (aus **Typ-II-Pneumozyten**, phospholipidhaltig) senkt die Oberflächenspannung; trotzdem macht sie noch 70 % der Rückstellkraft aus',
             'Im Pleuraspalt herrscht in Ruhe **Unterdruck** (Sog). Wird die Brustwand samt Pleura verletzt, strömt Luft ein → die Lunge kollabiert (**Pneumothorax**)',
         ], tc=[['Compliance', 'Ursachen'],
                ['erniedrigt (Lunge „steifer“)', 'Thoraxdeformität, schwere Kyphoskoliose, Rippenserienfraktur, Lungenfibrose, kollabierte Lunge'],
@@ -100,7 +100,7 @@ THEMA = dict(
              q=[('LP', '12–13')]),
         dict(h='Die Luft-Blut-Schranke', li=[
             'Alveolen v. a. aus **Typ-I-Pneumozyten**, umsponnen von einem dichten Kapillarnetz',
-            'Etwa **300 Millionen Alveolen**, Austauschfläche **70–100 m²** – etwa 50-mal die Hautoberfläche (ca. 2 m²)',
+            'Etwa **300 Millionen Alveolen**, Austauschfläche **70–100 m²**, etwa 50-mal die Hautoberfläche von ca. 2 m²',
             'Trennwand zwischen Luft und Blut nur **0,2 µm** dick',
             'Kontaktzeit ca. **0,75 s**; schon nach **0,25 s** sind die Partialdrücke von O₂ und CO₂ ausgeglichen → Reserve für Belastung',
         ], ly=dict(s=[['Alveolarluft'], ['Flüssigkeitsfilm mit Surfactant'], ['Typ-I-Pneumozyt'], ['gemeinsame Basalmembran'], ['Kapillarendothel'], ['Blut']]),

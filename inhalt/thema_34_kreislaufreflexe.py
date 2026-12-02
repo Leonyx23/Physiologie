@@ -14,7 +14,7 @@ THEMA = dict(
             ['4. Efferenzen', 'Parasympathikus (Vagus, ACh an M₂) und Sympathikus'],
             ['5. Effektoren', 'Herz, Arteriolen, Nebennierenmark'],
         ], li=['Fällt der Druck, steigen **innerhalb von 2 Herzschlägen** Herzfrequenz, Kontraktilität und TPR'],
-             m='Ein akuter Blutdruckabfall führt zu einem Anstieg – ein akuter Anstieg zu einem Abfall.',
+             m='Ein akuter Blutdruckabfall führt zu einem Anstieg, ein akuter Anstieg zu einem Abfall.',
              q=[('HK', '18–19')]),
         dict(h='Bainbridge-Reflex', fl=dict(s=[['Mehr Blutvolumen', 'mehr venöser Rückstrom'], ['Rechter Vorhof wird gedehnt', 'Dehnungsrezeptoren'],
                                               ['Afferenzen im N. vagus', 'zum Kreislaufzentrum'], ['Sympathikus ↑ / Parasympathikus ↓ am Sinusknoten'], ['Herzfrequenz steigt']]),
@@ -28,7 +28,7 @@ THEMA = dict(
             ['Chemorezeptoren', 'Aortenbogen, Karotisgabel (N. vagus)', 'pO₂, pCO₂, pH', 'Atem- und Kreislaufzentrum'],
         ], m='**Henry-Gauer-Reflex:** schlechte Füllung des rechten Herzens (Volumenmangel) → mehr **ADH** aus der Hypophyse → die Niere spart Wasser.',
              q=[('EX5', 14)]),
-        dict(h='Langfristig: Hormone', tb=[
+        dict(h='Langfristige Regelung über Hormone', tb=[
             ['System', 'Wirkung', 'Mehr dazu'],
             ['RAAS', 'Angiotensin II verengt Gefäße, Aldosteron hält Na⁺ und Wasser zurück → Volumen und Druck steigen', 'Lernseite „RAAS, ADH und Calciumhaushalt“'],
             ['ADH', 'Wasserrückresorption im Sammelrohr, Vasokonstriktion', 'ebenda'],

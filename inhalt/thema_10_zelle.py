@@ -5,18 +5,18 @@ THEMA = dict(
         dict(h='Was ist Physiologie?', li=[
             '**Physiologie** (griech. physis = Natur, logos = Lehre) befasst sich mit der **Funktion** des Körpers',
             '**Anatomie** (ana = auseinander, temnein = schneiden) untersucht den **Aufbau**',
-            'Grundlagenfächer: **Biochemie** (Chemie des Kohlenstoffs) und **Physik** – beide arbeiten mit Modellen (z. B. Atommodell nach Bohr)',
+            'Grundlagenfächer: **Biochemie** (Chemie des Kohlenstoffs) und **Physik**; beide arbeiten mit Modellen (z. B. Atommodell nach Bohr)',
         ], tc=[['Ebene', 'Was man betrachtet', 'Fach'], ['1', 'was wir sehen', 'Anatomie'], ['2', 'Lichtmikroskop: Zellen', 'Anatomie'],
                ['3', 'Elektronenmikroskop: Zellorganellen', 'Physiologie'], ['4', 'Stoffe und ihre Wechselwirkung', 'Physiologie (Biochemie)'], ['5', 'Aufbau der Stoffe, Kräfte', 'Physiologie (Physik)']],
              q=[('GL', 1)]),
         dict(h='Organsysteme und Grundgewebe', li=[
             'Die Physiologie fasst Organe zu **Organsystemen** zusammen: Nerven-, Atmungs-, Herz-Kreislauf-, Immun-, Verdauungs-, Ausscheidungssystem, Bewegungs- und Fortpflanzungsapparat',
-            ['**4 Grundgewebe:**', '**Epithelgewebe** – kleidet Organe aus (Schleimhäute von Lunge und Magen-Darm, Haut)', '**Binde-, Fett- und Knochengewebe**',
-             '**Muskelgewebe** – Skelett-, Herz- und glatte Muskulatur', '**Nervengewebe**'],
+            ['**4 Grundgewebe:**', '**Epithelgewebe:** kleidet Organe aus (Schleimhäute von Lunge und Magen-Darm, Haut)', '**Binde-, Fett- und Knochengewebe**',
+             '**Muskelgewebe:** Skelett-, Herz- und glatte Muskulatur', '**Nervengewebe**'],
             'Beispiel Pankreas: kreisförmig angeordnete Drüsenzellen geben Verdauungssaft in den Darm ab (**exokrin**); die Langerhans-Inseln geben Insulin und Glukagon ins Blut (**endokrin**)',
         ], q=[('GL', 1)]),
         dict(h='Die Zelle in Zahlen', tc=[['Zelle', 'Größe'], ['typische Zelle', '10–20 µm'], ['Erythrozyt', '7,5 µm'], ['Lymphozyt', '6–8 µm'], ['Eizelle', '100–200 µm'], ['Axon', 'bis 1 m']],
-             li=['Ein 70-kg-Mann hat etwa **30 Billionen Körperzellen** und etwa **39 Billionen Bakterien** (v. a. im Darm) – die Bakterien wiegen nur ca. 0,2 kg',
+             li=['Ein 70-kg-Mann hat etwa **30 Billionen Körperzellen** und etwa **39 Billionen Bakterien** (v. a. im Darm); die Bakterien wiegen nur ca. 0,2 kg',
                  'Bakterien (**Prokaryonten**, ohne Zellkern) teilen sich in zwei neue Bakterien; menschliche Zellen (**Eukaryonten**) teilen sich, bleiben aber Teil desselben Organismus'],
              q=[('GL', 2)]),
         dict(h='Die Zellorganellen', bild=dict(n='zelle-organellen', u='Schema einer menschlichen Zelle mit den wichtigsten Organellen (nicht maßstabsgetreu).'), tb=[
@@ -30,15 +30,15 @@ THEMA = dict(
             ['Mitochondrien', '„Kraftwerk“: Atmungskette, ATP; 2 Membranen, innere stark gefaltet; eigene DNA (immer von der Mutter)'],
             ['Zytoskelett', 'Mikrofilamente und Mikrotubuli: Stabilität, Transport'],
             ['Zilien', 'z. B. Atemwegsepithel: transportieren Schadstoffe aus der Lunge'],
-        ], m='**Endosymbiontentheorie:** Mitochondrien waren einmal eigenständige Bakterien, die von einer Wirtszelle aufgenommen wurden – daher die doppelte Membran und die eigene DNA.',
+        ], m='**Endosymbiontentheorie:** Mitochondrien waren einmal eigenständige Bakterien, die von einer Wirtszelle aufgenommen wurden. Daher stammen die doppelte Membran und die eigene DNA.',
              q=[('GL', '2–3')]),
-        dict(h='Die Zellmembran', bild=dict(n='membran', u='Zellmembran als **Lipiddoppelschicht**: Köpfe zum Wasser (außen und innen), Schwänze nach innen. Dazwischen Proteine, außen Zuckerketten (Glykokalyx).'), li=[
+        dict(h='Die Zellmembran', bild=dict(n='membran', u='Die Zellmembran ist eine **Lipiddoppelschicht**. Die Köpfe zeigen zum Wasser (außen und innen), die Schwänze nach innen. Dazwischen sitzen Proteine, außen Zuckerketten (Glykokalyx).'), li=[
             'Doppelschicht aus **Phospholipiden** (Flüssig-Mosaik-Modell): hydrophile Köpfe nach außen und innen zum Wasser, hydrophobe Schwänze nach innen',
             'Außen Zuckerketten (**Glykokalyx**), z. B. als Rezeptoren',
             'Dazwischen **Transmembranproteine**, z. B. Kanäle für Ionen, Glukose, Laktat',
-            'Schützt vor mechanischer und chemischer Schädigung – nicht vor radioaktiver Strahlung',
+            'Schützt vor mechanischer und chemischer Schädigung, nicht vor radioaktiver Strahlung',
         ], q=[('GL', 4)]),
-        dict(h='Transport durch die Membran', bild=dict(n='membrantransport', u='Wege durch die Membran (oben außen, unten innen): Diffusion und Kanäle kommen ohne Energie aus, die **Na⁺/K⁺-Pumpe** und Bläschen brauchen ATP.'), tb=[
+        dict(h='Transport durch die Membran', bild=dict(n='membrantransport', u='Oben ist außen, unten innen. Diffusion und Kanäle kommen ohne Energie aus; die **Na⁺/K⁺-Pumpe** und der Transport in Bläschen brauchen ATP.'), tb=[
             ['Art', 'Was passiert', 'Energie'],
             ['Diffusion', 'Teilchen wandern entlang des Konzentrationsgefälles, bis die Konzentration ausgeglichen ist', 'nein'],
             ['Osmose', 'Wasser fließt durch eine **semipermeable** Membran zur höheren Teilchenkonzentration', 'nein'],
@@ -51,7 +51,7 @@ THEMA = dict(
         dict(h='Proteinsynthese', fl=dict(s=[['Transkriptionsfaktoren aktiviert'], ['Transkription', 'DNA → mRNA im Zellkern'], ['mRNA verlässt den Kern', 'über Kernporen'],
                                              ['Translation', 'am Ribosom werden die Aminosäuren in der kodierten Reihenfolge verknüpft'], ['Golgi-Apparat', 'Form, Verpackung']]),
              q=[('GL', '3, 5')]),
-        dict(h='Zelltod: Apoptose und Nekrose', tb=[
+        dict(h='Zelltod durch Apoptose oder Nekrose', tb=[
             ['', 'Apoptose', 'Nekrose'],
             ['Was', '**programmierter** Zelltod, vom Körper kontrolliert', 'Zerstörung **von außen**'],
             ['Auslöser', 'fehlendes Überlebenssignal (Hormone, Wachstumsfaktoren) oder Todessignal anderer Zellen', 'Hitze, Kälte, Strahlung, Säuren, Laugen, Infektionen'],
@@ -61,13 +61,13 @@ THEMA = dict(
         dict(h='Lebensdauer und Regeneration', tc=[['Zellen', 'Lebensdauer (laut Zusammenfassung)'], ['Erythrozyten', '120 Tage'], ['Thrombozyten', '8–10 Tage'], ['Darmzellen', '30–35 Stunden'], ['Herzmuskelzellen', 'ein Leben lang']],
              li=['Ausgereifte **Muskel- und Nervenzellen** teilen sich nicht mehr (bleiben in der Interphase) → nach Herzinfarkt oder Schlaganfall entsteht eine **Narbe**',
                  'Muskelgewebe kann aber aus unreifen **Muskelstammzellen** ersetzt werden',
-                 'Die **Leber** regeneriert sich sogar nach Entfernung von bis zu ¾ (Wachstumsfaktoren) – Sage von Prometheus',
+                 'Die **Leber** regeneriert sich sogar nach Entfernung von bis zu ¾ (Wachstumsfaktoren); vgl. die Sage von Prometheus',
                  'Für Leberzellen nennt deine Zusammenfassung 10–15 Tage; Lehrbücher geben eher Monate bis über ein Jahr an'],
              q=[('GL', '6–7'), ('BL', '2–3')]),
-        dict(h='Zellzyklus und Mitose', bild=dict(n='mitose', u='Die vier Phasen der Mitose – am Ende stehen **2 identische Tochterzellen**.'), fl=dict(s=[
+        dict(h='Zellzyklus und Mitose', bild=dict(n='mitose', u='Die vier Phasen der Mitose. Am Ende stehen **2 identische Tochterzellen**.'), fl=dict(s=[
             ['G1-Phase', 'Zelle wächst, Organellen vermehren sich, Proteine werden gebildet'],
             ['S-Phase', 'DNA wird verdoppelt (Polymerase kopiert jeden Strang)'],
-            ['G2-Phase', 'Kontrolle der Kopie – bei Fehlern Apoptose'],
+            ['G2-Phase', 'Kontrolle der Kopie, bei Fehlern Apoptose'],
             ['Prophase', 'DNA kondensiert zu Chromosomen, Kernmembran löst sich auf, Spindelfasern'],
             ['Metaphase', 'Chromosomen in der Äquatorialebene'],
             ['Anaphase', 'Chromatiden werden zu den Polen gezogen („ana“ = auseinander)'],

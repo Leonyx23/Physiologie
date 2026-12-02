@@ -5,7 +5,7 @@ THEMA = dict(
         dict(h='Warum der Sprinter nicht so lange und der Marathonläufer nicht so schnell läuft', li=[
             'Hohe Intensität geht nur kurz, hohe Ausdauer nur bei geringerer Intensität',
             'Bei hoher Intensität begrenzen **Glykogenspeicher** und **O₂-Angebot** (anaerobe Glykolyse nur kurz möglich)',
-            'Bei Ausdauerleistung werden **Fette** verbrannt – das braucht viel O₂, also muss die Intensität sinken',
+            'Bei Ausdauerleistung werden **Fette** verbrannt; das braucht viel O₂, also muss die Intensität sinken',
         ], tb=[['Disziplin', 'Woher die Energie kommt'],
                ['100 m (Weltrekord 9,58 s)', 'nur 5–6 s ATP, dann Kreatinphosphat, anaerobe und aerobe Glykolyse; es gewinnt, wer am wenigsten langsamer wird'],
                ['1000 m (131,96 s)', 'Mix aus aerober und anaerober Glykolyse'],
@@ -23,7 +23,7 @@ THEMA = dict(
             ['Lunge', 'Ventilation und Diffusion'], ['Herz und Kreislauf', 'Herzminutenvolumen (HMV)'], ['Muskel', 'Kapillarisierung, Mitochondrien, Transkriptionsfaktoren']]),
              li=['Die **V\'O₂max** gilt als Hauptkriterium der Ausdauerleistungsfähigkeit',
                  'Beim **trainierten** Breitensportler begrenzt vor allem das **HMV**: das Sportlerherz schafft unter Belastung fast 50 % mehr HMV',
-                 'Das **Schlagvolumen** erreicht bei etwa **50 % der V\'O₂max** ein Plateau – danach steigt das HMV nur noch über die Herzfrequenz',
+                 'Das **Schlagvolumen** erreicht bei etwa **50 % der V\'O₂max** ein Plateau; danach steigt das HMV nur noch über die Herzfrequenz',
                  'Der Muskel könnte 2–3-mal mehr Blut verarbeiten, als das Herz maximal liefert',
                  'Für Breitensportler sind **mitochondriale Verbesserungen** entscheidend für den Trainingsfortschritt'],
              q=[('MT1', 3)]),
@@ -72,13 +72,13 @@ THEMA = dict(
             ['Glykogenese', 'Glukose → Glykogen'], ['Glykogenolyse', 'Glykogen → Glukose'],
             ['Lipogenese', 'Glukose bzw. Fettsäuren → Fettspeicher'], ['Lipolyse', 'Fettspeicher → Energie'],
             ['Gluconeogenese', 'Aminosäuren (und Laktat) → Glukose, kostet Energie'],
-        ], li=['**Gehirn:** nur Glukose (und Ketonkörper) – Fettsäuren passieren die Blut-Hirn-Schranke nicht. Ein minimaler Glukosevorrat muss immer da sein, sonst droht Bewusstlosigkeit',
+        ], li=['**Gehirn:** nur Glukose (und Ketonkörper); Fettsäuren passieren die Blut-Hirn-Schranke nicht. Ein minimaler Glukosevorrat muss immer da sein, sonst droht Bewusstlosigkeit',
                '**Fasten:** Lipolyse; für den Glukosevorrat Glykogenolyse und Gluconeogenese aus Aminosäuren',
                '**Überschuss:** Glukose füllt die Glykogenspeicher, danach die Fettspeicher; überschüssige Aminosäuren gehen als Harnstoff in den Urin'],
              q=[('MT1', 10)]),
         dict(h='Atmungskette', li=[
             '**Oxidation** = ein Stoff (Elektronendonator, Reduktionsmittel) gibt Elektronen an Sauerstoff ab (Elektronenakzeptor, Oxidationsmittel). Der Donator wird oxidiert, O₂ wird reduziert, es entsteht Wasser',
-            'Ort: **innere Mitochondrienmembran** – viele Einstülpungen, viel Platz für die Komplexe („Kraftwerk der Zelle“)',
+            'Ort: **innere Mitochondrienmembran** mit vielen Einstülpungen, also viel Platz für die Komplexe („Kraftwerk der Zelle“)',
             'Elektronen aus NADH+H⁺ und FADH₂ (aus Glykolyse, β-Oxidation, Citratzyklus) wandern von Komplex zu Komplex (Elektronentransportkette) → Protonengradient → treibt die **ATP-Synthase** an („Turbine“: ADP + P → ATP)',
             'Ohne O₂ steht die Atmungskette still. Das Gehirn stirbt nach etwa **8 min** ohne O₂ irreversibel ab',
             '**Cyanid** blockiert die Atmungskette (Cytochrom) → „inneres Ersticken“ trotz Sauerstoff',
@@ -96,12 +96,12 @@ THEMA = dict(
         dict(h='Fettsäurestoffwechsel (β-Oxidation)', fl=dict(s=[
             ['Nahrungsfett → Fettsäuren + Glycerin'], ['Aktivierung im Zytoplasma', 'in Leber- und Muskelzellen'],
             ['Transport ins Mitochondrium', 'mit Hilfe von Carnitin'], ['β-Oxidation in 4 Schritten', 'liefert FADH₂ und NADH+H⁺'], ['Acetyl-CoA → Citratzyklus']]),
-             li=['Die β-Oxidation selbst bildet **kein ATP** – das entsteht erst in der Atmungskette'], q=[('MT1', 14)]),
+             li=['Die β-Oxidation selbst bildet **kein ATP**; das entsteht erst in der Atmungskette'], q=[('MT1', 14)]),
         dict(h='Anaerobe Energiegewinnung', tb=[
             ['Art', 'Reaktion', 'Merkmal'],
             ['Alaktazid', 'Myokinase: ADP + ADP → AMP + ATP · Kreatinkinase: Kreatinphosphat + ADP → Kreatin + ATP', 'sofort, aber kleiner ATP-Speicher (Organismus ca. 100 g)'],
             ['Laktazid (anaerobe Glykolyse)', 'Glukose → 2 Pyruvat → 2 **Laktat**', 'nur 2 ATP statt 32 je Glukose; überbrückt den Start, Erythrozyten (ohne Mitochondrien) leben davon'],
-        ], m='Die anaerobe Glykolyse führt zur Übersäuerung – aber nicht durch Milchsäure! Gebildet wird **Laktat**, das Anion der Milchsäure.',
+        ], m='Die anaerobe Glykolyse führt zur Übersäuerung, aber nicht durch Milchsäure! Gebildet wird **Laktat**, das Anion der Milchsäure.',
              li=['Bei O₂-Mangel staut sich NADH+H⁺ → Citratzyklus, β-Oxidation und Glykolyse werden gehemmt'], q=[('MT1', 15)]),
         dict(h='Laktatabbau im Cori-Zyklus', fl=dict(s=[
             ['Muskel bildet Laktat', 'anaerobe Glykolyse, gibt es ins Blut ab'],

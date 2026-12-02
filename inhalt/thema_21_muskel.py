@@ -1,8 +1,8 @@
 THEMA = dict(
-    id='muskel', titel='Muskel: Aufbau, Kontraktion und Kraft', bereich='Muskel',
+    id='muskel', titel='Aufbau, Kontraktion und Kraft des Muskels', bereich='Muskel',
     kurz='Sarkomer, Querbrückenzyklus, Fasertypen, motorische Einheit, Kraft-Längen- und Kraft-Geschwindigkeits-Relation',
     lern=[
-        dict(h='Das Sarkomer', bild=dict(n='sarkomer', u='Sarkomer im Längsschnitt: Aktin hängt an den Z-Streifen, Myosin liegt in der Mitte (A-Streifen). In der **H-Zone** gibt es nur Myosin, im **I-Streifen** nur Aktin. Bei der Kontraktion gleitet Aktin zur Mitte – H-Zone und I-Streifen werden schmaler, der A-Streifen bleibt gleich lang.'), li=[
+        dict(h='Das Sarkomer', bild=dict(n='sarkomer', u='Aktin hängt an den Z-Streifen, Myosin liegt in der Mitte (A-Streifen). In der **H-Zone** gibt es nur Myosin, im **I-Streifen** nur Aktin. Bei der Kontraktion gleitet Aktin zur Mitte: H-Zone und I-Streifen werden schmaler, der A-Streifen bleibt gleich lang.'), li=[
             'Unter dem Mikroskop zeigt der Skelettmuskel die **Querstreifung**: dunkle **A-Streifen** (anisotrop), helle **I-Streifen** (isotrop), darin schmale **Z-Streifen**',
             '**Sarkomer** = Abschnitt zwischen zwei Z-Streifen, Länge ca. **2–2,5 µm**, Durchmesser ca. 1 µm; bei einer Kontraktion verkürzt es sich um ca. **0,4 µm**',
             'Die Z-Scheiben sind der Ausgangspunkt für alle anderen Filamente',
@@ -25,7 +25,7 @@ THEMA = dict(
             'Das **Aktinfilament** ist eine Doppelhelix aus kugeligen Aktinmolekülen; dazwischen liegen Tropomyosin und Troponin',
             'Auslöser der Bindung: Anstieg des **Ca²⁺** in der Zelle und Bindung an **Troponin** (im glatten Muskel: Calmodulin)',
         ], m=['Entscheidend: unter ATP-Verbrauch spannt sich der Myosinkopf von **45° auf 90°** vor.',
-              'Die Myosin-Bindungsstelle am Aktin ist entweder mit Tropomyosin oder mit Myosin besetzt – „Myosin mit -myosin“.'],
+              'Die Myosin-Bindungsstelle am Aktin ist entweder mit Tropomyosin oder mit Myosin besetzt („Myosin mit -myosin“).'],
              q=[('MT2', 3)]),
         dict(h='Querbrückenzyklus', fl=dict(s=[
             ['Ca²⁺ wird frei', 'aus dem sarkoplasmatischen Retikulum, bindet an Troponin'],
@@ -34,7 +34,7 @@ THEMA = dict(
             ['Kraftschlag', 'Kopf geht in 45° zurück, Aktin und Myosin verschieben sich → Sarkomer verkürzt sich'],
             ['Lösen', 'ATP bindet am Myosinkopf → er gibt das Aktin frei'],
             ['Spannen', 'ATP-Spaltung spannt den Kopf wieder auf 90°']], loop=True),
-             li=['Ca²⁺ wird unter **Energieverbrauch** ins sarkoplasmatische Retikulum zurückgepumpt, Tropomyosin deckt das Aktin wieder ab – außer ein neues Aktionspotenzial setzt wieder Ca²⁺ frei',
+             li=['Ca²⁺ wird unter **Energieverbrauch** ins sarkoplasmatische Retikulum zurückgepumpt, Tropomyosin deckt das Aktin wieder ab, außer ein neues Aktionspotenzial setzt wieder Ca²⁺ frei',
                  'Ein Myosinkopf macht etwa **5 Kraftschläge pro Sekunde**; die Köpfe sind in unterschiedlichen Phasen',
                  ['**ATP verbrauchen:**', '1. das Spannen des Myosinkopfes', '2. das Zurückpumpen von Ca²⁺', '3. an der Endplatte die Wiederaufnahme von ACh']],
              m='**Totenstarre:** ohne ATP löst sich der Myosinkopf nicht mehr vom Aktin. Beginn nach 1–2 h an Lidern, Kaumuskeln (2–4 h) und kleinen Gelenken, dann Hals und weiter abwärts (Nysten-Regel), voll nach 6–12 h, löst sich nach 24–48 h.',
@@ -70,10 +70,10 @@ THEMA = dict(
         dict(h='Kraft-Längen-Relation', li=[
             'Bei einer Sarkomerlänge von etwa **2,8 µm** können die meisten Myosinköpfe an Aktin binden → höchste Kraft',
             'Kürzeres Sarkomer: die Filamente stoßen an, kein Platz für Bewegung · längeres Sarkomer: zu wenige Köpfe erreichen das Aktin',
-            'Dazu kommt die **passive Spannung** von Sehnen, Faszien und Bindegewebe – sie wird umso größer, je mehr der Muskel gedehnt wird',
+            'Dazu kommt die **passive Spannung** von Sehnen, Faszien und Bindegewebe; sie wird umso größer, je mehr der Muskel gedehnt wird',
         ], q=[('MT2', 13)]),
         dict(h='Kraft-Geschwindigkeits-Relation (Hill)', li=[
-            'Leistung **P = F · v** (Kraft mal Geschwindigkeit) – eine Übung geht mit hohem Gewicht oder schneller Bewegung',
+            'Leistung **P = F · v** (Kraft mal Geschwindigkeit): eine Übung geht mit hohem Gewicht oder schneller Bewegung',
             'Hill-Gleichung: **(F + a) · (v + b) = konstant** → je schneller, desto weniger Kraft',
             'Schnellkraft und Maximalkraft sind beide trainierbar, der inverse Zusammenhang bleibt',
         ], br=dict(s=[['exzentrisch (bremsend, Muskel wird gedehnt)', 90, '≈ 90 %'], ['isometrisch (keine Längenänderung)', 80, '≈ 80 %'],

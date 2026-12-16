@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 208">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="rot-v"/></marker></defs>
+<g id="af">
 <path d="M8 82H146M8 118H146" class="rot-s w2"/>
+</g>
+<g id="ef">
 <path d="M214 93H352M214 107H352" class="rot-s w2"/>
+</g>
 <circle cx="180" cy="100" r="36" class="akz"/>
 <circle cx="168" cy="90" r="9" class="rot"/>
 <circle cx="190" cy="88" r="9" class="rot"/>
@@ -9,18 +13,31 @@
 <circle cx="194" cy="110" r="9" class="rot"/>
 <line x1="40" y1="100" x2="100" y2="100" class="rot-s w2" marker-end="url(#a)"/>
 <line x1="250" y1="100" x2="300" y2="100" class="rot-s w1" marker-end="url(#a)"/>
+<g id="taf">
 <text x="77" y="30" text-anchor="middle" class="s f">Vas afferens weit</text>
 <text x="77" y="47" text-anchor="middle" class="k">durch PGE₂</text>
+</g>
+<g id="tef">
 <text x="283" y="30" text-anchor="middle" class="s f">Vas efferens eng</text>
 <text x="283" y="47" text-anchor="middle" class="k">durch Angiotensin II</text>
+</g>
+<g id="druck">
 <text x="180" y="56" text-anchor="middle" class="s f">Druck ↑</text>
+</g>
+<g id="gfr">
 <line x1="180" y1="136" x2="180" y2="158" class="gelb-s w3"/>
 <path d="M173 152L180 162L187 152" class="gelb-s w3"/>
 <text x="180" y="200" text-anchor="middle" class="s f">GFR bleibt gleich</text>
+</g>
+<g id="nsar">
 <text x="77" y="146" text-anchor="middle" class="k">NSAR</text>
 <text x="77" y="162" text-anchor="middle" class="k">verhindern das</text>
 <text x="77" y="178" text-anchor="middle" class="k">Weitstellen</text>
+</g>
+<g id="ace">
 <text x="283" y="146" text-anchor="middle" class="k">ACE-Hemmer, Sartane</text>
 <text x="283" y="162" text-anchor="middle" class="k">verhindern das</text>
 <text x="283" y="178" text-anchor="middle" class="k">Engstellen</text>
+</g>
+<path id="bweg" d="M8 100H146M214 100H352" class="w0"/><path id="fw" d="M180 138V166" class="w0"/>
 </svg>

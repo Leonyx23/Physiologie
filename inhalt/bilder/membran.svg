@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236">
+<g id="lipide">
 <path d="M13 84V110M19 84V108" class="gelb-s w1"/>
 <circle cx="16" cy="78" r="6" class="gelb"/>
 <path d="M13 146V120M19 146V122" class="gelb-s w1"/>
@@ -63,35 +64,49 @@
 <circle cx="338" cy="78" r="6" class="gelb"/>
 <path d="M335 146V120M341 146V122" class="gelb-s w1"/>
 <circle cx="338" cy="152" r="6" class="gelb"/>
+</g>
+<g id="kanal">
 <rect x="150" y="58" width="26" height="114" rx="10" class="blau"/>
 <rect x="188" y="58" width="26" height="114" rx="10" class="blau"/>
 <circle cx="182" cy="84" r="4" class="ink-v"/>
 <circle cx="182" cy="112" r="4" class="ink-v"/>
 <circle cx="182" cy="140" r="4" class="ink-v"/>
 <line x1="182" y1="60" x2="182" y2="170" class="w1 d"/>
+</g>
+<g id="rezeptor">
 <rect x="264" y="60" width="36" height="112" rx="14" class="lila"/>
+</g>
+<g id="z1">
 <line x1="58" y1="72" x2="58" y2="42" class="gruen-s w1"/>
 <circle cx="54" cy="64" r="4" class="gruen"/>
 <circle cx="62" cy="54" r="4" class="gruen"/>
 <circle cx="54" cy="44" r="4" class="gruen"/>
 <circle cx="68" cy="50" r="4" class="gruen"/>
+</g>
+<g id="zr">
 <line x1="282" y1="58" x2="282" y2="28" class="gruen-s w1"/>
 <circle cx="278" cy="50" r="4" class="gruen"/>
 <circle cx="286" cy="40" r="4" class="gruen"/>
 <circle cx="278" cy="30" r="4" class="gruen"/>
 <circle cx="292" cy="36" r="4" class="gruen"/>
+</g>
+<g id="z3">
 <line x1="338" y1="72" x2="338" y2="42" class="gruen-s w1"/>
 <circle cx="334" cy="64" r="4" class="gruen"/>
 <circle cx="342" cy="54" r="4" class="gruen"/>
 <circle cx="334" cy="44" r="4" class="gruen"/>
 <circle cx="348" cy="50" r="4" class="gruen"/>
+</g>
 <text x="10" y="26" class="s">Glykokalyx</text>
 <text x="182" y="26" text-anchor="middle" class="s">Kanalprotein</text>
 <text x="282" y="18" text-anchor="middle" class="s">Rezeptor</text>
 <text x="354" y="24" text-anchor="end" class="k">außen</text>
 <text x="354" y="192" text-anchor="end" class="k">innen</text>
+<g id="legende">
 <circle cx="22" cy="196" r="6" class="gelb"/>
 <path d="M19 202V226M25 202V224" class="gelb-s w1"/>
 <text x="36" y="200" class="s">Kopf: hydrophil (zum Wasser)</text>
 <text x="36" y="222" class="s">Schwänze: hydrophob (innen)</text>
+</g>
+<path id="kanalweg" d="M182 40V190" class="w0"/>
 </svg>

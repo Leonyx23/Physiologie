@@ -6,7 +6,7 @@ THEMA = dict(
             'Beim Aufstehen fließt das Blut wegen der Schwerkraft schwerer aus den Beinvenen zum Herzen zurück',
         ], fl=dict(s=[['Aufstehen'], ['Vorlast sinkt'], ['Schlagvolumen und HZV sinken'], ['Blutdruck sinkt'], ['Barorezeptorreflex gleicht aus']]),
              q=[('HK', 18)]),
-        dict(h='Barorezeptorreflex (Pressorezeptorreflex)', tc=[
+        dict(h='Barorezeptorreflex (Pressorezeptorreflex)', bild=dict(n='barorezeptor', u='Fällt der Blutdruck, feuern die Pressorezeptoren seltener. Das Kreislaufzentrum aktiviert den Sympathikus und hemmt den Vagus: Herzfrequenz, Kontraktilität und TPR steigen.'), tc=[
             ['Komponente', 'Was'],
             ['1. Rezeptoren', 'Pressorezeptoren im Karotissinus und Aortenbogen messen die Wanddehnung'],
             ['2. Afferenzen', 'Hirnnerven IX (glossopharyngeus) und X (vagus)'],

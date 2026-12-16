@@ -48,7 +48,7 @@ THEMA = dict(
                ['Schleimhaut', 'weniger Flimmer- und Keulenzellen, mehr Becher- und Basalzellen; Flimmerepithel baut sich ab', 'mehr Becherzellen (zäher Schleim), Ödem, Bronchokonstriktion'],
                ['Verlauf', 'Lungenfunktion wird **immer schlechter**', 'zwischen den Anfällen **normal**']],
              q=[('LP', '5–6')]),
-        dict(h='Die Atempumpe', tb=[
+        dict(h='Die Atempumpe', bild=dict(n='atempumpe', u='Einatmung: das Zwerchfell senkt sich, die Rippen heben sich, die Lunge folgt dem Sog. Die Ausatmung in Ruhe ist passiv.'), tb=[
             ['', 'Inspiration', 'Exspiration'],
             ['In Ruhe', 'Zwerchfell kontrahiert, Kuppel senkt sich; Mm. intercostales externi heben die schräg stehenden Rippen → Thorax weitet sich → Sog im Pleuraspalt → Lunge dehnt sich, Luft strömt ein',
              '**passiv:** elastische Rückstellkräfte der Lunge, Druck aus dem Bauchraum, Haftung der Pleurablätter'],
@@ -98,7 +98,7 @@ THEMA = dict(
                  ['keine Durchblutung', 'Lungenembolie', '→ ∞', 'mehr **Totraum**']],
              m='**Euler-Liljestrand-Mechanismus:** schlecht belüftete Alveolen (Hypoxie) verengen ihre Gefäße → das Blut fließt dorthin, wo Luft ist.',
              q=[('LP', '12–13')]),
-        dict(h='Die Luft-Blut-Schranke', li=[
+        dict(h='Die Luft-Blut-Schranke', bild=dict(n='alveole-diffusion', u='O₂ diffundiert aus der Alveole ins Blut, CO₂ in die Gegenrichtung. Nach 0,25 s ist der Austausch fertig, die Kontaktzeit beträgt 0,75 s.'), li=[
             'Alveolen v. a. aus **Typ-I-Pneumozyten**, umsponnen von einem dichten Kapillarnetz',
             'Etwa **300 Millionen Alveolen**, Austauschfläche **70–100 m²**, etwa 50-mal die Hautoberfläche von ca. 2 m²',
             'Trennwand zwischen Luft und Blut nur **0,2 µm** dick',

@@ -2,7 +2,7 @@ THEMA = dict(
     id='durchblutung', titel='Herzzeitvolumen und Organdurchblutung', bereich='Herz und Kreislauf',
     kurz='Ischämietoleranz, Verteilung des HZV, spezifische Durchblutung, Zentralisation im Schock',
     lern=[
-        dict(h='Grundprinzipien', li=[
+        dict(h='Grundprinzipien', bild=dict(n='organ-durchblutung', u='Das Herzzeitvolumen verteilt sich je nach Lage anders: im Sport zum Muskel, beim Essen zum Darm, bei Hitze zur Haut. Im **Schock** drosselt der Sympathikus alles außer Gehirn und Herz.'), li=[
             'Organe haben einen unterschiedlich hohen Energiebedarf → unterschiedliche **Ischämietoleranz** (wie lange ein Organ ohne Durchblutung überlebt)',
             'Organe können ihre Durchblutung je nach Lage stark verändern:',
             ['Beispiele', '**Sport:** Muskulatur braucht viel Blut (Glukose, Fettsäuren, O₂, Abtransport von CO₂)',

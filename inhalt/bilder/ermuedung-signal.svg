@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+<g id="hirn"><path d="M262 22C262 8 290 2 306 10C322 2 350 10 348 30C356 44 344 60 328 58C318 68 296 66 290 58C272 64 256 48 262 34Z" class="lila"/>
+<text x="304" y="40" text-anchor="middle" class="s f">Gehirn</text></g>
+<rect x="282" y="80" width="44" height="120" rx="12" class="grau"/>
+<text x="304" y="214" text-anchor="middle" class="s">Rückenmark</text>
+<path d="M304 80V62" class="lila-s w3"/>
+<ellipse cx="88" cy="150" rx="78" ry="44" class="rot"/>
+<path d="M22 150C50 136 126 136 154 150M22 150C50 164 126 164 154 150" class="rot-s w1"/>
+<text x="88" y="214" text-anchor="middle" class="s f">arbeitender Muskel</text>
+<path d="M130 120C170 100 230 120 282 140" class="lila-s w2"/>
+<circle cx="130" cy="120" r="7" class="lila"/>
+<text x="140" y="80" class="k">Sensoren: ASIC,</text>
+<text x="140" y="95" class="k">TRPV1, P2X</text>
+<g id="hp"><circle cx="52" cy="140" r="10" class="gelb"/><text x="52" y="145" text-anchor="middle" class="s f">H⁺</text>
+<circle cx="70" cy="168" r="10" class="gelb"/><text x="70" y="173" text-anchor="middle" class="s f">H⁺</text></g>
+<g id="la"><rect x="84" y="134" width="44" height="18" rx="9" class="blau"/><text x="106" y="147" text-anchor="middle" class="s">Laktat</text></g>
+<g id="atp"><rect x="92" y="160" width="40" height="18" rx="9" class="gruen"/><text x="112" y="173" text-anchor="middle" class="s">ATP</text></g>
+<g id="mehr"><circle cx="34" cy="152" r="7" class="gelb"/><circle cx="144" cy="152" r="7" class="gelb"/><rect x="56" y="178" width="26" height="11" rx="5" class="blau"/><rect x="64" y="119" width="22" height="11" rx="5" class="gruen"/></g>
+<path id="ap" d="M130 120C170 100 230 120 282 140L304 130V64" class="w0"/>
+<g id="emp"><text x="250" y="246" text-anchor="middle" class="s f">→ Ermüdung, Schmerz</text></g>
+</svg>

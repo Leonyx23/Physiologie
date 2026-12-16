@@ -1,19 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 228">
+<g id="tri">
 <path d="M180 52L64 176L296 176Z" class="rot w2"/>
 <text x="180" y="140" text-anchor="middle" class="g">Thrombose</text>
+</g>
+<g id="c1">
 <circle cx="180" cy="52" r="13" class="bg-v"/>
 <circle cx="180" cy="52" r="13" class="w2"/>
 <text x="180" y="57" text-anchor="middle" class="s f">1</text>
+</g>
+<g id="c2">
 <circle cx="64" cy="176" r="13" class="bg-v"/>
 <circle cx="64" cy="176" r="13" class="w2"/>
 <text x="64" y="181" text-anchor="middle" class="s f">2</text>
+</g>
+<g id="c3">
 <circle cx="296" cy="176" r="13" class="bg-v"/>
 <circle cx="296" cy="176" r="13" class="w2"/>
 <text x="296" y="181" text-anchor="middle" class="s f">3</text>
+</g>
+<g id="l1">
 <text x="180" y="18" text-anchor="middle" class="f">Blutfluss verändert</text>
 <text x="180" y="33" text-anchor="middle" class="k">Stase – v. a. Venen</text>
+</g>
+<g id="l2">
 <text x="8" y="206" class="f">Gefäßwand</text>
 <text x="8" y="221" class="k">verändert – v. a. Arterien</text>
+</g>
+<g id="l3">
 <text x="352" y="206" text-anchor="end" class="f">Blutzusammensetzung</text>
 <text x="352" y="221" text-anchor="end" class="k">Thrombophilie – v. a. Venen</text>
+</g>
 </svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+<line x1="140" y1="20" x2="140" y2="190" class="gitter"/>
+<line x1="170" y1="20" x2="170" y2="190" class="gitter"/>
+<line x1="222" y1="20" x2="222" y2="190" class="gitter"/>
+<line x1="262" y1="20" x2="262" y2="190" class="gitter"/>
+<line x1="322" y1="20" x2="322" y2="190" class="gitter"/>
+<g id="atp"><text x="8" y="45" class="s f">ATP</text><rect x="140" y="32" width="30" height="16" rx="4" class="rot"/></g>
+<g id="krp"><text x="8" y="77" class="s f">Kreatinphosphat</text><rect x="140" y="64" width="78" height="16" rx="4" class="gelb"/></g>
+<g id="an"><text x="8" y="109" class="s f">anaerobe Glykolyse</text><rect x="146" y="96" width="116" height="16" rx="4" class="lila"/><rect x="262" y="96" width="30" height="16" rx="4" class="lila-s w1 d"/></g>
+<g id="ae"><text x="8" y="141" class="s f">aerobe Glykolyse</text><rect x="150" y="128" width="72" height="16" rx="4" class="blau-s w1 d"/><rect x="222" y="128" width="130" height="16" rx="4" class="blau"/></g>
+<g id="fett"><text x="8" y="173" class="s f">Fettsäureoxidation</text><rect x="262" y="160" width="60" height="16" rx="4" class="gruen-s w1 d"/><rect x="322" y="160" width="30" height="16" rx="4" class="gruen"/></g>
+<path d="M140 190H354" class="grau-s w1"/>
+<text x="140" y="208" text-anchor="middle" class="k">0</text>
+<text x="170" y="208" text-anchor="middle" class="k">6 s</text>
+<text x="222" y="208" text-anchor="middle" class="k">1 min</text>
+<text x="262" y="208" text-anchor="middle" class="k">2 min</text>
+<text x="322" y="208" text-anchor="middle" class="k">60 min</text>
+<text x="352" y="226" text-anchor="end" class="k">Belastungsdauer (gestaucht)</text>
+<g id="leg"><rect x="8" y="232" width="22" height="10" rx="3" class="grau-s w1 d"/><text x="36" y="242" class="k">läuft an / klingt aus</text></g>
+<g id="cursor"><line x1="140" y1="20" x2="140" y2="192" class="akz-s w2"/></g>
+</svg>

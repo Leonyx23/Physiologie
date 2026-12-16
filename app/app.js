@@ -116,10 +116,121 @@ function bild(b) {
       node.setAttribute('role', 'img');
       node.setAttribute('aria-label', b.u.replace(/\*\*/g, ''));
       fig.appendChild(node);
+      if (D.animationen && D.animationen[b.n]) fig.appendChild(ablauf(node, b.n, D.animationen[b.n]));
     }
   }
   fig.appendChild(el('figcaption', null, rich(b.u)));
   return fig;
+}
+
+/* ---------- Abläufe: startbare Animation eines Schaubilds (Daten: inhalt/animationen.py) ----------
+   Jeder Schritt setzt den Zielzustand (sichtbar, Versatz, Größe); CSS-Übergänge blenden weich dorthin,
+   deshalb geht es vor und zurück gleich. Ohne Start bleibt das Bild vollständig wie gezeichnet. */
+var RUHIG = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+function ablauf(svg, name, A) {
+  var S = A.schritte, nur = A.nur || [], k = -1, uhr = null, raf = null, punkte = null;
+  function q(id) { return svg.querySelector('[id="' + name + '-' + id + '"]'); }
+  var alle = {}, spaeter = {};
+  nur.forEach(function (i) { alle[i] = 1; spaeter[i] = 1; });
+  S.forEach(function (s) {
+    (s.an || []).forEach(function (i) { alle[i] = 1; spaeter[i] = 1; });
+    (s.aus || []).concat(s.puls || [], Object.keys(s.bew || {}), Object.keys(s.gr || {})).forEach(function (i) { alle[i] = 1; });
+  });
+  Object.keys(alle).forEach(function (i) {
+    var e = q(i); if (!e) return;
+    e.classList.add('anim-el');
+    var u = A.ursprung && A.ursprung[i];
+    if (u) { e.style.transformBox = 'view-box'; e.style.transformOrigin = u[0] + 'px ' + u[1] + 'px'; }
+  });
+  function zustand(n) {
+    var z = { sicht: {}, bew: {}, gr: {} };
+    if (n < 0) { nur.forEach(function (i) { z.sicht[i] = false; }); return z; }
+    Object.keys(spaeter).forEach(function (i) { z.sicht[i] = false; });
+    for (var j = 0; j <= n; j++) {
+      var s = S[j];
+      (s.an || []).forEach(function (i) { z.sicht[i] = true; });
+      (s.aus || []).forEach(function (i) { z.sicht[i] = false; });
+      for (var b in s.bew || {}) z.bew[b] = s.bew[b];
+      for (var g in s.gr || {}) z.gr[g] = s.gr[g];
+    }
+    return z;
+  }
+  function zeichne() {
+    var z = zustand(k), s = S[k] || {};
+    Object.keys(alle).forEach(function (i) {
+      var e = q(i); if (!e) return;
+      e.style.opacity = z.sicht[i] === false ? '0' : '';
+      var t = '', b = z.bew[i], g = z.gr[i];
+      if (b && (b[0] || b[1])) t += 'translate(' + b[0] + 'px,' + b[1] + 'px) ';
+      if (g != null && g !== 1) t += 'scale(' + (Array.isArray(g) ? g.join(',') : g) + ')';
+      e.style.transform = t;
+      e.classList.toggle('anim-puls', (s.puls || []).indexOf(i) >= 0);
+    });
+    fluss(s.fluss || []);
+  }
+  /* Teilchen, die einen (unsichtbaren) Pfad entlanglaufen, solange der Schritt steht */
+  function fluss(f) {
+    if (raf) cancelAnimationFrame(raf);
+    raf = null;
+    if (punkte) punkte.remove();
+    punkte = null;
+    if (!f.length) return;
+    punkte = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    var spur = [];
+    f.forEach(function (x) {
+      var p = q(x[0]); if (!p || !p.getTotalLength) return;
+      var len = p.getTotalLength();
+      for (var i = 0; i < x[2]; i++) {
+        var c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        c.setAttribute('r', '4.5'); c.setAttribute('class', x[1]);
+        punkte.appendChild(c);
+        spur.push({ c: c, p: p, len: len, off: i / x[2] });
+      }
+    });
+    svg.appendChild(punkte);
+    var t0 = performance.now();
+    function lauf(t) {
+      spur.forEach(function (o) {
+        var a = RUHIG ? o.off : (o.off + (t - t0) / 2600) % 1, pt = o.p.getPointAtLength(a * o.len);
+        o.c.setAttribute('cx', pt.x.toFixed(1)); o.c.setAttribute('cy', pt.y.toFixed(1));
+        /* weich ein- und ausblenden an den Pfadenden */
+        o.c.style.opacity = Math.min(1, a * 8, (1 - a) * 8).toFixed(2);
+      });
+      if (!RUHIG) raf = requestAnimationFrame(lauf);
+    }
+    lauf(t0);
+  }
+  var box = el('div', { class: 'ablauf' });
+  var text = el('p', { class: 'ab-text', 'aria-live': 'polite' });
+  var start = el('button', { type: 'button', class: 'ab-start', on: { click: function () { geh(0, true); } } }, '▶ Ablauf zeigen');
+  var zur = el('button', { type: 'button', 'aria-label': 'Schritt zurück', on: { click: function () { halt(); geh(k - 1); } } }, '◀');
+  var spiel = el('button', { type: 'button', class: 'ab-spiel', on: { click: function () {
+    if (uhr) halt(); else if (k >= S.length - 1) geh(0, true); else { geh(k + 1, true); }
+  } } });
+  var vor = el('button', { type: 'button', 'aria-label': 'Schritt vor', on: { click: function () { halt(); geh(k + 1); } } }, '▶');
+  var ende = el('button', { type: 'button', 'aria-label': 'Ablauf beenden', on: { click: function () { halt(); geh(-1); } } }, '✕');
+  var stand = el('span', { class: 'ab-stand' });
+  var leiste = el('div', { class: 'ab-knoepfe' }, zur, spiel, vor, stand, ende);
+  function halt() { clearTimeout(uhr); uhr = null; knopf(); }
+  function knopf() { spiel.textContent = uhr ? '⏸ Pause' : (k >= S.length - 1 ? '↺ Nochmal' : '▶ Weiter'); }
+  function geh(n, auto) {
+    clearTimeout(uhr); uhr = null;
+    k = Math.max(-1, Math.min(S.length - 1, n));
+    box.classList.toggle('laeuft', k >= 0);
+    zeichne();
+    if (k < 0) { var weg = document.activeElement === ende; text.textContent = ''; if (weg) start.focus(); return; }
+    text.textContent = '';
+    text.appendChild(el('b', { text: 'Schritt ' + (k + 1) + ' von ' + S.length + ': ' }));
+    text.appendChild(rich(S[k].t));
+    stand.textContent = (k + 1) + '/' + S.length;
+    zur.disabled = k === 0; vor.disabled = k === S.length - 1;
+    /* Lesezeit: ruhig genug zum Mitlesen, längere Texte bekommen mehr Zeit */
+    if (auto && k < S.length - 1) uhr = setTimeout(function () { geh(k + 1, true); }, Math.max(2800, 55 * S[k].t.length));
+    knopf();
+  }
+  zeichne();
+  box.appendChild(start); box.appendChild(text); box.appendChild(leiste);
+  return box;
 }
 function abschnitt(a, tag) {
   var box = el('section', { class: 'abschnitt' });

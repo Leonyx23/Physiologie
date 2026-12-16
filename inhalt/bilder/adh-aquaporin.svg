@@ -4,9 +4,12 @@
 <rect x="256" y="40" width="104" height="160" class="rot w0"/>
 <rect x="104" y="40" width="152" height="160" class="grau"/>
 <circle cx="226" cy="182" r="12" class="lila"/>
+<g id="aq">
 <rect x="98" y="61" width="12" height="18" rx="3" class="blau"/>
 <rect x="98" y="103" width="12" height="18" rx="3" class="blau"/>
 <rect x="98" y="141" width="12" height="18" rx="3" class="blau"/>
+</g>
+<g id="ves">
 <circle cx="150" cy="92" r="9" class="bg-v"/>
 <circle cx="150" cy="92" r="9" class="w1"/>
 <rect x="147" y="87" width="6" height="10" rx="2" class="blau-v"/>
@@ -16,19 +19,31 @@
 <circle cx="162" cy="70" r="9" class="bg-v"/>
 <circle cx="162" cy="70" r="9" class="w1"/>
 <rect x="159" y="65" width="6" height="10" rx="2" class="blau-v"/>
+</g>
 <path d="M250 124H262M250 108H262M250 108V124" class="lila-s w2"/>
+<g id="adh">
 <path d="M300 110L308 116L300 122L292 116Z" class="lila-v"/>
+</g>
+<g id="sig">
 <line x1="244" y1="116" x2="194" y2="104" class="w1" marker-end="url(#a)"/>
+</g>
+<g id="wa">
 <line x1="20" y1="70" x2="340" y2="70" class="blau-s w2" marker-end="url(#b)"/>
 <line x1="20" y1="150" x2="340" y2="150" class="blau-s w2" marker-end="url(#b)"/>
+</g>
 <text x="52" y="24" text-anchor="middle" class="s f">Harn</text>
 <text x="52" y="220" text-anchor="middle" class="k">im Sammelrohr</text>
 <text x="180" y="24" text-anchor="middle" class="s f">Zelle</text>
 <text x="308" y="24" text-anchor="middle" class="s f">Blut</text>
 <text x="308" y="220" text-anchor="middle" class="k">salziges Mark</text>
+<g id="adhl">
 <text x="308" y="140" text-anchor="middle" class="s f">ADH</text>
+</g>
+<g id="wl">
 <text x="30" y="64" class="s">H₂O</text>
 <text x="30" y="144" class="s">H₂O</text>
+</g>
 <text x="180" y="222" text-anchor="middle" class="s">Aquaporin-2</text>
 <line x1="148" y1="210" x2="112" y2="160" class="w1"/>
+<path id="h1" d="M20 70H340" class="w0"/><path id="h2" d="M20 150H340" class="w0"/>
 </svg>

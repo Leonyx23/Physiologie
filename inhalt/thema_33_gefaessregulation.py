@@ -14,7 +14,7 @@ THEMA = dict(
             'Das **vegetative Nervensystem** regelt schnell, je nach Innervation in ganz verschiedenen Organen',
             '**Langfristige**, überregionale Regulation läuft über **Hormone** im Blut; sie wirken überall, wo passende Rezeptoren sitzen',
         ], q=[('HK', '12, 15')]),
-        dict(h='Bayliss-Effekt (myogene Autoregulation)', li=[
+        dict(h='Bayliss-Effekt (myogene Autoregulation)', bild=dict(n='gefaess-weite', u='Die glatte Muskulatur der Media stellt die Gefäßweite ein. Dehnung führt zur Kontraktion (**Bayliss**), NO aus dem Endothel zur Erschlaffung.'), li=[
             'Der Blutdruck schwankt ständig. Manche Organe (v. a. die **Niere**) brauchen einen **stabilen Perfusionsdruck** (ca. 50 mmHg)',
         ], fl=dict(s=[['Perfusionsdruck steigt'], ['Gefäßwand wird gedehnt'], ['Mechanisch gesteuerte Ca²⁺-Kanäle öffnen'],
                       ['Zelle wird weniger negativ', 'viele spannungsabhängige Ca²⁺-Kanäle öffnen'], ['Kontraktion → Gefäß wird enger', 'Durchblutung bleibt gleich']]),

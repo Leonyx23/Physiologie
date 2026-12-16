@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
 <ellipse cx="140" cy="150" rx="112" ry="118" class="grau w2"/>
+<g id="er">
 <path d="M128.4 94.1A52 52 0 0 1 128.4 185.9" class="blau-s"/>
 <circle cx="136.1" cy="94.1" r="2" class="ink-v"/>
 <circle cx="144.3" cy="101.1" r="2" class="ink-v"/>
@@ -24,22 +25,31 @@
 <circle cx="159.4" cy="175.9" r="2" class="ink-v"/>
 <circle cx="151.5" cy="185.8" r="2" class="ink-v"/>
 <circle cx="141.9" cy="194.1" r="2" class="ink-v"/>
+</g>
+<g id="kern">
 <circle cx="104" cy="140" r="40" class="lila"/>
 <circle cx="112" cy="142" r="10" class="lila-v"/>
+</g>
 <text x="104" y="168" text-anchor="middle" class="f">Zellkern</text>
 <text x="106" y="126" text-anchor="middle" class="k">Nukleolus</text>
+<g id="golgi">
 <path d="M158 206Q183 192 208 206" class="gelb-s"/>
 <path d="M158 213Q183 199 208 213" class="gelb-s"/>
 <path d="M158 220Q183 206 208 220" class="gelb-s"/>
 <path d="M158 227Q183 213 208 227" class="gelb-s"/>
 <circle cx="214" cy="200" r="3.5" class="gelb"/>
 <circle cx="218" cy="214" r="3.5" class="gelb"/>
+</g>
+<g id="mito">
 <ellipse cx="190" cy="86" rx="30" ry="14" class="rot" transform="rotate(-25 190 86)"/><polyline points="166,86 172,92 178,80 184,92 190,80 196,92 202,80 208,92 214,86" class="rot-s w1" transform="rotate(-25 190 86)"/>
 <ellipse cx="82" cy="228" rx="30" ry="14" class="rot" transform="rotate(18 82 228)"/><polyline points="58,228 64,234 70,222 76,234 82,222 88,234 94,222 100,234 106,228" class="rot-s w1" transform="rotate(18 82 228)"/>
+</g>
+<g id="lyso">
 <circle cx="212" cy="150" r="13" class="gruen"/>
 <circle cx="207" cy="146" r="2" class="gruen-v"/>
 <circle cx="216" cy="148" r="2" class="gruen-v"/>
 <circle cx="211" cy="156" r="2" class="gruen-v"/>
+</g>
 <circle cx="60" cy="80" r="2" class="ink-v"/>
 <circle cx="70" cy="95" r="2" class="ink-v"/>
 <circle cx="150" cy="240" r="2" class="ink-v"/>
@@ -58,4 +68,5 @@
 <text x="256" y="204">Golgi-Apparat</text>
 <line x1="128" y1="194" x2="128" y2="276" class="w1"/>
 <text x="128" y="292" text-anchor="middle">raues ER mit Ribosomen</text>
+<g id="fracht"><circle cx="112" cy="150" r="5.5" class="akz-v"/></g>
 </svg>

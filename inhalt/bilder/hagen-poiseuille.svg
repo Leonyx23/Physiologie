@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230">
+<g id="g1"><rect x="30" y="40" width="250" height="16" class="rot"/>
+<text x="30" y="30" class="s f">Radius r</text>
+<text x="290" y="45" class="s">Widerstand</text><text x="290" y="61" class="s f">R</text></g>
+<path id="f1" d="M30 48H280" class="w0"/>
+<g id="g2"><g id="t2"><rect x="30" y="100" width="250" height="32" class="rot"/></g>
+<text x="30" y="90" class="s f">Radius 2 r</text>
+<text x="290" y="113" class="s">Widerstand</text><text x="290" y="129" class="s f">R ÷ 16</text></g>
+<path id="f2" d="M30 116H280" class="w0"/>
+<text x="180" y="180" text-anchor="middle" class="g">R = 8 · η · l ÷ (π · r⁴)</text>
+<text x="180" y="206" text-anchor="middle" class="k">r geht mit der 4. Potenz ein: 2⁴ = 16</text>
+</svg>

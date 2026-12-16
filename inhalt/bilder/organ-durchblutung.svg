@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+<path d="M104 28V218" class="rot-s w3"/>
+<line x1="84" y1="123" x2="104" y2="123" class="rot-s w3"/>
+<g id="herz"><path d="M48 104C40 94 20 98 22 116C24 130 38 138 48 146C58 138 72 130 74 116C76 98 56 94 48 104Z" class="rot"/></g>
+<text x="48" y="168" text-anchor="middle" class="s f">Herz</text>
+<text x="48" y="184" text-anchor="middle" class="k">HZV</text>
+<g id="g-gehirn"><rect x="108" y="24" width="128" height="8" class="rot"/></g>
+<path id="v-gehirn" d="M106 28H238" class="w0"/>
+<text x="246" y="33" class="s">Gehirn</text><text x="236" y="20" text-anchor="end" class="k">15 %</text>
+<g id="g-myo"><rect x="108" y="62" width="128" height="8" class="rot"/></g>
+<path id="v-myo" d="M106 66H238" class="w0"/>
+<text x="246" y="71" class="s">Herzmuskel</text>
+<g id="g-muskel"><rect x="108" y="100" width="128" height="8" class="rot"/></g>
+<path id="v-muskel" d="M106 104H238" class="w0"/>
+<text x="246" y="109" class="s">Skelettmuskel</text><text x="236" y="96" text-anchor="end" class="k">15 %</text>
+<g id="g-darm"><rect x="108" y="138" width="128" height="8" class="rot"/></g>
+<path id="v-darm" d="M106 142H238" class="w0"/>
+<text x="246" y="147" class="s">Darm, Leber</text><text x="236" y="134" text-anchor="end" class="k">30 %</text>
+<g id="g-niere"><rect x="108" y="176" width="128" height="8" class="rot"/></g>
+<path id="v-niere" d="M106 180H238" class="w0"/>
+<text x="246" y="185" class="s">Nieren</text><text x="236" y="172" text-anchor="end" class="k">20 %</text>
+<g id="g-haut"><rect x="108" y="214" width="128" height="8" class="rot"/></g>
+<path id="v-haut" d="M106 218H238" class="w0"/>
+<text x="246" y="223" class="s">Haut, Fett</text><text x="236" y="210" text-anchor="end" class="k">20 %</text>
+<g id="sym"><text x="8" y="40" class="s f">Sympathikus</text><text x="8" y="56" class="k">drosselt</text></g>
+</svg>

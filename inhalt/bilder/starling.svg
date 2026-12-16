@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 236">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="akz-v"/></marker></defs>
+<rect x="0" y="14" width="360" height="140" class="gelb w0"/>
+<text x="8" y="30" class="k">Gewebe (Interstitium)</text>
+<g id="lymph"><path d="M150 74C180 44 260 34 352 30" class="gruen-s w3"/><text x="352" y="22" text-anchor="end" class="s">Lymphe</text></g>
+<path id="lw" d="M150 74C180 44 260 34 352 30" class="w0"/>
+<rect x="40" y="110" width="140" height="36" class="rot"/>
+<rect x="180" y="110" width="140" height="36" class="blau"/>
+<text x="8" y="104" class="k">Arteriole</text>
+<text x="352" y="104" text-anchor="end" class="k">Venole</text>
+<g id="alb"><circle cx="66" cy="128" r="5" class="lila-v"/><circle cx="122" cy="122" r="5" class="lila-v"/><circle cx="160" cy="136" r="5" class="lila-v"/><circle cx="214" cy="124" r="5" class="lila-v"/><circle cx="262" cy="134" r="5" class="lila-v"/><circle cx="300" cy="122" r="5" class="lila-v"/></g>
+<g id="fil"><line x1="70" y1="108" x2="70" y2="74" class="akz-s w2" marker-end="url(#a)"/><line x1="100" y1="108" x2="100" y2="74" class="akz-s w2" marker-end="url(#a)"/>
+<text x="86" y="62" text-anchor="middle" class="s f">Filtration</text></g>
+<g id="rueck"><line x1="250" y1="70" x2="250" y2="106" class="akz-s w2" marker-end="url(#a)"/><line x1="280" y1="70" x2="280" y2="106" class="akz-s w2" marker-end="url(#a)"/>
+<text x="265" y="62" text-anchor="middle" class="s f">Rückresorption</text></g>
+<path id="blut" d="M40 128H320" class="w0"/>
+<path id="o1" d="M70 112V66" class="w0"/><path id="o2" d="M100 112V66" class="w0"/>
+<path id="i1" d="M250 66V112" class="w0"/><path id="i2" d="M280 66V112" class="w0"/>
+<g id="hydro"><line x1="40" y1="170" x2="320" y2="215" class="rot-s w2"/><text x="44" y="166" class="k">Blutdruck (ca. 30 mmHg am Anfang)</text></g>
+<g id="onko"><line x1="40" y1="195" x2="320" y2="195" class="lila-s w2 d"/><text x="320" y="230" text-anchor="end" class="k">Sog durch Albumin (kolloidosmotisch)</text></g>
+</svg>

@@ -26,8 +26,10 @@
 <line x1="102" y1="92" x2="119" y2="75" class="blau-s w1"/>
 <line x1="104.7" y1="95.5" x2="125.5" y2="83.5" class="blau-s w1"/>
 <line x1="106.4" y1="99.6" x2="129.6" y2="93.4" class="blau-s w1"/>
+<g id="pl">
 <circle cx="90" cy="104" r="15" class="lila-s w3"/>
 <circle cx="90" cy="104" r="11" class="schwarz-v"/>
+</g>
 <path d="M198 104C230 50 310 50 342 104C310 158 230 158 198 104Z" class="bg-v"/>
 <path d="M198 104C230 50 310 50 342 104C310 158 230 158 198 104Z" class="w2"/>
 <circle cx="270" cy="104" r="44" class="blau"/>
@@ -55,14 +57,24 @@
 <line x1="295.5" y1="78.5" x2="299" y2="75" class="blau-s w2"/>
 <line x1="301.2" y1="86" x2="305.5" y2="83.5" class="blau-s w2"/>
 <line x1="304.8" y1="94.7" x2="309.6" y2="93.4" class="blau-s w2"/>
+<g id="pr">
 <circle cx="270" cy="104" r="34" class="lila-s w1"/>
 <circle cx="270" cy="104" r="30" class="schwarz-v"/>
+</g>
+<g id="tl">
 <text x="90" y="20" text-anchor="middle" class="f">Miosis (eng)</text>
 <text x="90" y="37" text-anchor="middle" class="k">Parasympathikus (M₃)</text>
+</g>
+<g id="tr">
 <text x="270" y="20" text-anchor="middle" class="f">Mydriasis (weit)</text>
 <text x="270" y="37" text-anchor="middle" class="k">Sympathikus (α₁)</text>
+</g>
+<g id="ul">
 <text x="90" y="182" text-anchor="middle" class="s">M. sphincter pupillae</text>
 <text x="90" y="198" text-anchor="middle" class="k">Ring zieht sich zu</text>
+</g>
+<g id="ur">
 <text x="270" y="182" text-anchor="middle" class="s">M. dilatator pupillae</text>
 <text x="270" y="198" text-anchor="middle" class="k">Strahlen ziehen auf</text>
+</g>
 </svg>

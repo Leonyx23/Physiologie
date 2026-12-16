@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+<g id="ll"><path d="M168 86C150 82 112 98 104 150C98 186 102 206 110 212C132 204 150 198 168 194Z" class="blau"/></g>
+<g id="lr"><path d="M192 86C210 82 248 98 256 150C262 186 258 206 250 212C228 204 210 198 192 194Z" class="blau"/></g>
+<path d="M172 14V74L150 98M188 14V74L210 98" class="w2"/>
+<g id="thorax"><path d="M112 66C86 96 72 150 80 236M248 66C274 96 288 150 280 236" class="w2"/>
+<path d="M84 104Q130 88 174 98M84 134Q130 118 174 128M84 164Q130 148 174 158M84 194Q130 178 174 188M276 104Q230 88 186 98M276 134Q230 118 186 128M276 164Q230 148 186 158M276 194Q230 178 186 188" class="grau-s w2"/></g>
+<g id="zw"><path d="M76 236C108 196 150 188 180 194C210 188 252 196 284 236" class="akz-s w3"/></g>
+<path id="rein" d="M180 2V84" class="w0"/>
+<path id="raus" d="M180 84V2" class="w0"/>
+<text x="196" y="20" class="s">Luftröhre</text>
+<text x="20" y="150" class="s f">Lunge</text>
+<line x1="64" y1="146" x2="104" y2="146" class="w1"/>
+<text x="352" y="126" text-anchor="end" class="s">Rippen</text>
+<line x1="312" y1="130" x2="276" y2="140" class="w1"/>
+<text x="352" y="272" text-anchor="end" class="s f">Zwerchfell</text>
+<line x1="290" y1="262" x2="262" y2="222" class="w1"/>
+<text x="20" y="272" class="k">Ansicht von vorn</text>
+</svg>

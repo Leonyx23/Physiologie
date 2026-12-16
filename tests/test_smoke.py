@@ -236,3 +236,30 @@ def test_gewusst_zaehlt_das_letzte_ergebnis(browser, url):
     assert pg.locator('.karte').count() == 1, 'die zuletzt nicht gewusste Frage muss kommen'
     assert '0 von 1' in pg.inner_text('.k-meta')
     assert pg.errors == []
+
+
+def test_ablauf_abspielen(browser, url):
+    pg = new_page(browser, 360, 740)
+    go(pg, url, '#/lernen/energie')
+    op = "getComputedStyle(document.getElementById('%s')).opacity"
+    assert pg.evaluate(op % 'probe-punkt') == '0', 'nur-Element ist im ruhenden Bild versteckt'
+    assert pg.evaluate(op % 'probe-kasten') == '1', 'ohne Start ist das Bild vollständig'
+    pg.click('.ab-start')
+    assert 'Schritt 1 von 3' in pg.inner_text('.ab-text')
+    assert pg.inner_text('.ab-text b').startswith('Schritt')
+    assert pg.locator('.ab-spiel').inner_text() == '⏸ Pause'
+    pg.click('[aria-label="Schritt vor"]')
+    assert pg.locator('.ab-spiel').inner_text() == '▶ Weiter', 'Handschritt hält die Automatik an'
+    assert 'translate(40px' in pg.evaluate("document.getElementById('probe-kasten').style.transform")
+    assert pg.locator('figure.bild svg g circle').count() == 3, 'Flussteilchen laufen'
+    pg.click('[aria-label="Schritt vor"]')
+    assert pg.locator('figure.bild svg g circle').count() == 0
+    assert pg.locator('.ab-spiel').inner_text() == '↺ Nochmal'
+    pg.click('[aria-label="Schritt zurück"]')
+    assert 'Schritt 2 von 3' in pg.inner_text('.ab-text')
+    pg.click('[aria-label="Ablauf beenden"]')
+    assert pg.evaluate("document.getElementById('probe-kasten').style.transform") == ''
+    pg.wait_for_timeout(700)
+    assert pg.evaluate(op % 'probe-punkt') == '0'
+    no_overflow(pg)
+    assert pg.errors == []

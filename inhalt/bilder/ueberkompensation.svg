@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<path d="M30 16V190H352" class="grau-s w1"/>
+<text x="36" y="16" class="k">Leistungsfähigkeit</text>
+<text x="352" y="206" text-anchor="end" class="k">Zeit</text>
+<line x1="30" y1="120" x2="352" y2="120" class="gitter d"/>
+<text x="34" y="112" class="k">Ausgangsniveau</text>
+<path id="frueh" d="M128 140C138 140 146 184 164 184C178 184 186 160 196 156" class="rot-s w2 d"/>
+<path id="treppe" d="M190 88C204 88 210 124 224 124C244 124 256 70 284 66C298 66 304 92 316 92C330 92 338 54 352 50" class="gruen-s w2"/>
+<path d="M30 120H60C74 120 82 165 100 165C124 165 136 92 190 88C230 86 250 118 290 120H350" class="w2"/>
+<path id="k1" d="M30 120H60C74 120 82 165 100 165" class="w0"/>
+<path id="k2" d="M100 165C124 165 136 92 190 88" class="w0"/>
+<path id="k3" d="M190 88C230 86 250 118 290 120H350" class="w0"/>
+<g id="l1"><text x="96" y="184" text-anchor="middle" class="s">Belastung</text></g>
+<g id="l2"><text x="150" y="150" class="s">Erholung</text></g>
+<g id="l3"><text x="190" y="76" text-anchor="middle" class="s f">Überkompensation</text></g>
+<g id="l5"><text x="296" y="142" text-anchor="middle" class="k">zu lange Pause:</text><text x="296" y="157" text-anchor="middle" class="k">Zugewinn weg</text></g>
+<g id="leg"><line x1="30" y1="226" x2="56" y2="226" class="gruen-s w2"/><text x="62" y="231" class="s">nächster Reiz zur richtigen Zeit</text></g>
+</svg>

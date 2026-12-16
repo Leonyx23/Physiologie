@@ -40,7 +40,7 @@ THEMA = dict(
             '**3. Raum (third space):** Ergüsse in Gelenk („tanzende Patella“), Pleura, Herzbeutel, Bauch (Aszites). Er gehört zum Extrazellulärraum: nimmt er zu, nimmt der EZR zu, der IZR bleibt gleich',
         ], ly=dict(s=[['Intrazellulärraum', '40 % des Körpergewichts'], ['Interstitium', '15 %'], ['Plasma', '5 %']], c='Verteilung des Körperwassers (gesamt 60 %)'),
              q=[('HK', 10), ('HKG', '14–15')]),
-        dict(h='Flüssigkeitsaustausch (Starling)', li=[
+        dict(h='Flüssigkeitsaustausch (Starling)', bild=dict(n='starling', u='Am Anfang der Kapillare überwiegt der Blutdruck: Flüssigkeit geht ins Gewebe. Am Ende überwiegt der Sog der Plasmaproteine: Wasser kommt zurück. Den Rest holt die **Lymphe**.'), li=[
             'Am Anfang der Kapillare drückt der Blutdruck (ca. **30 mmHg** gegen 5 mmHg im Gewebe) Flüssigkeit hinaus: ca. **20 l pro Tag**',
             'Der Filtrationsdruck sinkt entlang der Kapillare',
             'Plasmaeiweiße (v. a. **Albumin** aus der Leber) bleiben im Gefäß und erzeugen den **kolloidosmotischen (onkotischen) Druck** → er zieht Wasser zurück',

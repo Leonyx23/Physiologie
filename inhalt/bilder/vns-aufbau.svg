@@ -2,6 +2,7 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="ink-v"/></marker></defs>
 <rect x="8" y="28" width="46" height="240" rx="10" class="grau"/>
 <text x="31" y="20" text-anchor="middle" class="s f">ZNS</text>
+<g id="sym">
 <text x="64" y="48" class="s f">Sympathikus</text>
 <text x="150" y="48" class="k">Seitenhorn Th1–L2</text>
 <circle cx="40" cy="70" r="7" class="rot-v"/>
@@ -18,6 +19,8 @@
 <text x="292" y="100" text-anchor="end" class="s">Noradrenalin</text>
 <text x="78" y="64" text-anchor="middle" class="k">kurz</text>
 <text x="210" y="64" text-anchor="middle" class="k">lang</text>
+</g>
+<g id="par">
 <text x="64" y="142" class="s f">Parasympathikus</text>
 <text x="180" y="142" class="k">Hirnstamm, S2–S4</text>
 <circle cx="40" cy="164" r="7" class="blau-v"/>
@@ -34,6 +37,8 @@
 <text x="327" y="194" text-anchor="middle" class="s">ACh (M)</text>
 <text x="140" y="158" text-anchor="middle" class="k">lang</text>
 <text x="270" y="158" text-anchor="middle" class="k">kurz</text>
+</g>
+<g id="mot">
 <text x="64" y="228" class="s f">Willkürmotorik</text>
 <text x="170" y="228" class="k">nur eine Synapse</text>
 <circle cx="40" cy="250" r="7" class="ink-v"/>
@@ -42,4 +47,6 @@
 <rect x="300" y="235" width="54" height="30" rx="8" class="gelb"/>
 <text x="327" y="255" text-anchor="middle" class="s">Muskel</text>
 <text x="327" y="280" text-anchor="middle" class="s">ACh (N)</text>
+</g>
+<path id="sp1" d="M40 70H112" class="w0"/><path id="sp2" d="M128 70H294" class="w0"/><path id="pp1" d="M40 164H230" class="w0"/><path id="pp2" d="M246 164H294" class="w0"/><path id="mo" d="M40 250H294" class="w0"/>
 </svg>

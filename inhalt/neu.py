@@ -1,4 +1,11 @@
 NEU = [
+    dict(id='2026-12-16-ablaeufe', datum='16. Dezember 2026', titel='Abläufe zum Abspielen und 12 neue Schaubilder',
+         punkte=[
+             '**▶ Ablauf zeigen:** unter jedem der 45 Schaubilder. Das Bild erklärt sich Schritt für Schritt selbst, mit kurzem Text zu jedem Schritt. Pausieren, vor- und zurückblättern geht jederzeit.',
+             '**12 neue Schaubilder**, jetzt hat jede Lernseite eins: Energiesysteme, Überkompensation, Ermüdung, Atempumpe, Luft-Blut-Schranke, glatte Muskulatur, Windkessel, Hagen-Poiseuille, Organdurchblutung, Starling, Gefäßweite (Bayliss), Barorezeptorreflex.',
+             '**Umgebaut** für die Abläufe: zum Beispiel zieht sich das Sarkomer jetzt zusammen, das Blut im Röhrchen setzt sich ab und die Teilchen im Nephron fließen.',
+             'Wer in den Systemeinstellungen „Bewegung reduzieren“ an hat, bekommt die Schritte ohne Bewegung.',
+         ]),
     dict(id='2026-12-02-bilder-farben', datum='2. Dezember 2026', titel='Schaubilder und Texte überarbeitet',
          punkte=[
              '**Neue Farben** in allen 33 Schaubildern: auch bei Rot-Grün-Schwäche gut zu unterscheiden, hell und dunkel geprüft.',

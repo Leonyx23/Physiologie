@@ -202,3 +202,29 @@ def test_bild_text_nie_in_datenfarbe():
     # Schrift bleibt in der Textfarbe (dataviz-Regel): farbige Schrift ist auf hellen Tönen schlecht lesbar
     errs = mit_bild(PROBE.replace('class="f">ATP-Kasten', 'class="f rot-t">ATP-Kasten'))
     assert any('rot-t' in e for e in errs), errs
+
+
+def test_animation_ok_und_im_json(tmp_path):
+    d = data()
+    assert 'probe' in d['animationen']
+    html = build.build(FIX, tmp_path).read_text(encoding='utf-8')
+    assert '"animationen":{"probe"' in html
+
+
+@pytest.mark.parametrize('aendern,wort', [
+    (lambda a: a['schritte'][0].update(an=['gibtsnicht']), 'gibtsnicht'),
+    (lambda a: a['schritte'][0].pop('t'), 't=Text'),
+    (lambda a: a['schritte'][1].update(bew={'kasten': 5}), '[dx, dy]'),
+    (lambda a: a['schritte'][1].update(fluss=[['weg', 'pink', 3]]), 'fluss'),
+    (lambda a: a.update(extra=1), 'schritte'),
+])
+def test_animation_fehler(aendern, wort):
+    d = data()
+    aendern(d['animationen']['probe'])
+    assert any('Animation probe' in e and wort in e for e in build.validate(d))
+
+
+def test_animation_ohne_bild():
+    d = data()
+    d['animationen']['fehlt'] = dict(schritte=[dict(t='x')])
+    assert any('Animation fehlt' in e for e in build.validate(d))

@@ -27,7 +27,7 @@ THEMA = dict(
                  'Der Muskel könnte 2–3-mal mehr Blut verarbeiten, als das Herz maximal liefert',
                  'Für Breitensportler sind **mitochondriale Verbesserungen** entscheidend für den Trainingsfortschritt'],
              q=[('MT1', 3)]),
-        dict(h='Energiebereitstellung unter Belastung', fl=dict(s=[
+        dict(h='Energiebereitstellung unter Belastung', bild=dict(n='energie-systeme', u='Wann welcher Weg die Energie liefert. Die Zeitachse ist gestaucht; die Wege überlappen sich.'), fl=dict(s=[
             ['ATP', 'maximale Energie, nach etwa 6 s verbraucht'],
             ['Kreatinphosphat', 'überträgt sein Phosphat auf ADP, reicht knapp 1 min'],
             ['Anaerobe Glykolyse', 'schneller als die aerobe, begrenzt durch H⁺ und Schmerz'],

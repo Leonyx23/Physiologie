@@ -6,19 +6,36 @@
 <text x="190" y="84" text-anchor="middle" class="k">Blut in der Kapillare</text>
 <text x="190" y="206" text-anchor="middle" class="k">Primärharn im Bowman-Raum</text>
 <text x="4" y="132" class="k">Filter</text>
+<g id="hy">
 <line x1="46" y1="72" x2="46" y2="182" class="rot-s w3" marker-end="url(#r)"/>
+</g>
+<g id="ko">
 <line x1="136" y1="166" x2="136" y2="111" class="blau-s w3" marker-end="url(#b)"/>
+</g>
+<g id="bo">
 <line x1="226" y1="176" x2="226" y2="146" class="gelb-s w3" marker-end="url(#y)"/>
+</g>
+<g id="ne">
 <line x1="316" y1="126" x2="316" y2="152" class="gruen-s w3" marker-end="url(#g)"/>
+</g>
+<g id="thy">
 <text x="46" y="16" text-anchor="middle" class="s f">hydro-</text>
 <text x="46" y="31" text-anchor="middle" class="s f">statisch</text>
 <text x="46" y="49" text-anchor="middle" class="s">55 mmHg</text>
+</g>
+<g id="tko">
 <text x="136" y="16" text-anchor="middle" class="s f">kolloid-</text>
 <text x="136" y="31" text-anchor="middle" class="s f">osmotisch</text>
 <text x="136" y="49" text-anchor="middle" class="s">25–30 mmHg</text>
+</g>
+<g id="tbo">
 <text x="226" y="16" text-anchor="middle" class="s f">Bowman-</text>
 <text x="226" y="31" text-anchor="middle" class="s f">Kapsel</text>
 <text x="226" y="49" text-anchor="middle" class="s">15 mmHg</text>
+</g>
+<g id="tne">
 <text x="316" y="16" text-anchor="middle" class="s f">netto</text>
 <text x="316" y="49" text-anchor="middle" class="s">≈ 10 mmHg</text>
+</g>
+<path id="fweg" d="M300 70V200" class="w0"/>
 </svg>

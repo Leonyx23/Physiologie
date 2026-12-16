@@ -47,7 +47,7 @@ THEMA = dict(
                ['Ausdauer, v. a. HIIT', 'ATP-Abbau → AMP → **AMPK**', 'mehr Enzyme der β-Oxidation; nach ~6 Wochen **+50–100 % Mitochondrien**']],
              m='Die höchsten AMP-Werte entstehen bei kurzen, sehr intensiven Phasen mit kurzen Pausen (**HIIT**).',
              q=[('MT2', '7–9')]),
-        dict(h='Regenerative Überkompensation', fl=dict(s=[
+        dict(h='Regenerative Überkompensation', bild=dict(n='ueberkompensation', u='Nach dem Trainingsreiz sinkt die Leistungsfähigkeit, in der Erholung steigt sie über das Ausgangsniveau. Kommt der nächste Reiz dann, baut sich die Leistung **Stufe um Stufe** auf.'), fl=dict(s=[
             ['Trainingsreiz', 'Belastung, Stoffwechselkapazität sinkt'], ['Erholung', 'Transkriptionsfaktoren werden aktiv'],
             ['Überkompensation', 'mehr Muskelprotein und mitochondriale Enzyme als vorher'], ['Nächster Reiz zur richtigen Zeit']]),
              li=['**Pause zu kurz:** keine Zeit für die Überkompensation („Abtraining“)',

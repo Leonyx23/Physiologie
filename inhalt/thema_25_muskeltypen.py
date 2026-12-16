@@ -12,7 +12,7 @@ THEMA = dict(
             ['Calcium', 'T- und L-System des sarkoplasmatischen Retikulums', 'nur T-System; Ca²⁺ von innen und außen, auch über Gap Junctions', 'nur T-System; Ca²⁺ v. a. über Membrankanäle von außen'],
             ['Ansteuerung', 'willkürlich, motorische Endplatte (ACh), motorische Einheit', 'unwillkürlich: Erregungsleitungssystem, Schrittmacherzellen („funny current“), Alles-oder-nichts', 'unwillkürlich: **Single Unit** (Darm, Gebärmutter; Erregung über Gap Junctions) oder **Multi Unit** (Gefäße, Bronchien; einzeln innerviert)'],
         ], q=[('HK', 4)]),
-        dict(h='Calcium in der glatten Muskulatur', li=[
+        dict(h='Calcium in der glatten Muskulatur', bild=dict(n='glatter-muskel', u='Noradrenalin öffnet über α₁-Rezeptoren den L-Typ-Calciumkanal. Ca²⁺ bindet an **Calmodulin**, die Myosin-Leichtketten werden aktiviert, die Zelle kontrahiert.'), li=[
             'Skelettmuskel: Ca²⁺ aus dem sarkoplasmatischen Retikulum, freigesetzt durch ein fortgeleitetes Aktionspotenzial, bindet an **Troponin**',
             'Glatter Muskel: Ca²⁺ strömt v. a. über **L-Typ-Calciumkanäle** in die Zelle und bindet an **Calmodulin**',
             'Die Kanäle öffnen sich durch vegetatives Nervensystem, Darmnervensystem, Hormone (z. B. Oxytocin an Gebärmutter und Brustdrüse), lokale Stoffe (z. B. Histamin an Gefäßen und Bronchien) oder Dehnung',

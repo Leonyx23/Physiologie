@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 284">
 <path d="M250 30C268 22 292 26 302 44L268 54C258 46 246 40 236 42Z" class="akz"/>
+<g id="rinde">
 <path d="M240 40C300 40 332 90 332 145C332 200 300 250 240 250C200 250 168 228 160 200C156 186 178 176 178 160L178 130C178 114 156 104 160 90C168 62 200 40 240 40Z" class="rot w2"/>
+</g>
+<g id="pyr">
 <polygon points="244.0,71.6 212.5,58.9 208.7,113.5" class="lila"/>
 <polygon points="288.4,103.2 269.4,75.0 224.2,126.0" class="lila"/>
 <polygon points="304.0,162.0 304.0,128.0 230.0,145.0" class="lila"/>
 <polygon points="269.4,215.0 288.4,186.8 224.2,164.0" class="lila"/>
 <polygon points="212.5,231.1 244.0,218.4 208.7,176.5" class="lila"/>
+</g>
+<g id="becken">
 <path d="M178 122C190 112 206 116 210 130L210 160C206 174 190 178 178 168Z" class="gelb"/>
 <line x1="204" y1="129.238" x2="208.737" y2="113.476" class="gelb-s w3"/>
 <circle cx="208.7" cy="113.5" r="5" class="gelb"/>
@@ -17,6 +22,7 @@
 <circle cx="224.2" cy="164" r="5" class="gelb"/>
 <line x1="204" y1="160.762" x2="208.737" y2="176.524" class="gelb-s w3"/>
 <circle cx="208.7" cy="176.5" r="5" class="gelb"/>
+</g>
 <path d="M182 168C170 200 150 230 132 276" class="gelb-s w3"/>
 <path d="M40 116C100 116 150 120 182 128" class="rot-s w3"/>
 <path d="M40 142C100 142 150 142 182 146" class="blau-s w3"/>
@@ -33,4 +39,5 @@
 <line x1="100" y1="210" x2="184" y2="160" class="w1"/>
 <text x="14" y="70" class="s">Nierenkelch</text>
 <line x1="94" y1="66" x2="218" y2="104" class="w1"/>
+<path id="aweg" d="M40 116C100 116 150 120 182 128L236 92" class="w0"/><path id="hweg" d="M196 146L182 168C170 200 150 230 132 276" class="w0"/><path id="vweg" d="M182 146C150 142 100 142 40 142" class="w0"/>
 </svg>

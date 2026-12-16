@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 244">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="grau-v"/></marker></defs>
+<g id="m1">
 <circle cx="90" cy="150" r="54" class="grau"/>
 <circle cx="58.5" cy="159.7" r="4" class="lila-v"/>
 <circle cx="116.7" cy="136.2" r="4" class="lila-v"/>
@@ -19,11 +20,15 @@
 <circle cx="55" cy="145.8" r="4" class="lila-v"/>
 <circle cx="54.2" cy="150.1" r="4" class="lila-v"/>
 <circle cx="67.6" cy="156.1" r="4" class="lila-v"/>
+</g>
+<g id="ige1">
 <path d="M43.2 123.0L31.1 116.0L22.1 116.7M31.1 116.0L27.2 107.9" class="blau-s w2"/>
 <path d="M63.0 103.2L56.0 91.1L47.9 87.2M56.0 91.1L56.7 82.1" class="blau-s w2"/>
 <path d="M90.0 96.0L90.0 82.0L84.9 74.6M90.0 82.0L95.1 74.6" class="blau-s w2"/>
 <path d="M117.0 103.2L124.0 91.1L123.3 82.1M124.0 91.1L132.1 87.2" class="blau-s w2"/>
 <path d="M136.8 123.0L148.9 116.0L152.8 107.9M148.9 116.0L157.9 116.7" class="blau-s w2"/>
+</g>
+<g id="m2">
 <circle cx="270" cy="150" r="54" class="grau"/>
 <circle cx="313.9" cy="149.4" r="4" class="lila-v"/>
 <circle cx="289.9" cy="118.8" r="4" class="lila-v"/>
@@ -43,26 +48,43 @@
 <circle cx="278.7" cy="156.4" r="4" class="lila-v"/>
 <circle cx="275.4" cy="132.3" r="4" class="lila-v"/>
 <circle cx="242.6" cy="139.3" r="4" class="lila-v"/>
+</g>
+<g id="ige2">
 <path d="M223.2 123.0L211.1 116.0L202.1 116.7M211.1 116.0L207.2 107.9" class="blau-s w2"/>
 <path d="M251.5 99.3L246.7 86.1L239.4 80.9M246.7 86.1L249.0 77.4" class="blau-s w2"/>
 <path d="M288.5 99.3L293.3 86.1L291.0 77.4M293.3 86.1L300.6 80.9" class="blau-s w2"/>
 <path d="M316.8 123.0L328.9 116.0L332.8 107.9M328.9 116.0L337.9 116.7" class="blau-s w2"/>
+</g>
+<g id="al">
 <path d="M249.0 77.4L270.0 67.4L291.0 77.4Z" class="gruen"/>
+</g>
+<g id="hist">
 <circle cx="330" cy="92" r="4" class="lila-v"/>
 <circle cx="342" cy="110" r="4" class="lila-v"/>
 <circle cx="334" cy="128" r="4" class="lila-v"/>
 <circle cx="350" cy="86" r="4" class="lila-v"/>
 <circle cx="322" cy="76" r="4" class="lila-v"/>
+</g>
+<g id="alt">
 <text x="214" y="66" text-anchor="end" class="s">Allergen</text>
 <line x1="218" y1="62" x2="256" y2="80" class="gruen-s w1"/>
+</g>
+<g id="ht">
 <text x="356" y="64" text-anchor="end" class="s">Histamin</text>
+</g>
+<g id="pfeil">
 <line x1="160" y1="150" x2="200" y2="150" class="grau-s w2" marker-end="url(#a)"/>
+</g>
 <text x="90" y="20" text-anchor="middle" class="s f">1. Sensibilisierung</text>
 <text x="90" y="38" text-anchor="middle" class="k">IgE sitzt mit Fc</text>
 <text x="90" y="54" text-anchor="middle" class="k">auf der Mastzelle</text>
+<g id="t2">
 <text x="270" y="20" text-anchor="middle" class="s f">2. erneuter Kontakt</text>
+</g>
 <text x="90" y="222" text-anchor="middle" class="k">Mastzelle mit</text>
 <text x="90" y="238" text-anchor="middle" class="k">Histamin-Granula</text>
+<g id="u2">
 <text x="270" y="222" text-anchor="middle" class="k">Crosslinking</text>
 <text x="270" y="238" text-anchor="middle" class="k">→ Histamin wird frei</text>
+</g>
 </svg>

@@ -2,7 +2,7 @@ THEMA = dict(
     id='blutdruck', titel='Blutdruck und Hämodynamik', bereich='Herz und Kreislauf',
     kurz='Normwerte, Herzzeitvolumen, Widerstand, Hagen-Poiseuille, Vorlast und Nachlast',
     lern=[
-        dict(h='Was beim Blutdruck gemessen wird', li=[
+        dict(h='Was beim Blutdruck gemessen wird', bild=dict(n='windkessel', u='In der Systole dehnt das Blut die elastische Aorta, in der Diastole federt sie zurück und schiebt das Blut weiter (**Windkessel**). Deshalb fällt der Druck nicht auf null.'), li=[
             'Gemessen wird der **arterielle** Blutdruck. Er pendelt zwischen **Systole** (Kontraktion des Herzens) und **Diastole** (Erschlaffung)',
             'In der Diastole ist der Druck **nicht null**: die elastischen Arterien speichern Druck (**Windkesselfunktion**, elastische Fasern der Tunica media)',
             '**Mittlerer arterieller Druck (MAP):** herzfern MAP = RRdia + ⅓ (RRsys − RRdia), herznah MAP = RRdia + ½ (RRsys − RRdia)',
@@ -22,7 +22,7 @@ THEMA = dict(
             ['**Schlagvolumen**', '**Vorlast** (Preload = enddiastolisches Volumen, hängt vom Blutvolumen ab) · **Kontraktilität** (Inotropie: Sympathikus, Glukagon, T3/T4, Calcium; Frank-Starling: mehr Vorlast → mehr SV) · **Nachlast** (Afterload: erhöht bei Hypertonie, Arteriosklerose, Aortenklappenstenose)'],
             ['**Totaler peripherer Widerstand**', 'Hämatokrit (Viskosität: hoch bei Polyglobulie und Dehydration, niedrig bei Anämie, z. B. Hb unter 8 g/dl) · Gefäßlänge (Körpergröße, Körpergewicht) · **Gefäßradius** (Vasokonstriktion/-dilatation)'],
         ], q=[('HK', 2), ('HKP', 2)]),
-        dict(h='Warum der Radius alles entscheidet (Hagen-Poiseuille)', m='**R = 8 · η · l ÷ (π · r⁴)**',
+        dict(h='Warum der Radius alles entscheidet (Hagen-Poiseuille)', bild=dict(n='hagen-poiseuille', u='Doppelter Radius, ein Sechzehntel Widerstand: bei gleichem Druck fließt viel mehr Blut.'), m='**R = 8 · η · l ÷ (π · r⁴)**',
              tb=[['Zeichen', 'Bedeutung', 'Was ihn ändert'],
                  ['η (Eta)', 'Viskosität', 'v. a. der Hämatokrit: Hk ↓ → Widerstand ↓'],
                  ['l', 'Gefäßlänge', 'je schwerer der Mensch, desto länger die Gefäße'],

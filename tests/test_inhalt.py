@@ -17,6 +17,11 @@ def test_inhalt_gueltig():
     assert build.validate(build.load(INHALT)) == []
 
 
+def test_jedes_bild_hat_einen_ablauf():
+    d = build.load(INHALT)
+    assert sorted(d['bilder']) == sorted(d['animationen'])
+
+
 def test_jede_frage_hat_thema_mit_lernseite():
     d = build.load(INHALT)
     themen = {t['id'] for t in d['themen']}

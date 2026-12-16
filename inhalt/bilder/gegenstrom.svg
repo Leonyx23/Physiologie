@@ -11,23 +11,40 @@
 <path d="M130 236C130 266 190 266 190 236" class="w3"/>
 <line x1="150" y1="60" x2="150" y2="92" class="w1" marker-end="url(#a)"/>
 <line x1="170" y1="92" x2="170" y2="60" class="w1" marker-end="url(#a)"/>
+<g id="w1">
 <line x1="124" y1="100" x2="88" y2="100" class="blau-s w2" marker-end="url(#b)"/>
 <text x="84" y="105" text-anchor="end" class="s">H₂O</text>
+</g>
+<g id="s1">
 <line x1="196" y1="100" x2="232" y2="100" class="rot-s w2" marker-end="url(#r)"/>
+</g>
+<g id="w2">
 <line x1="124" y1="160" x2="88" y2="160" class="blau-s w2" marker-end="url(#b)"/>
 <text x="84" y="165" text-anchor="end" class="s">H₂O</text>
+</g>
+<g id="s2">
 <line x1="196" y1="160" x2="232" y2="160" class="rot-s w2" marker-end="url(#r)"/>
+</g>
+<g id="w3">
 <line x1="124" y1="220" x2="88" y2="220" class="blau-s w2" marker-end="url(#b)"/>
 <text x="84" y="225" text-anchor="end" class="s">H₂O</text>
+</g>
+<g id="s3">
 <line x1="196" y1="220" x2="232" y2="220" class="rot-s w2" marker-end="url(#r)"/>
+</g>
+<g id="sl">
 <text x="238" y="165" class="s">Na⁺, K⁺, 2 Cl⁻</text>
 <text x="238" y="182" class="k">(NKCC2)</text>
+</g>
+<g id="osm">
 <text x="8" y="106" class="s f">400</text>
 <text x="8" y="166" class="s f">800</text>
 <text x="8" y="226" class="s f">1200</text>
 <text x="8" y="246" class="k">mosmol/l</text>
+</g>
 <text x="124" y="20" text-anchor="end" class="s f">absteigend</text>
 <text x="124" y="36" text-anchor="end" class="k">lässt Wasser durch</text>
 <text x="196" y="20" class="s f">aufsteigend</text>
 <text x="196" y="36" class="k">dicht für Wasser</text>
+<path id="lweg" d="M130 16V236C130 266 190 266 190 236V16" class="w0"/><path id="na1" d="M196 100H236" class="w0"/><path id="h1" d="M124 100H86" class="w0"/><path id="na2" d="M196 160H236" class="w0"/><path id="h2" d="M124 160H86" class="w0"/><path id="na3" d="M196 220H236" class="w0"/><path id="h3" d="M124 220H86" class="w0"/>
 </svg>

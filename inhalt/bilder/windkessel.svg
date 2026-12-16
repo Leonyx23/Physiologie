@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+<g id="herz"><path d="M66 62C54 48 26 54 28 80C30 100 50 114 66 126C82 114 102 100 104 80C106 54 78 48 66 62Z" class="rot"/>
+<text x="66" y="90" text-anchor="middle" class="s f">Herz</text></g>
+<path d="M120 78H150M250 78H340M120 102H150M250 102H340" class="rot-s w2"/>
+<rect x="120" y="78" width="220" height="24" class="rot w0"/>
+<g id="wk"><rect x="150" y="78" width="100" height="24" class="rot w0"/><path d="M150 78H250M150 102H250" class="rot-s w3"/></g>
+<g id="zu"><line x1="120" y1="76" x2="120" y2="104" class="w3"/></g>
+<path id="blut" d="M122 90H340" class="w0"/>
+<text x="200" y="64" text-anchor="middle" class="s">elastische Aorta</text>
+<text x="352" y="124" text-anchor="end" class="k">zum Körper</text>
+<line x1="40" y1="160" x2="340" y2="160" class="gitter d"/>
+<line x1="40" y1="200" x2="340" y2="200" class="gitter d"/>
+<text x="34" y="164" text-anchor="end" class="k">120</text>
+<text x="34" y="204" text-anchor="end" class="k">80</text>
+<path d="M40 200L52 160C60 158 66 170 72 180L76 184L80 178C95 182 115 196 130 200L142 160C150 158 156 170 162 180L166 184L170 178C185 182 205 196 220 200L232 160C240 158 246 170 252 180L256 184L260 178C275 182 295 196 310 200H340" class="w2"/>
+<text x="40" y="226" class="k">Druck in der Aorta (mmHg)</text>
+<text x="58" y="152" text-anchor="middle" class="k">systolisch</text>
+<text x="300" y="220" text-anchor="middle" class="k">diastolisch</text>
+<g id="cursor"><line x1="40" y1="148" x2="40" y2="208" class="akz-s w2"/></g>
+</svg>

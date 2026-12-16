@@ -48,7 +48,8 @@ def load(src_dir):
     return dict(themen=themen, fragensets=sets, bilder=bilder,
                 abteilungen=_modul(src / 'abteilungen.py').ABTEILUNGEN,
                 quellen=_modul(src / 'quellen.py').QUELLEN,
-                neu=_modul(src / 'neu.py').NEU)
+                neu=_modul(src / 'neu.py').NEU,
+                animationen=_modul(src / 'animationen.py').ANIMATIONEN)
 
 
 def _seiten(s):
@@ -188,6 +189,60 @@ def _svg_pruefen(name, svg, err):
         err.append(f'{wo}: Verweis auf #{r}, aber kein Element mit dieser id')
 
 
+# Abläufe zu den Bildern (inhalt/animationen.py): je Bild eine Folge von Schritten. Jeder Schritt beschreibt den
+# Zielzustand der genannten Elemente (ids im SVG); die App blendet weich dorthin über, vor- und rückwärts.
+ANIM_KEYS = {'schritte', 'nur', 'ursprung'}
+SCHRITT_KEYS = {'t', 'an', 'aus', 'bew', 'gr', 'fluss', 'puls'}
+
+
+def _anim_pruefen(name, a, svg, err):
+    wo = f'Animation {name}'
+    if svg is None:
+        err.append(f'{wo}: Bild gibt es nicht')
+        return
+    if not isinstance(a, dict) or set(a) - ANIM_KEYS or not a.get('schritte'):
+        err.append(f'{wo}: braucht dict(schritte=[…], nur=[…]?, ursprung={{…}}?)')
+        return
+    try:
+        root = ET.fromstring(svg)
+    except ET.ParseError:
+        return  # meldet schon die Bildprüfung
+    els = {e.get('id'): e for e in root.iter() if e.get('id')}
+
+    def ids(lst, w, bewegt=False):
+        for i in lst:
+            if i not in els:
+                err.append(f'{w}: kein Element mit id {i!r} im Bild')
+            elif bewegt and els[i].get('transform'):
+                err.append(f'{w}: {i!r} hat schon transform; in ein <g id> ohne transform packen')
+
+    ids(a.get('nur', []), wo + ' nur')
+    for i, o in (a.get('ursprung') or {}).items():
+        ids([i], wo + ' ursprung')
+        if not (isinstance(o, list) and len(o) == 2 and all(isinstance(x, (int, float)) for x in o)):
+            err.append(f'{wo} ursprung {i}: braucht [x, y]')
+    for n, s in enumerate(a['schritte'], 1):
+        w = f'{wo} Schritt {n}'
+        if not isinstance(s, dict) or set(s) - SCHRITT_KEYS or not _text(s.get('t')):
+            err.append(f'{w}: braucht t=Text, erlaubt {sorted(SCHRITT_KEYS)}')
+            continue
+        ids(s.get('an', []) + s.get('aus', []) + s.get('puls', []), w)
+        for k in ('bew', 'gr'):
+            for i, v in (s.get(k) or {}).items():
+                ids([i], w, bewegt=True)
+                gut = (isinstance(v, list) and len(v) == 2 and all(isinstance(x, (int, float)) for x in v)
+                       if k == 'bew' else isinstance(v, (int, float)) or
+                       (isinstance(v, list) and len(v) == 2 and all(isinstance(x, (int, float)) for x in v)))
+                if not gut:
+                    err.append(f'{w} {k} {i}: braucht ' + ('[dx, dy]' if k == 'bew' else 'Faktor oder [sx, sy]'))
+        for f in s.get('fluss', []):
+            if not (isinstance(f, list) and len(f) == 3 and f[1] in {c + '-v' for c in BILD_FARBEN}
+                    and isinstance(f[2], int) and 1 <= f[2] <= 12):
+                err.append(f'{w}: fluss braucht [Pfad-id, Farbe-v, Anzahl 1–12]')
+            else:
+                ids([f[0]], w)
+
+
 def validate(d):
     err = []
     quellen = d['quellen']
@@ -256,6 +311,8 @@ def validate(d):
         _svg_pruefen(name, svg, err)
         if name not in ctx['benutzt']:
             err.append(f'Bild {name}: wird nicht benutzt')
+    for name, a in d.get('animationen', {}).items():
+        _anim_pruefen(name, a, ctx['bilder'].get(name), err)
     for n in d['neu']:
         if not (_text(n.get('id')) and _text(n.get('titel')) and n.get('punkte')):
             err.append(f'Neu {n.get("id")}: id/titel/punkte fehlen')
@@ -274,6 +331,7 @@ def _svg_fertig(name, svg):
 def _json(d):
     out = dict(themen=d['themen'], fragensets=d['fragensets'], neu=d['neu'], abteilungen=d['abteilungen'],
                bilder={k: _svg_fertig(k, v) for k, v in d.get('bilder', {}).items()},
+               animationen=d.get('animationen', {}),
                quellen={k: dict(t=v['t'], seiten=v['seiten']) for k, v in d['quellen'].items()})
     s = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     return s.replace('<', '\\u003c')

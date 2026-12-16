@@ -8,24 +8,50 @@
 <rect x="248" y="120" width="104" height="16" class="grau w0"/>
 <line x1="248" y1="120" x2="352" y2="120" class="w1"/>
 <path d="M278 136V108H290V120C290 128 310 128 310 120V108H322V136" class="lila"/>
+<g id="tr">
 <path d="M50 114C50 102 70 102 70 114V120H50Z" class="akz"/>
+</g>
+<g id="s1">
 <line x1="60" y1="140" x2="60" y2="166" class="gruen-s w3"/>
 <path d="M52 160L60 170L68 160" class="gruen-s w3"/>
+</g>
+<g id="ag">
 <path d="M170 112C170 98 190 98 190 112V120H170Z" class="gruen"/>
+</g>
+<g id="s2">
 <line x1="180" y1="140" x2="180" y2="166" class="gruen-s w3"/>
 <path d="M172 160L180 170L188 160" class="gruen-s w3"/>
+</g>
+<g id="ant">
 <rect x="286" y="100" width="28" height="22" rx="4" class="rot"/>
+</g>
+<g id="tr2">
 <path d="M328 96C328 84 348 84 348 96V102H328Z" class="akz"/>
+</g>
+<g id="s3">
 <path d="M290 154L310 174M310 154L290 174" class="rot-s w3"/>
+</g>
+<g id="k1">
 <text x="60" y="24" text-anchor="middle" class="f">Transmitter</text>
 <text x="60" y="41" text-anchor="middle" class="k">z. B. NA, ACh</text>
+</g>
+<g id="k2">
 <text x="180" y="24" text-anchor="middle" class="f">Agonist</text>
 <text x="180" y="41" text-anchor="middle" class="k">z. B. Salbutamol</text>
+</g>
+<g id="k3">
 <text x="300" y="24" text-anchor="middle" class="f">Antagonist</text>
 <text x="300" y="41" text-anchor="middle" class="k">z. B. Betablocker,</text>
 <text x="300" y="57" text-anchor="middle" class="k">Atropin</text>
+</g>
+<g id="u1">
 <text x="60" y="194" text-anchor="middle" class="s">Signal</text>
+</g>
+<g id="u2">
 <text x="180" y="194" text-anchor="middle" class="s">Signal wie echt</text>
+</g>
+<g id="u3">
 <text x="300" y="194" text-anchor="middle" class="s">kein Signal</text>
+</g>
 <text x="8" y="148" class="k">Zelle</text>
 </svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+<g id="zelle"><path d="M30 140C84 98 276 98 330 140C276 182 84 182 30 140Z" class="grau"/>
+<g id="fil"><path d="M80 132L130 148M110 128L160 150M200 130L250 150M230 128L280 146M120 150L170 130M215 150L265 132" class="rot-s w2"/></g>
+<ellipse cx="180" cy="140" rx="26" ry="9" class="lila"/>
+<rect x="244" y="104" width="12" height="18" rx="4" class="lila"/>
+<g id="na"><path d="M250 84L258 92L250 100L242 92Z" class="gruen"/></g></g>
+<g id="kanal"><rect x="166" y="96" width="9" height="22" rx="3" class="blau"/><rect x="185" y="96" width="9" height="22" rx="3" class="blau"/></g>
+<g id="cam"><circle cx="138" cy="140" r="9" class="gelb"/><text x="138" y="125" text-anchor="middle" class="k">CaM</text></g>
+<g id="p"><text x="105" y="168" text-anchor="middle" class="s f">P</text><text x="240" y="168" text-anchor="middle" class="s f">P</text></g>
+<path id="ca" d="M180 58V136" class="w0"/>
+<g id="blk"><path d="M164 88L196 120M196 88L164 120" class="rot-s w3"/></g>
+<text x="180" y="30" text-anchor="middle" class="s f">L-Typ-Ca²⁺-Kanal</text>
+<line x1="180" y1="36" x2="180" y2="92" class="w1 d"/>
+<text x="196" y="58" class="s">Ca²⁺</text>
+<text x="270" y="72" class="s">Noradrenalin</text>
+<text x="270" y="118" class="k">α₁-Rezeptor</text>
+<text x="180" y="214" text-anchor="middle" class="k">glatte Muskelzelle (Gefäßwand)</text>
+</svg>

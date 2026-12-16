@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 148">
+<g id="p1">
 <circle cx="46" cy="62" r="38" class="grau"/>
 <circle cx="46" cy="62" r="24" class="d w1"/>
 <path d="M32 48L44 60M44 48L32 60" class="lila-s w2" transform="rotate(20 38 54)"/>
 <path d="M50 56L62 68M62 56L50 68" class="lila-s w2" transform="rotate(-10 56 62)"/>
 <path d="M36 66L48 78M48 66L36 78" class="lila-s w2" transform="rotate(45 42 72)"/>
+</g>
+<g id="p2">
 <circle cx="136" cy="62" r="38" class="grau"/>
 <line x1="106" y1="62" x2="136" y2="46" class="akz-s w1"/>
 <line x1="166" y1="62" x2="136" y2="46" class="akz-s w1"/>
@@ -16,6 +19,8 @@
 <path d="M130 72L142 84M142 72L130 84" class="lila-s w2" transform="rotate(45 136 78)"/>
 <circle cx="106" cy="62" r="3" class="akz-v"/>
 <circle cx="166" cy="62" r="3" class="akz-v"/>
+</g>
+<g id="p3">
 <circle cx="226" cy="62" r="38" class="grau"/>
 <line x1="196" y1="62" x2="212" y2="48" class="akz-s w1"/>
 <line x1="256" y1="62" x2="240" y2="48" class="akz-s w1"/>
@@ -31,15 +36,34 @@
 <path d="M234 70L242 76L234 82" class="lila-s w2"/>
 <circle cx="196" cy="62" r="3" class="akz-v"/>
 <circle cx="256" cy="62" r="3" class="akz-v"/>
+</g>
+<g id="p4">
 <path d="M316 40C302 30 276 36 276 62C276 88 302 94 316 84C330 94 356 88 356 62C356 36 330 30 316 40Z" class="grau"/>
 <circle cx="298" cy="62" r="12" class="lila"/>
 <circle cx="334" cy="62" r="12" class="lila"/>
+</g>
+<g id="t1">
 <text x="46" y="122" text-anchor="middle" class="s f">Prophase</text>
+</g>
+<g id="t2">
 <text x="136" y="122" text-anchor="middle" class="s f">Metaphase</text>
+</g>
+<g id="t3">
 <text x="226" y="122" text-anchor="middle" class="s f">Anaphase</text>
+</g>
+<g id="t4">
 <text x="316" y="122" text-anchor="middle" class="s f">Telophase</text>
+</g>
+<g id="u1">
 <text x="46" y="139" text-anchor="middle" class="k">Chromosomen</text>
+</g>
+<g id="u2">
 <text x="136" y="139" text-anchor="middle" class="k">in der Mitte</text>
+</g>
+<g id="u3">
 <text x="226" y="139" text-anchor="middle" class="k">auseinander</text>
+</g>
+<g id="u4">
 <text x="316" y="139" text-anchor="middle" class="k">2 Tochterzellen</text>
+</g>
 </svg>

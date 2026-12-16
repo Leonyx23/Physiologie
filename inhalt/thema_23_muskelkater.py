@@ -2,7 +2,7 @@ THEMA = dict(
     id='muskelkater', titel='Ermüdung, Muskelkater und Muskelverletzung', bereich='Muskel',
     kurz='Warum Ermüdung im Gehirn entsteht, wie Muskelkater abläuft, Wärme oder Kälte, PECH-Regel',
     lern=[
-        dict(h='Ermüdung entsteht im Gehirn', fl=dict(s=[
+        dict(h='Ermüdung entsteht im Gehirn', bild=dict(n='ermuedung-signal', u='H⁺, Laktat und ATP reizen Sensoren an afferenten Nervenendigungen. Erst **alle drei zusammen** lösen Signale aus; je mehr Metaboliten, desto mehr Aktionspotenziale.'), fl=dict(s=[
             ['Muskel unter Anstrengung', 'es häufen sich H⁺, Laktat und extrazelluläres ATP'],
             ['Sensoren an afferenten Nervenendigungen', 'ASIC (H⁺), TRPV1, P2X (ATP): dicht unter den Faszien, nahe den Gefäßen'],
             ['Weiterleitung', 'frequenzkodiert: mehr Metaboliten → mehr Aktionspotenziale → Rückenmark → Gehirn'],

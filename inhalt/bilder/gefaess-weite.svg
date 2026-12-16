@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="ink-v"/></marker></defs>
+<g id="wand"><circle cx="110" cy="124" r="88" class="grau"/>
+<g id="media"><circle cx="110" cy="124" r="78" class="rot-s w3"/><circle cx="110" cy="124" r="70" class="rot-s w3"/><circle cx="110" cy="124" r="62" class="rot-s w3"/></g>
+<g id="endo"><circle cx="110" cy="124" r="54" class="akz w2"/></g>
+<circle cx="110" cy="124" r="50" class="rot"/></g>
+<g id="druck"><path d="M131.2 145.2L141.1 155.1" class="w2" marker-end="url(#a)"/><path d="M88.8 145.2L78.9 155.1" class="w2" marker-end="url(#a)"/><path d="M88.8 102.8L78.9 92.9" class="w2" marker-end="url(#a)"/><path d="M131.2 102.8L141.1 92.9" class="w2" marker-end="url(#a)"/></g>
+<path id="n0" d="M157.9 144.2L172.6 150.5" class="w0"/><path id="n1" d="M116.4 175.6L118.4 191.5" class="w0"/><path id="n2" d="M68.5 155.4L55.8 165.0" class="w0"/><path id="n3" d="M62.1 103.8L47.4 97.5" class="w0"/><path id="n4" d="M103.6 72.4L101.6 56.5" class="w0"/><path id="n5" d="M151.5 92.6L164.2 83.0" class="w0"/>
+<text x="110" y="129" text-anchor="middle" class="s">Lumen</text>
+<text x="352" y="40" text-anchor="end" class="s f">Adventitia</text>
+<line x1="296" y1="46" x2="186" y2="78" class="w1"/>
+<text x="352" y="104" text-anchor="end" class="s f">Media</text>
+<text x="352" y="120" text-anchor="end" class="k">glatte Muskulatur</text>
+<line x1="296" y1="110" x2="184" y2="116" class="w1"/>
+<text x="352" y="176" text-anchor="end" class="s f">Endothel</text>
+<text x="352" y="192" text-anchor="end" class="k">bildet NO, Endothelin</text>
+<line x1="290" y1="172" x2="160" y2="140" class="w1"/>
+<text x="8" y="244" class="k">Gefäß im Querschnitt</text>
+</svg>

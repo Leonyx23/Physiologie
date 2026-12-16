@@ -336,12 +336,15 @@ ANIMATIONEN = {
     # ---------- RAAS, ADH, Calcium ----------
     'raas': dict(
         schritte=[
-            dict(t='Auslöser: **Blutdruck sinkt** oder weniger Na⁺ im Urin; dazu Sympathikus (β₁)',
-                 an=['ausl'], aus=['leber', 'ang1', 'ang2', 'renin', 'lunge', 'wirk', 'ziel']),
-            dict(t='Die Polkissenzellen der Niere setzen **Renin** frei', an=['renin']),
-            dict(t='Renin spaltet **Angiotensinogen** (aus Leber und Fettgewebe) zu **Angiotensin I**', an=['leber', 'ang1']),
-            dict(t='**ACE** aus dem Lungenendothel macht daraus **Angiotensin II**', an=['lunge', 'ang2'], puls=['ang2']),
-            dict(t='Angiotensin II wirkt: **Gefäße eng, Aldosteron** (hält Na⁺), **ADH** (Wasser), **Durst** und Salzappetit',
+            dict(t='**Auslöser (1):** der Blutdruck sinkt oder es kommt weniger Na⁺ im Urin an; dazu der Sympathikus (β₁)',
+                 an=['ausl'], puls=['niere'], aus=['renin', 'ang1', 'ace', 'ang2', 'wirk', 'ziel'], fluss=[['blut', 'rot-v', 4]]),
+            dict(t='Die **Polkissenzellen** der Niere geben **Renin (2)** ins Blut ab', an=['renin'],
+                 fluss=[['rw', 'gelb-v', 3], ['blut', 'rot-v', 4]]),
+            dict(t='Im Blut schwimmt **Angiotensinogen** aus Leber und Fettgewebe. Renin schneidet davon **Angiotensin I (3)** ab',
+                 an=['ang1'], puls=['agn', 'ang1'], fluss=[['blut', 'rot-v', 4]]),
+            dict(t='**ACE (4)** aus dem Lungenendothel kürzt es weiter zu **Angiotensin II**', an=['ace', 'ang2'], puls=['ang2'],
+                 fluss=[['aw', 'gelb-v', 3], ['blut', 'rot-v', 4]]),
+            dict(t='**Angiotensin II wirkt (5):** Gefäße eng, **Aldosteron** (Niere hält Na⁺), **ADH** (Wasser), **Durst** und Salzappetit',
                  an=['wirk']),
             dict(t='Mehr Volumen und engere Gefäße: **der Blutdruck steigt**', an=['ziel'], puls=['ziel']),
         ]),

@@ -297,16 +297,20 @@ ANIMATIONEN = {
         ]),
     'nephron': dict(
         schritte=[
-            dict(t='Blut kommt über das **Vas afferens** zum Glomerulus in der Bowman-Kapsel',
+            dict(t='Blut kommt über das **Vas afferens** zum **Glomerulus (1)** in der Bowman-Kapsel',
                  fluss=[['aff', 'rot-v', 3]], aus=['lp', 'lh', 'ld', 'ls']),
             dict(t='**Filtration:** Primärharn tritt in die Kapsel. Das Blut verlässt den Glomerulus wieder **als Arteriole** (Vas efferens)',
-                 fluss=[['eff', 'rot-v', 3]], puls=['glom']),
-            dict(t='**Proximaler Tubulus:** hier werden ca. **60 %** zurückresorbiert', an=['lp'], fluss=[['prox', 'gelb-v', 4]]),
-            dict(t='**Henle-Schleife:** hinab ins Mark und wieder hinauf (Gegenstromprinzip)', an=['lh'],
-                 fluss=[['henle', 'gelb-v', 5]]),
-            dict(t='**Distaler Tubulus:** Na⁺ (RAAS) und Ca²⁺ (Parathormon) werden geregelt', an=['ld'], fluss=[['dist', 'gelb-v', 4]]),
-            dict(t='**Sammelrohr:** ADH regelt, wie viel Wasser zurückgeht; dann zum Nierenbecken', an=['ls'],
-                 fluss=[['sam', 'gelb-v', 5]]),
+                 fluss=[['aff', 'rot-v', 3], ['eff', 'rot-v', 3]], puls=['glom']),
+            dict(t='Erst danach bildet es das **zweite Kapillarnetz** rund um die Tubuli. Es nimmt alles auf, was zurückgeholt wird',
+                 fluss=[['eff', 'rot-v', 2], ['kap', 'rot-v', 6]], puls=['kap']),
+            dict(t='**Proximaler Tubulus (2):** hier werden ca. **60 %** zurückresorbiert, z. B. Na⁺, Glukose und Aminosäuren',
+                 an=['lp'], fluss=[['prox', 'gelb-v', 4], ['kap', 'rot-v', 4]]),
+            dict(t='**Henle-Schleife (3):** hinab ins Mark und wieder hinauf. Der aufsteigende Ast holt Na⁺, K⁺ und Cl⁻ heraus, der absteigende gibt Wasser ab (Gegenstromprinzip)',
+                 an=['lh'], fluss=[['henle', 'gelb-v', 5], ['kap', 'rot-v', 4]]),
+            dict(t='**Distaler Tubulus (4):** Na⁺ (RAAS) und Ca²⁺ (Parathormon) werden geregelt', an=['ld'],
+                 fluss=[['dist', 'gelb-v', 4], ['kap', 'rot-v', 4]]),
+            dict(t='**Sammelrohr (5):** ADH regelt, wie viel Wasser zurückgeht; der Rest fließt zum Nierenbecken', an=['ls'],
+                 fluss=[['sam', 'gelb-v', 5], ['kap', 'rot-v', 4]]),
         ]),
     'filtrationsdruck': dict(
         schritte=[

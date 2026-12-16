@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="ink-v"/></marker></defs>
   <!-- Rinde / Mark -->
   <rect x="0" y="0" width="360" height="150" class="grau w0"/>
   <line x1="0" y1="150" x2="360" y2="150" class="d w1"/>
-  <text x="8" y="142" class="k">Rinde</text>
+  <text x="8" y="144" class="k">Rinde</text>
   <text x="8" y="168" class="k">Mark</text>
 
-  <!-- Gefäße am Gefäßpol -->
+  <!-- Gefäße: zuführend, Glomerulus, abführend, dann Kapillaren um die Tubuli -->
   <path id="aff" d="M4 68C24 70 40 74 54 78" class="rot-s w3"/>
-  <path id="eff" d="M54 88C40 94 24 100 4 104" class="rot-s w2"/>
-  <text x="6" y="50" class="k">Vas afferens</text>
-  <text x="6" y="122" class="k">Vas efferens</text>
+  <path id="eff" d="M66 108C80 124 120 124 150 116" class="rot-s w2"/>
+  <path id="kap" d="M150 116V330C150 364 238 364 238 330V164C238 140 252 128 270 128H304" class="rot-s w1"/>
+  <text x="6" y="52" class="k">Vas afferens</text>
+  <text x="60" y="140" class="k">Vas efferens</text>
 
-  <!-- Bowman-Kapsel mit Glomerulus -->
+  <!-- 1 Bowman-Kapsel mit Glomerulus -->
 <g id="glom">
   <circle cx="84" cy="82" r="31" class="akz"/>
   <circle cx="76" cy="72" r="9" class="rot"/>
@@ -19,42 +21,68 @@
   <circle cx="70" cy="90" r="9" class="rot"/>
   <circle cx="89" cy="93" r="9" class="rot"/>
   <circle cx="103" cy="88" r="7" class="rot"/>
-  <text x="84" y="31" text-anchor="middle" class="f">Glomerulus</text>
-  <text x="84" y="15" text-anchor="middle" class="k">Bowman-Kapsel +</text>
 </g>
+  <circle cx="16" cy="22" r="8" class="akz"/><text x="16" y="26" text-anchor="middle" class="k f">1</text>
+  <text x="30" y="20" class="s f">Glomerulus</text>
+  <text x="30" y="36" class="k">filtert Primärharn</text>
 
-  <!-- proximaler Tubulus (gewunden in der Rinde) -->
+  <!-- Tubulus -->
   <path id="prox" d="M114 86C132 70 150 112 160 92S188 58 178 102L176 150" class="gruen-s w3"/>
-  <!-- Henle-Schleife -->
   <path id="henle" d="M176 150V316C176 338 212 338 212 316V150" class="blau-s w3"/>
-  <!-- distaler Tubulus -->
   <path id="dist" d="M212 150C214 128 236 126 226 106S236 74 262 70C282 66 300 64 318 60" class="lila-s w3"/>
-  <!-- Sammelrohr -->
-  <path d="M318 14V380" class="gelb-s w3"/>
-  <path d="M311 368L318 382L325 368" class="gelb-s w2"/>
+  <path d="M318 14V440" class="gelb-s w3"/>
+  <path d="M311 428L318 442L325 428" class="gelb-s w2"/>
 
-  <!-- Beschriftung -->
+  <!-- 2 proximaler Tubulus -->
 <g id="lp">
-  <line x1="150" y1="114" x2="140" y2="182" class="gruen-s w1"/>
-  <text x="166" y="198" text-anchor="end" class="f">proximaler</text>
-  <text x="166" y="214" text-anchor="end" class="f">Tubulus</text>
-  <text x="166" y="230" text-anchor="end" class="k">60 % Rückresorption</text>
+  <line x1="172" y1="132" x2="155" y2="132" class="w1" marker-end="url(#a)"/>
+  <circle cx="16" cy="186" r="8" class="gruen"/><text x="16" y="190" text-anchor="middle" class="k f">2</text>
+  <text x="30" y="190" class="s f">proximaler</text>
+  <text x="30" y="205" class="s f">Tubulus</text>
+  <text x="8" y="222" class="k">holt 60 % zurück:</text>
+  <text x="8" y="237" class="k">Na⁺, Glukose,</text>
+  <text x="8" y="252" class="k">Aminosäuren, HCO₃⁻</text>
 </g>
 
+  <!-- 3 Henle-Schleife -->
 <g id="lh">
-  <text x="166" y="288" text-anchor="end" class="f">Henle-Schleife</text>
-  <text x="166" y="304" text-anchor="end" class="k">Gegenstromprinzip</text>
+  <line x1="172" y1="270" x2="155" y2="270" class="w1" marker-end="url(#a)"/>
+  <text x="144" y="274" text-anchor="end" class="k">H₂O</text>
+  <line x1="216" y1="230" x2="233" y2="230" class="w1" marker-end="url(#a)"/>
+  <text x="246" y="226" class="k">Na⁺, K⁺,</text>
+  <text x="246" y="240" class="k">Cl⁻</text>
+  <circle cx="16" cy="306" r="8" class="blau"/><text x="16" y="310" text-anchor="middle" class="k f">3</text>
+  <text x="30" y="310" class="s f">Henle-Schleife</text>
+  <text x="8" y="327" class="k">Gegenstromprinzip:</text>
+  <text x="8" y="342" class="k">das Mark wird salzig</text>
 </g>
 
+  <!-- 4 distaler Tubulus -->
 <g id="ld">
-  <text x="250" y="38" text-anchor="middle" class="f">distaler Tubulus</text>
-  <text x="250" y="55" text-anchor="middle" class="k">Na⁺, Ca²⁺</text>
+  <line x1="282" y1="72" x2="282" y2="123" class="w1" marker-end="url(#a)"/>
+  <circle cx="160" cy="16" r="8" class="lila"/><text x="160" y="20" text-anchor="middle" class="k f">4</text>
+  <text x="174" y="20" class="s f">distaler Tubulus</text>
+  <text x="174" y="36" class="k">Na⁺ (RAAS),</text>
+  <text x="174" y="51" class="k">Ca²⁺ (Parathormon)</text>
 </g>
 
+  <!-- 5 Sammelrohr -->
 <g id="ls">
-  <text x="306" y="250" text-anchor="end" class="f">Sammelrohr</text>
-  <text x="306" y="266" text-anchor="end" class="k">Wasser (ADH)</text>
-  <text x="306" y="394" text-anchor="end" class="k">zum Nierenbecken</text>
+  <line x1="314" y1="300" x2="290" y2="300" class="w1" marker-end="url(#a)"/>
+  <text x="286" y="304" text-anchor="end" class="k">H₂O</text>
+  <circle cx="214" cy="386" r="8" class="gelb"/><text x="214" y="390" text-anchor="middle" class="k f">5</text>
+  <text x="306" y="390" text-anchor="end" class="s f">Sammelrohr</text>
+  <text x="306" y="406" text-anchor="end" class="k">Wasser (ADH)</text>
+  <text x="306" y="456" text-anchor="end" class="k">zum Nierenbecken</text>
 </g>
-<path id="sam" d="M318 62V378" class="w0"/>
+<path id="sam" d="M318 62V438" class="w0"/>
+
+  <!-- Legende -->
+  <line x1="0" y1="466" x2="360" y2="466" class="gitter"/>
+  <line x1="4" y1="482" x2="22" y2="482" class="rot-s w2"/>
+  <text x="28" y="486" class="k">Blut</text>
+  <circle cx="76" cy="482" r="5" class="gelb-v"/>
+  <text x="90" y="486" class="k">Harn</text>
+  <line x1="136" y1="482" x2="156" y2="482" class="w1" marker-end="url(#a)"/>
+  <text x="162" y="486" class="k">Rückresorption</text>
 </svg>

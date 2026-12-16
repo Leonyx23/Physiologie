@@ -196,13 +196,18 @@ ANIMATIONEN = {
         ]),
     'kaskade': dict(
         schritte=[
-            dict(t='**Extrinsisch:** eine Verletzung legt den **Gewebefaktor (III)** frei; er aktiviert Faktor VII', an=['hx', 'ext']),
-            dict(t='**Intrinsisch:** XII wird an negativen Oberflächen aktiv (z. B. Glas) → XI → IX mit VIII', an=['hi', 'int']),
-            dict(t='Beide Wege aktivieren **Faktor X**; Xa bildet mit Va die gemeinsame Endstrecke', an=['zu', 'x'], puls=['x']),
+            dict(t='Eine **Verletzung** reißt das Endothel auf. Darunter liegt der **Gewebefaktor (III)**', puls=['tf'],
+                 aus=['ext', 'int', 'zu', 'x', 'thr', 'fib', 'net']),
+            dict(t='**Extrinsisch (1):** der Gewebefaktor aktiviert Faktor **VII**', an=['ext'], fluss=[['e1', 'gruen-v', 3]]),
+            dict(t='**Intrinsisch (2):** XII wird an negativen Oberflächen aktiv (z. B. Glas) → XI → IX mit VIII', an=['int'],
+                 fluss=[['i1', 'blau-v', 2]]),
+            dict(t='**Gemeinsame Endstrecke (3):** beide Wege aktivieren **Faktor X**; Xa bildet mit Va einen Komplex', an=['zu', 'x'],
+                 puls=['x'], fluss=[['e2', 'gruen-v', 3], ['i2', 'blau-v', 3]]),
             dict(t='Aus Prothrombin (II) wird **Thrombin (IIa)**', an=['thr'], puls=['thr']),
-            dict(t='Thrombin macht aus Fibrinogen (I) **Fibrin**', an=['fib'], puls=['fib']),
-            dict(t='**XIIIa** vernetzt die Fibrinfäden → stabiles Gerinnsel', an=['xiii']),
-            dict(t='**Vitamin K** brauchen II, VII, IX und X. Merke **1972**', an=['leg']),
+            dict(t='Thrombin schneidet die Stäbchen **Fibrinogen (I)** zu **Fibrin**', an=['fib'], fluss=[['fw', 'rot-v', 3]]),
+            dict(t='**XIIIa** vernetzt die Fibrinfäden. Das Netz fängt Blutzellen ein: ein **stabiles, rotes Gerinnsel**', an=['net'],
+                 puls=['net']),
+            dict(t='**Vitamin K** brauchen II, VII, IX und X. Merke **1972**', puls=['kk']),
         ]),
     'virchow': dict(
         schritte=[

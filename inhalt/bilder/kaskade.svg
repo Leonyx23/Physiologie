@@ -1,67 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 394">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 530">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" class="ink-v"/></marker></defs>
-<g id="hx">
-<text x="90" y="18" text-anchor="middle" class="s f">extrinsisch</text>
-</g>
-<g id="hi">
-<text x="270" y="18" text-anchor="middle" class="s f">intrinsisch</text>
-</g>
+<!-- Gefäß mit Wunde -->
+<rect x="0" y="0" width="250" height="58" class="rot"/>
+<ellipse cx="40" cy="30" rx="9" ry="5" class="rot-v"/><ellipse cx="96" cy="22" rx="9" ry="5" class="rot-v"/><ellipse cx="200" cy="30" rx="9" ry="5" class="rot-v"/><ellipse cx="232" cy="16" rx="9" ry="5" class="rot-v"/>
+<text x="8" y="50" class="k">Blut</text>
+<rect x="0" y="58" width="250" height="56" class="grau"/>
+<path d="M0 58H122M178 58H250" class="w3"/>
+<text x="150" y="50" text-anchor="middle" class="s f">Verletzung</text>
+<g id="tf"><ellipse cx="126" cy="90" rx="13" ry="9" class="grau"/><path d="M126 81V73M126 76L122 70M126 76L130 70" class="gruen-s w1"/><ellipse cx="150" cy="90" rx="13" ry="9" class="grau"/><path d="M150 81V73M150 76L146 70M150 76L154 70" class="gruen-s w1"/><ellipse cx="174" cy="90" rx="13" ry="9" class="grau"/><path d="M174 81V73M174 76L170 70M174 76L178 70" class="gruen-s w1"/></g>
+<text x="8" y="80" class="k">Gewebe unter</text>
+<text x="8" y="95" class="k">dem Endothel</text>
+<text x="192" y="80" class="k f">III</text>
+<!-- Glasröhrchen -->
+<path d="M290 10V92C290 108 316 108 316 92V10" class="w2"/>
+<path d="M291 52H315V92C315 106 291 106 291 92Z" class="rot"/>
+<text x="326" y="40" class="k">Glas</text>
+
+<!-- 1 extrinsisch -->
 <g id="ext">
-<rect x="20" y="28" width="140" height="44" rx="8" class="gruen"/>
-<text x="90" y="47" text-anchor="middle" class="s f">Verletzung:</text>
-<text x="90" y="63" text-anchor="middle" class="s">Gewebefaktor (III)</text>
-<line x1="90" y1="72" x2="90" y2="92" class="w2" marker-end="url(#a)"/>
-<rect x="40" y="94" width="100" height="30" rx="8" class="gruen"/>
-<text x="90" y="114" text-anchor="middle" class="s f">VIIa</text>
-<circle cx="138" cy="96" r="9" class="gelb"/>
-<text x="138" y="100.5" text-anchor="middle" class="s f">K</text>
+<path id="e1" d="M150 116C140 140 96 134 84 150" class="w2" marker-end="url(#a)"/>
+<rect x="20" y="152" width="100" height="44" rx="8" class="gruen"/>
+<text x="70" y="171" text-anchor="middle" class="s f">III + VIIa</text>
+<text x="70" y="187" text-anchor="middle" class="k">Gewebefaktor</text>
+<circle cx="118" cy="154" r="8" class="gelb"/><text x="118" y="158" text-anchor="middle" class="k f">K</text>
+<circle cx="14" cy="132" r="8" class="gruen"/><text x="14" y="136" text-anchor="middle" class="k f">1</text>
+<text x="28" y="136" class="s f">extrinsisch</text>
 </g>
+<!-- 2 intrinsisch -->
 <g id="int">
-<rect x="200" y="28" width="140" height="44" rx="8" class="blau"/>
-<text x="270" y="47" text-anchor="middle" class="s f">XII</text>
-<text x="270" y="63" text-anchor="middle" class="s">z. B. an Glas</text>
-<line x1="270" y1="72" x2="270" y2="82" class="w2" marker-end="url(#a)"/>
-<rect x="225" y="84" width="90" height="26" rx="8" class="blau"/>
-<text x="270" y="102" text-anchor="middle" class="s f">XIa</text>
-<line x1="270" y1="110" x2="270" y2="120" class="w2" marker-end="url(#a)"/>
-<rect x="215" y="122" width="110" height="26" rx="8" class="blau"/>
-<text x="270" y="140" text-anchor="middle" class="s f">IXa + VIIIa</text>
-<circle cx="323" cy="124" r="9" class="gelb"/>
-<text x="323" y="128.5" text-anchor="middle" class="s f">K</text>
+<path id="i1" d="M303 110V130" class="w2" marker-end="url(#a)"/>
+<rect x="258" y="132" width="90" height="26" rx="8" class="blau"/>
+<text x="303" y="150" text-anchor="middle" class="s f">XIIa</text>
+<line x1="303" y1="158" x2="303" y2="172" class="w2" marker-end="url(#a)"/>
+<rect x="258" y="174" width="90" height="26" rx="8" class="blau"/>
+<text x="303" y="192" text-anchor="middle" class="s f">XIa</text>
+<line x1="303" y1="200" x2="303" y2="214" class="w2" marker-end="url(#a)"/>
+<rect x="248" y="216" width="110" height="26" rx="8" class="blau"/>
+<text x="303" y="234" text-anchor="middle" class="s f">IXa + VIIIa</text>
+<circle cx="352" cy="218" r="8" class="gelb"/><text x="352" y="222" text-anchor="middle" class="k f">K</text>
+<circle cx="196" cy="122" r="8" class="blau"/><text x="196" y="126" text-anchor="middle" class="k f">2</text>
+<text x="210" y="126" class="s f">intrinsisch</text>
 </g>
+<!-- 3 gemeinsame Endstrecke -->
 <g id="zu">
-<path d="M90 124C90 150 140 156 158 166" class="w2" marker-end="url(#a)"/>
-<path d="M270 148C270 158 230 160 204 166" class="w2" marker-end="url(#a)"/>
+<path id="e2" d="M70 196C70 230 120 250 140 262" class="w2" marker-end="url(#a)"/>
+<path id="i2" d="M303 242C303 254 250 256 220 262" class="w2" marker-end="url(#a)"/>
 </g>
 <g id="x">
-<rect x="130" y="168" width="100" height="30" rx="8" class="rot"/>
-<text x="180" y="188" text-anchor="middle" class="s f">Xa + Va</text>
-<circle cx="228" cy="170" r="9" class="gelb"/>
-<text x="228" y="174.5" text-anchor="middle" class="s f">K</text>
+<rect x="130" y="264" width="100" height="30" rx="8" class="rot"/>
+<text x="180" y="284" text-anchor="middle" class="s f">Xa + Va</text>
+<circle cx="228" cy="266" r="8" class="gelb"/><text x="228" y="270" text-anchor="middle" class="k f">K</text>
 </g>
+<circle cx="14" cy="280" r="8" class="rot"/><text x="14" y="284" text-anchor="middle" class="k f">3</text>
+<text x="28" y="276" class="s f">gemeinsame</text>
+<text x="28" y="291" class="s f">Endstrecke</text>
 <g id="thr">
-<line x1="180" y1="198" x2="180" y2="212" class="w2" marker-end="url(#a)"/>
-<rect x="95" y="214" width="170" height="44" rx="8" class="rot"/>
-<text x="180" y="233" text-anchor="middle" class="s f">Thrombin (IIa)</text>
-<text x="180" y="249" text-anchor="middle" class="s">aus Prothrombin (II)</text>
-<circle cx="263" cy="216" r="9" class="gelb"/>
-<text x="263" y="220.5" text-anchor="middle" class="s f">K</text>
+<line x1="180" y1="294" x2="180" y2="308" class="w2" marker-end="url(#a)"/>
+<rect x="95" y="310" width="170" height="44" rx="8" class="rot"/>
+<text x="180" y="329" text-anchor="middle" class="s f">Thrombin (IIa)</text>
+<text x="180" y="345" text-anchor="middle" class="k">aus Prothrombin (II)</text>
+<circle cx="263" cy="312" r="8" class="gelb"/><text x="263" y="316" text-anchor="middle" class="k f">K</text>
 </g>
+<!-- Fibrin -->
 <g id="fib">
-<line x1="180" y1="258" x2="180" y2="272" class="w2" marker-end="url(#a)"/>
-<rect x="95" y="274" width="170" height="44" rx="8" class="rot"/>
-<text x="180" y="293" text-anchor="middle" class="s f">Fibrin</text>
-<text x="180" y="309" text-anchor="middle" class="s">aus Fibrinogen (I)</text>
+<line x1="20" y1="392" x2="34" y2="396" class="w2"/><line x1="50" y1="384" x2="64" y2="381" class="w2"/><line x1="78" y1="396" x2="92" y2="398" class="w2"/><line x1="28" y1="418" x2="42" y2="414" class="w2"/><line x1="60" y1="414" x2="74" y2="417" class="w2"/><line x1="88" y1="424" x2="102" y2="422" class="w2"/><line x1="36" y1="440" x2="50" y2="442" class="w2"/><line x1="70" y1="444" x2="84" y2="440" class="w2"/>
+<text x="58" y="470" text-anchor="middle" class="k">Fibrinogen (I)</text>
+<path id="f1" d="M180 354V366" class="w1"/>
+<path id="fw" d="M112 412H156" class="w2" marker-end="url(#a)"/>
+<path d="M180 366C180 380 140 384 134 406" class="w1" marker-end="url(#a)"/>
 </g>
-<g id="xiii">
-<line x1="180" y1="318" x2="180" y2="332" class="w2" marker-end="url(#a)"/>
-<rect x="95" y="334" width="170" height="30" rx="8" class="rot"/>
-<text x="180" y="354" text-anchor="middle" class="s f">XIIIa vernetzt</text>
+<g id="net"><path d="M166 384L336 444M170 438L330 376M200 372L250 456M290 370L236 458M166 410L338 412M184 456L322 392" class="rot-s w1"/><ellipse cx="210" cy="398" rx="10" ry="6" class="rot-v"/><ellipse cx="262" cy="420" rx="10" ry="6" class="rot-v"/><ellipse cx="296" cy="398" rx="10" ry="6" class="rot-v"/><ellipse cx="232" cy="436" rx="10" ry="6" class="rot-v"/><ellipse cx="190" cy="420" rx="10" ry="6" class="rot-v"/>
+<text x="252" y="474" text-anchor="middle" class="s f">Fibrinnetz, XIIIa vernetzt</text>
+<text x="252" y="489" text-anchor="middle" class="k">fängt Blutzellen: roter Thrombus</text>
 </g>
-<g id="leg">
-<text x="8" y="386" class="k">gemeinsame Endstrecke: rot</text>
-<circle cx="240" cy="381" r="8" class="gelb"/>
-<text x="240" y="385.5" text-anchor="middle" class="s f">K</text>
-<text x="254" y="386" class="k">Vitamin K nötig</text>
-</g>
+<!-- Legende -->
+<line x1="0" y1="500" x2="360" y2="500" class="gitter"/>
+<line x1="4" y1="516" x2="26" y2="516" class="w2" marker-end="url(#a)"/>
+<text x="32" y="520" class="k">aktiviert (a = aktiv)</text>
+<g id="kk"><circle cx="178" cy="515" r="8" class="gelb"/><text x="178" y="519" text-anchor="middle" class="k f">K</text></g>
+<text x="192" y="520" class="k">Vitamin K nötig</text>
 </svg>
